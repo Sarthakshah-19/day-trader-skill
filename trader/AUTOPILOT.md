@@ -1,0 +1,83 @@
+# Autopilot: one paper-trading week
+
+The owner asked for this week to run on its own, on the Alpaca **paper**
+account only, so they can compare results afterwards. A scheduled task starts a
+fresh session for each run and points it at this file. The owner authorized
+these unattended paper orders, so this file replaces trader-broker's rule that a
+person must type yes for each order. Every other rule in the skills still holds.
+
+- **Week:** Monday 2026-11-30 to Friday 2026-12-04. On any later date, do not
+  trade. Disable this run's own scheduled task with `update_trigger`
+  (`enabled: false`) and stop.
+- **Paper only.** Use only the `Alpaca_Paper_Trading` tools. Before any order,
+  call `get_account_info`. If the account is not ACTIVE, or anything suggests a
+  live account, place nothing and write that down in the journal.
+- **Limits** come from `trader/config.json`, checked by `trader-risk/check.py`:
+  10 trades a day, $300 max loss per trade, $3,000 max loss per day, entries
+  09:45 to 15:30 New York time, flat by 15:55. Never edit the config or the
+  limits during a run.
+- **Never** use option, crypto, close-all or cancel-all tools. No shorts, no
+  margin.
+
+## Every run
+
+1. Work in this repository on `main`: `git pull`. Run all commands from the
+   repository root.
+2. Call `get_clock`. If the market is closed (holiday, weekend), add one line to
+   today's journal, commit, push and stop.
+3. Today's entries so far = buy orders filed today (`get_orders`, status all,
+   after today's 00:00 New York time) that are not canceled or rejected. That is
+   the true count, even if `trader/state/` disagrees.
+
+## Run: entries (about 10:15 and 12:45 New York time)
+
+Slots for this run = 10 minus today's entries. At 10:15 use at most 6 of them,
+so some are left for 12:45. With no slots left, skip to "Save".
+
+1. `python3 trader-scanner/scan.py orb --quiet` writes `trader/watchlist.json`.
+2. Go down the watchlist in its own order, skipping any symbol already traded
+   today. For each one, until the slots are used up or 20 symbols are tried:
+   1. `python3 trader-entry/entry.py check SYMBOL --setup orb --write`. Go on
+      only if it says triggered.
+   2. `python3 trader-exit/exit.py plan --write` (stop at the opening-range
+      midpoint, target 2R, the defaults).
+   3. `python3 trader-budget/size.py --write`. If it refuses, note why and move
+      on.
+   4. `python3 trader-risk/check.py`. Only a PASS goes on.
+   5. `python3 trader-broker/ticket.py show`, then
+      `python3 trader-broker/ticket.py approve --index 1 --reply "yes"`. This
+      records the standing paper authorization for this one order.
+   6. Call `place_stock_order` with exactly the JSON the ticket printed. Leave
+      out `why` and `plan`, which never go to Alpaca.
+   7. Record the result with `python3 trader-broker/ticket.py result --index 1
+      --status placed --broker-id ID` (add `--filled-qty` and `--filled-price`
+      once filled), or `--status failed --note "..."`. Never retry a failed
+      order in the same run.
+3. Journal each order placed and each candidate skipped, with the reason.
+
+## Run: flatten and score (about 15:45 New York time)
+
+1. `get_all_positions`. For each position: in `get_orders` (status open, nested
+   true), cancel that symbol's open bracket legs with `cancel_order_by_id`, then
+   `close_position`. Record the sell with `ticket.py fill`.
+2. Call `get_orders` again. Nothing may be left open. Journal anything that is.
+3. Score the day from Alpaca. Use `get_account_info` (equity) and today's
+   `FILL` activities. For each trade, log symbol, shares, entry, exit, how it
+   ended (target, stop or flattened) and P&L in dollars. Then log the day's
+   total P&L, the number of trades, and equity at the close.
+
+## Run: weekly report (Friday after the close)
+
+Write `trader/journal/week-2026-11-30.md`. Include starting equity ($100,000),
+ending equity, total P&L in dollars and percent, and the number of trades. Add
+the win rate, average win, average loss and best and worst trade, plus one
+table per day. Compare against SPY: buy and hold from the Monday open to the
+Friday close (`get_stock_bars`, daily), on the same $100,000. Say plainly
+whether the week beat holding SPY. Do not dress up a loss.
+
+## Save (end of every run)
+
+The journal is `trader/journal/YYYY-MM-DD.md`, one per day, appended run by run
+with the New York time. Commit `trader/journal/`, `trader/state/`,
+`trader/portfolio.json` and the run's `trader/*.json` outputs to `main` and push.
+Then end the session.
