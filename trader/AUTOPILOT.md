@@ -9,7 +9,7 @@ person must type yes for each order. Every other rule in the skills still holds.
 - **Week:** Monday 2026-11-30 to Friday 2026-12-04. On any later date, do not
   trade. Disable this run's own scheduled task with `update_trigger`
   (`enabled: false`) and stop.
-- **Paper only.** Use only the `Alpaca_Paper_Trading` tools. Before any order,
+- **Paper only.** Use only the `Alpaca-Paper-Trading` tools (`mcp__Alpaca-Paper-Trading__*`). Before any order,
   call `get_account_info`. If the account is not ACTIVE, or anything suggests a
   live account, place nothing and write that down in the journal.
 - **Limits** come from `trader/config.json`, checked by `trader-risk/check.py`:

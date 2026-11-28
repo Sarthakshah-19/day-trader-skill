@@ -3,32 +3,32 @@
     "allow": [
       "Bash(python3:*)",
       "Bash(git:*)",
-      "mcp__Alpaca_Paper_Trading__get_account_info",
-      "mcp__Alpaca_Paper_Trading__get_clock",
-      "mcp__Alpaca_Paper_Trading__get_orders",
-      "mcp__Alpaca_Paper_Trading__get_all_positions",
-      "mcp__Alpaca_Paper_Trading__get_open_position",
-      "mcp__Alpaca_Paper_Trading__get_account_activities",
-      "mcp__Alpaca_Paper_Trading__get_account_activities_by_type",
-      "mcp__Alpaca_Paper_Trading__get_portfolio_history",
-      "mcp__Alpaca_Paper_Trading__get_stock_bars",
-      "mcp__Alpaca_Paper_Trading__get_stock_snapshot",
-      "mcp__Alpaca_Paper_Trading__get_stock_latest_quote",
-      "mcp__Alpaca_Paper_Trading__place_stock_order",
-      "mcp__Alpaca_Paper_Trading__cancel_order_by_id",
-      "mcp__Alpaca_Paper_Trading__close_position"
+      "mcp__Alpaca-Paper-Trading__get_account_info",
+      "mcp__Alpaca-Paper-Trading__get_clock",
+      "mcp__Alpaca-Paper-Trading__get_orders",
+      "mcp__Alpaca-Paper-Trading__get_all_positions",
+      "mcp__Alpaca-Paper-Trading__get_open_position",
+      "mcp__Alpaca-Paper-Trading__get_account_activities",
+      "mcp__Alpaca-Paper-Trading__get_account_activities_by_type",
+      "mcp__Alpaca-Paper-Trading__get_portfolio_history",
+      "mcp__Alpaca-Paper-Trading__get_stock_bars",
+      "mcp__Alpaca-Paper-Trading__get_stock_snapshot",
+      "mcp__Alpaca-Paper-Trading__get_stock_latest_quote",
+      "mcp__Alpaca-Paper-Trading__place_stock_order",
+      "mcp__Alpaca-Paper-Trading__cancel_order_by_id",
+      "mcp__Alpaca-Paper-Trading__close_position"
     ],
     "ask": [
-      "mcp__Alpaca_Paper_Trading__replace_order_by_id",
-      "mcp__Alpaca_Paper_Trading__update_account_config"
+      "mcp__Alpaca-Paper-Trading__replace_order_by_id",
+      "mcp__Alpaca-Paper-Trading__update_account_config"
     ],
     "deny": [
-      "mcp__Alpaca_Paper_Trading__place_option_order",
-      "mcp__Alpaca_Paper_Trading__place_crypto_order",
-      "mcp__Alpaca_Paper_Trading__close_all_positions",
-      "mcp__Alpaca_Paper_Trading__cancel_all_orders",
-      "mcp__Alpaca_Paper_Trading__exercise_options_position",
-      "mcp__Alpaca_Paper_Trading__do_not_exercise_options_position"
+      "mcp__Alpaca-Paper-Trading__place_option_order",
+      "mcp__Alpaca-Paper-Trading__place_crypto_order",
+      "mcp__Alpaca-Paper-Trading__close_all_positions",
+      "mcp__Alpaca-Paper-Trading__cancel_all_orders",
+      "mcp__Alpaca-Paper-Trading__exercise_options_position",
+      "mcp__Alpaca-Paper-Trading__do_not_exercise_options_position"
     ]
   }
 }
