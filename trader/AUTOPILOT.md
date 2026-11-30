@@ -41,15 +41,26 @@ so some are left for 12:45. With no slots left, skip to "Save".
       only if it says triggered.
    2. `python3 trader-exit/exit.py plan --write` (stop at the opening-range
       midpoint, target 2R, the defaults).
-   3. `python3 trader-budget/size.py --write`. If it refuses, note why and move
+   3. **News check** (from the 12:43 run on Monday 2026-11-30 onward):
+      `python3 trader-news/news.py --tickers SYMBOL --hours 24 --no-sec --dry-run`.
+      Skip the symbol if any headline is tagged `earnings`, `halt`, `legal`,
+      `regulatory` or `risk`. Journal the headline that caused the skip.
+   4. **Time Machine check** (from the 12:43 run on Monday 2026-11-30 onward):
+      `python3 trader-timemachine/timemachine.py run --until 15:55 --write`.
+      Skip the symbol if the verdict line starts with "Leans toward the stop"
+      or "Strongly toward the stop". Also skip it if the tool refuses, for
+      example with fewer than 20 full sessions of history. Journal the four
+      odds, the verdict and the seed (19) for every symbol checked, whether it
+      was taken or skipped.
+   5. `python3 trader-budget/size.py --write`. If it refuses, note why and move
       on.
-   4. `python3 trader-risk/check.py`. Only a PASS goes on.
-   5. `python3 trader-broker/ticket.py show`, then
+   6. `python3 trader-risk/check.py`. Only a PASS goes on.
+   7. `python3 trader-broker/ticket.py show`, then
       `python3 trader-broker/ticket.py approve --index 1 --reply "yes"`. This
       records the standing paper authorization for this one order.
-   6. Call `place_stock_order` with exactly the JSON the ticket printed. Leave
+   8. Call `place_stock_order` with exactly the JSON the ticket printed. Leave
       out `why` and `plan`, which never go to Alpaca.
-   7. Record the result with `python3 trader-broker/ticket.py result --index 1
+   9. Record the result with `python3 trader-broker/ticket.py result --index 1
       --status placed --broker-id ID` (add `--filled-qty` and `--filled-price`
       once filled), or `--status failed --note "..."`. Never retry a failed
       order in the same run.
@@ -72,7 +83,10 @@ Write `trader/journal/week-2026-11-30.md`. Include starting equity ($100,000),
 ending equity, total P&L in dollars and percent, and the number of trades. Add
 the win rate, average win, average loss and best and worst trade, plus one
 table per day. Compare against SPY: buy and hold from the Monday open to the
-Friday close (`get_stock_bars`, daily), on the same $100,000. Say plainly
+Friday close (`get_stock_bars`, daily), on the same $100,000. Also split the
+results: Monday's 10:17 run used the plain rule, and every run from Monday
+12:43 onward added the news and Time Machine checks. Show trades, win rate and
+P&L for each group, and count how many candidates each check skipped. Say plainly
 whether the week beat holding SPY. Do not dress up a loss.
 
 ## Save (end of every run)
