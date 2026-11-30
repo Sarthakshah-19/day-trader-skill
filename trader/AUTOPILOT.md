@@ -43,7 +43,7 @@ keeps some slots for breakouts that trigger later. With no slots left, skip to
 1. `python3 trader-scanner/scan.py orb --quiet` writes `trader/watchlist.json`.
 2. `python3 trader/pick.py --exclude SYM1,SYM2,...` with every symbol already
    traded today. It fetches a live price for each breakout and keeps only the
-   ones still within 0.5R of their breakout price. Further above, the move has
+   ones from 0.5R under to 0.15R over their breakout price. Further above, the move has
    already happened. Further below, the stop is right under the price. It ranks
    them closest to the entry first and writes `trader/picks.json`. Journal how
    many were kept and dropped.
@@ -51,12 +51,16 @@ keeps some slots for breakouts that trigger later. With no slots left, skip to
    used up, the cash runs out, or 20 symbols are tried:
    1. `python3 trader-entry/entry.py check SYMBOL --setup orb --write`. Go on
       only if it says triggered.
-   2. `python3 trader-exit/exit.py plan --write` (stop at the opening-range
-      midpoint, target 2R, the defaults).
+   2. `python3 trader-exit/exit.py plan --target 1R --write` (stop at the
+      opening-range midpoint, the default; target 1R, from Tuesday 2026-12-01).
+      Monday's trades used 2R.
    3. **News check** (from the 12:43 run on Monday 2026-11-30 onward):
       `python3 trader-news/news.py --tickers SYMBOL --hours 24 --no-sec --dry-run`.
-      Skip the symbol if any headline is tagged `earnings`, `halt`, `legal`,
-      `regulatory` or `risk`. Journal the headline that caused the skip.
+      Skip the symbol only if a headline is about THIS company (its ticker or
+      company name is in the headline) and is tagged `earnings`, `halt`,
+      `legal`, `regulatory` or `risk`. Headlines about other companies, the
+      sector or the market never cause a skip, even when they are tagged.
+      Journal the headline that caused the skip.
    4. **Time Machine check** (from the 12:43 run on Monday 2026-11-30 onward):
       `python3 trader-timemachine/timemachine.py run --until 15:55 --write`.
       Skip the symbol if the verdict line starts with "Leans toward the stop"
