@@ -387,6 +387,46 @@
       "qty": "31",
       "price": 288.06,
       "plain": "BUY 31 TXN at 288.06"
+    },
+    {
+      "at": "2026-11-30T15:45:00-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "ASH",
+      "side": "sell",
+      "qty": "279",
+      "price": 71.39,
+      "plain": "SELL 279 ASH at 71.39"
+    },
+    {
+      "at": "2026-11-30T15:45:00-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "ASTS",
+      "side": "sell",
+      "qty": "245",
+      "price": 28.71,
+      "plain": "SELL 245 ASTS at 28.71"
+    },
+    {
+      "at": "2026-11-30T15:45:00-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "DDOG",
+      "side": "sell",
+      "qty": "53",
+      "price": 170.633962,
+      "plain": "SELL 53 DDOG at 170.63"
+    },
+    {
+      "at": "2026-11-30T15:45:00-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "TXN",
+      "side": "sell",
+      "qty": "31",
+      "price": 288.91,
+      "plain": "SELL 31 TXN at 288.91"
     }
   ]
 }
