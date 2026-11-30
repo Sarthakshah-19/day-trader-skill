@@ -1,75 +1,63 @@
 {
-  "cash": 10573.27,
+  "cash": 37503.65,
   "positions": [
     {
-      "ticker": "AKAM",
-      "shares": 220.0,
-      "lots": [
-        {
-          "id": "AKAM-1",
-          "date": "2026-11-30",
-          "shares": 220.0,
-          "cost": 20127.8
-        }
-      ]
-    },
-    {
-      "ticker": "APH",
-      "shares": 257.0,
-      "lots": [
-        {
-          "id": "APH-1",
-          "date": "2026-11-30",
-          "shares": 257.0,
-          "cost": 19981.75
-        }
-      ]
-    },
-    {
       "ticker": "ASH",
-      "shares": 279.0,
+      "shares": 279,
       "lots": [
         {
           "id": "ASH-1",
           "date": "2026-11-30",
-          "shares": 279.0,
+          "shares": 279,
           "cost": 19959.66
         }
       ]
     },
     {
-      "ticker": "ASML",
-      "shares": 14.0,
-      "lots": [
-        {
-          "id": "ASML-1",
-          "date": "2026-11-30",
-          "shares": 14.0,
-          "cost": 18690.39
-        }
-      ]
-    },
-    {
       "ticker": "ASTS",
-      "shares": 245.0,
+      "shares": 245,
       "lots": [
         {
           "id": "ASTS-1",
           "date": "2026-11-30",
-          "shares": 245.0,
+          "shares": 245,
           "cost": 7190.75
         }
       ]
     },
     {
-      "ticker": "CAT",
-      "shares": 6.0,
+      "ticker": "DDOG",
+      "shares": 106.0,
       "lots": [
         {
-          "id": "CAT-1",
+          "id": "DDOG-1",
           "date": "2026-11-30",
-          "shares": 6.0,
-          "cost": 3476.38
+          "shares": 53.0,
+          "cost": 8962.83
+        },
+        {
+          "id": "DDOG-2",
+          "date": "2026-11-30",
+          "shares": 53.0,
+          "cost": 8962.83
+        }
+      ]
+    },
+    {
+      "ticker": "TXN",
+      "shares": 62.0,
+      "lots": [
+        {
+          "id": "TXN-1",
+          "date": "2026-11-30",
+          "shares": 31.0,
+          "cost": 8929.86
+        },
+        {
+          "id": "TXN-2",
+          "date": "2026-11-30",
+          "shares": 31.0,
+          "cost": 8929.86
         }
       ]
     }

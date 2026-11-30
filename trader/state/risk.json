@@ -1,49 +1,47 @@
 {
   "date": "2026-11-30",
-  "now_new_york": "2026-11-30 10:24",
+  "now_new_york": "2026-11-30 12:49",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "CAT",
+      "symbol": "TXN",
       "side": "buy",
       "kind": "entry",
-      "amount": "6 shares",
-      "value_usd": 3480.42,
-      "entry_ref": 580.07,
+      "amount": "31 shares",
+      "value_usd": 8932.96,
+      "entry_ref": 288.16,
       "entry_ref_from": "plan",
-      "stop": 574.75,
-      "target": 590.71,
-      "risk_per_share": 5.32,
-      "max_loss": 31.92,
+      "stop": 286.27,
+      "target": 291.94,
+      "risk_per_share": 1.89,
+      "max_loss": 58.59,
       "reward_risk": 2.0,
-      "fingerprint": "723c8b83dc4b55d0",
+      "fingerprint": "49f51f504edde355",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 580.07 (the plan's entry), stop 574.75, target 590.71: risk 5.32 a share",
-        "max loss $31.92 (limit $300), reward:risk 2.00 (min 1)",
-        "today before this: 5 of 10 trades, $905.67 of $3,000 daily loss"
+        "entry 288.16 (the plan's entry), stop 286.27, target 291.94: risk 1.89 a share",
+        "max loss $58.59 (limit $300), reward:risk 2.00 (min 1)",
+        "today before this: 7 of 10 trades, $1,048.89 of $3,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [
-    "no price for AKAM: valued at its cost basis $20,127.80",
-    "no price for APH: valued at its cost basis $19,981.75",
     "no price for ASH: valued at its cost basis $19,959.66",
-    "no price for ASML: valued at its cost basis $18,690.39",
     "no price for ASTS: valued at its cost basis $7,190.75"
   ],
-  "cash_after": 10569.23,
+  "cash_after": 46430.41,
   "today": {
-    "orders_placed": 5,
-    "entries_placed": 5,
-    "loss_at_risk": 905.67,
+    "orders_placed": 7,
+    "entries_placed": 7,
+    "loss_at_risk": 1048.89,
     "day_trades_5d": null
   },
-  "checked_at": "2026-11-30T15:24:38Z",
+  "prices_as_of": "2026-11-30T17:49:37Z",
+  "checked_at": "2026-11-30T17:49:38Z",
   "orders_file": "trader/orders.json"
 }
