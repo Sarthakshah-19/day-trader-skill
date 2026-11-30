@@ -28,6 +28,10 @@ person must type yes for each order. Every other rule in the skills still holds.
 3. Today's entries so far = buy orders filed today (`get_orders`, status all,
    after today's 00:00 New York time) that are not canceled or rejected. That is
    the true count, even if `trader/state/` disagrees.
+4. Rewrite `trader/portfolio.json` from Alpaca, so sizing and the risk check
+   see the real account: `{"cash": <get_account_info cash>, "positions":
+   [{"ticker": SYM, "shares": qty, "lots": [{"id": "SYM-1", "date": today,
+   "shares": qty, "cost": cost_basis}]}, ...]}`, using `get_all_positions`.
 
 ## Run: entries (about 10:15 and 12:45 New York time)
 
@@ -35,8 +39,14 @@ Slots for this run = 10 minus today's entries. At 10:15 use at most 6 of them,
 so some are left for 12:45. With no slots left, skip to "Save".
 
 1. `python3 trader-scanner/scan.py orb --quiet` writes `trader/watchlist.json`.
-2. Go down the watchlist in its own order, skipping any symbol already traded
-   today. For each one, until the slots are used up or 20 symbols are tried:
+2. `python3 trader/pick.py --exclude SYM1,SYM2,...` with every symbol already
+   traded today. It fetches a live price for each breakout and keeps only the
+   ones still within 0.5R of their breakout price. Further above, the move has
+   already happened. Further below, the stop is right under the price. It ranks
+   them closest to the entry first and writes `trader/picks.json`. Journal how
+   many were kept and dropped.
+3. Go down `trader/picks.json` in its order. For each one, until the slots are
+   used up, the cash runs out, or 20 symbols are tried:
    1. `python3 trader-entry/entry.py check SYMBOL --setup orb --write`. Go on
       only if it says triggered.
    2. `python3 trader-exit/exit.py plan --write` (stop at the opening-range
@@ -52,7 +62,11 @@ so some are left for 12:45. With no slots left, skip to "Save".
       example with fewer than 20 full sessions of history. Journal the four
       odds, the verdict and the seed (19) for every symbol checked, whether it
       was taken or skipped.
-   5. `python3 trader-budget/size.py --write`. If it refuses, note why and move
+   5. `python3 trader-alerts/alerts.py quote SYMBOL --write` refreshes
+      `trader/prices.json`, so sizing and the risk check measure the risk from
+      the live price when it is higher than the plan's entry, and reward:risk
+      falls when the price has run. Then
+      `python3 trader-budget/size.py --write`. If it refuses, note why and move
       on.
    6. `python3 trader-risk/check.py`. Only a PASS goes on.
    7. `python3 trader-broker/ticket.py show`, then
@@ -64,7 +78,7 @@ so some are left for 12:45. With no slots left, skip to "Save".
       --status placed --broker-id ID` (add `--filled-qty` and `--filled-price`
       once filled), or `--status failed --note "..."`. Never retry a failed
       order in the same run.
-3. Journal each order placed and each candidate skipped, with the reason.
+4. Journal each order placed and each candidate skipped, with the reason.
 
 ## Run: flatten and score (about 15:45 New York time)
 
