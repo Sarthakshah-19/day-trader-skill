@@ -8,7 +8,7 @@ the breakout price:
     plan entry  = the trigger bar's close (watchlist "price")
     plan stop   = the opening-range midpoint, rounded down (trader-exit's default)
     R           = plan entry - plan stop
-    keep when     plan entry - BAND*R  <=  live  <=  plan entry + BAND*R
+    keep when     plan entry - BAND*R  <=  live  <=  plan entry + ABOVE*R
 
 A live price far above the entry means the move already happened (the 2R
 target is too close for the risk). A live price far below it means the stop is
@@ -52,7 +52,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--watchlist", default="trader/watchlist.json")
     ap.add_argument("--exclude", default="", help="comma-separated symbols already traded today")
-    ap.add_argument("--band", type=float, default=0.5, help="how far from the entry, in R (0.5)")
+    ap.add_argument("--band", type=float, default=0.5, help="how far under the entry, in R (0.5)")
+    ap.add_argument("--above", type=float, default=0.15,
+                    help="how far over the entry, in R (0.15): with a 1R target, more than that\n"
+                         "pushes reward:risk under the 0.75 minimum")
     ap.add_argument("--min-price", type=float, default=5.0, help="skip stocks under this price (5)")
     ap.add_argument("--max", type=int, default=40, help="most hits to price-check (40)")
     ap.add_argument("--pause", type=float, default=0.2)
@@ -90,7 +93,7 @@ def main():
             continue
         off_r = (live - entry) / risk
         row.update(live=live, off_r=round(off_r, 2))
-        if off_r > a.band:
+        if off_r > a.above:
             row["why"] = "ran %.2fR past the entry" % off_r
             dropped.append(row)
         elif off_r < -a.band:
@@ -102,10 +105,10 @@ def main():
 
     kept.sort(key=lambda r: abs(r["off_r"]))
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    json.dump({"created_at": now, "band_r": a.band, "picks": kept, "dropped": dropped},
+    json.dump({"created_at": now, "band_r": a.band, "above_r": a.above, "picks": kept, "dropped": dropped},
               open(a.out, "w"), indent=1)
-    print("%d hits checked, %d still near their entry (within %.2fR), %d dropped." % (
-        len(kept) + len(dropped), len(kept), a.band, len(dropped)))
+    print("%d hits checked, %d still near their entry (-%.2fR to +%.2fR), %d dropped." % (
+        len(kept) + len(dropped), len(kept), a.band, a.above, len(dropped)))
     for i, r in enumerate(kept, 1):
         print("%2d %-6s live %.2f  entry %.2f  stop %.2f  R %.2f  off %+.2fR  (trigger %s)" % (
             i, r["symbol"], r["live"], r["entry"], r["stop"], r["risk"], r["off_r"], r["trigger"]))
