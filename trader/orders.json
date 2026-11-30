@@ -1,0 +1,31 @@
+{
+  "created_by": "trader-budget",
+  "created_at": "2026-11-30T15:24:31Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "source": "trader/plan.json (CAT orb 2026-11-30)",
+  "orders": [
+    {
+      "symbol": "CAT",
+      "side": "buy",
+      "qty": "6",
+      "type": "market",
+      "time_in_force": "day",
+      "order_class": "bracket",
+      "take_profit_limit_price": "590.71",
+      "stop_loss_stop_price": "574.75",
+      "why": "opening-range breakout on CAT: 6 shares, bound by your cash after the buffer (6 x 5.32 = $31.92 at the stop)",
+      "plan": {
+        "entry": 580.07,
+        "stop": 574.75,
+        "target": 590.71,
+        "risk_per_share": 5.32,
+        "max_loss": 31.92,
+        "setup": "orb",
+        "entry_time": "9:50 AM",
+        "flat_by": "15:55"
+      }
+    }
+  ]
+}

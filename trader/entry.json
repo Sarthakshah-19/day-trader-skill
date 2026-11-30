@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "CAT",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-11-30",
+  "status": "triggered",
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 580.07,
+  "level": 580.0,
+  "interval": "5m",
+  "opening_range": {
+    "high": 580.0,
+    "low": 569.5,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-11-30T15:24:30Z",
+  "reason": "the 9:45 bar closed above the range high"
+}
