@@ -33,10 +33,10 @@ person must type yes for each order. Every other rule in the skills still holds.
    [{"ticker": SYM, "shares": qty, "lots": [{"id": "SYM-1", "date": today,
    "shares": qty, "cost": cost_basis}]}, ...]}`, using `get_all_positions`.
 
-## Run: entries (about 10:15 and 12:45 New York time)
+## Run: entries (about 9:51 and 12:43 New York time)
 
-Slots for this run = 10 minus today's entries. At 10:15 use at most 6 of them,
-so some are left for 12:45. With no slots left, skip to "Save".
+Slots for this run = 10 minus today's entries. At 9:51 use at most 6 of them,
+so some are left for 12:43. With no slots left, skip to "Save".
 
 1. `python3 trader-scanner/scan.py orb --quiet` writes `trader/watchlist.json`.
 2. `python3 trader/pick.py --exclude SYM1,SYM2,...` with every symbol already
