@@ -1,29 +1,29 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-01T15:28:39Z",
+  "created_at": "2026-12-01T17:50:09Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (EL orb 2026-12-01)",
+  "source": "trader/plan.json (DAL orb 2026-12-01)",
   "orders": [
     {
-      "symbol": "EL",
+      "symbol": "DAL",
       "side": "buy",
-      "qty": "46",
+      "qty": "239",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "117.03",
-      "stop_loss_stop_price": "115.21",
-      "why": "opening-range breakout on EL: 46 shares, bound by your cash after the buffer (46 x 0.91 = $41.86 at the stop)",
+      "take_profit_limit_price": "84.44",
+      "stop_loss_stop_price": "82.48",
+      "why": "opening-range breakout on DAL: 239 shares, bound by your max order (239 x 0.98 = $234.22 at the stop)",
       "plan": {
-        "entry": 116.12,
-        "stop": 115.21,
-        "target": 117.03,
-        "risk_per_share": 0.91,
-        "max_loss": 41.86,
+        "entry": 83.46,
+        "stop": 82.48,
+        "target": 84.44,
+        "risk_per_share": 0.98,
+        "max_loss": 234.22,
         "setup": "orb",
-        "entry_time": "10:10 AM",
+        "entry_time": "11:25 AM",
         "flat_by": "15:55"
       }
     }

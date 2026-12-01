@@ -1,18 +1,6 @@
 {
-  "cash": 10108.28,
+  "cash": 41890.28,
   "positions": [
-    {
-      "ticker": "CIFR",
-      "shares": 967,
-      "lots": [
-        {
-          "id": "CIFR-1",
-          "date": "2026-12-01",
-          "shares": 967,
-          "cost": 6787.900015
-        }
-      ]
-    },
     {
       "ticker": "MP",
       "shares": 228,
@@ -38,38 +26,26 @@
       ]
     },
     {
-      "ticker": "U",
-      "shares": 568.0,
+      "ticker": "LOW",
+      "shares": 84.0,
       "lots": [
         {
-          "id": "U-1",
+          "id": "LOW-1",
           "date": "2026-12-01",
-          "shares": 568.0,
-          "cost": 29831.36
+          "shares": 84.0,
+          "cost": 19994.52
         }
       ]
     },
     {
-      "ticker": "CELH",
-      "shares": 873.0,
+      "ticker": "DAL",
+      "shares": 239.0,
       "lots": [
         {
-          "id": "CELH-1",
+          "id": "DAL-1",
           "date": "2026-12-01",
-          "shares": 873.0,
-          "cost": 29869.89
-        }
-      ]
-    },
-    {
-      "ticker": "EL",
-      "shares": 46.0,
-      "lots": [
-        {
-          "id": "EL-1",
-          "date": "2026-12-01",
-          "shares": 46.0,
-          "cost": 5340.14
+          "shares": 239.0,
+          "cost": 19860.9
         }
       ]
     }

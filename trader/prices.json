@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T15:28:31Z",
+  "as_of": "2026-12-01T17:50:09Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -13,7 +13,10 @@
     "FCX": 52.855,
     "U": 52.49,
     "CELH": 34.185,
-    "EL": 116.065
+    "EL": 116.065,
+    "LOW": 237.955,
+    "TGT": 171.5,
+    "DAL": 83.09
   },
   "detail": {
     "DDOG": {
@@ -81,6 +84,24 @@
       "time": "2026-12-01T15:28:23Z",
       "source": "yahoo",
       "fetched": "2026-12-01T15:28:31Z"
+    },
+    "LOW": {
+      "prev_close": 236.67,
+      "time": "2026-12-01T17:49:09Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T17:49:11Z"
+    },
+    "TGT": {
+      "prev_close": 170.99,
+      "time": "2026-12-01T17:49:12Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T17:49:41Z"
+    },
+    "DAL": {
+      "prev_close": 83.83,
+      "time": "2026-12-01T17:50:05Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T17:50:09Z"
     }
   }
 }

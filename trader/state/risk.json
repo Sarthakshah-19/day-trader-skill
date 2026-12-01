@@ -1,44 +1,44 @@
 {
   "date": "2026-12-01",
-  "now_new_york": "2026-12-01 10:28",
+  "now_new_york": "2026-12-01 12:50",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "EL",
+      "symbol": "DAL",
       "side": "buy",
       "kind": "entry",
-      "amount": "46 shares",
-      "value_usd": 5341.52,
-      "entry_ref": 116.12,
+      "amount": "239 shares",
+      "value_usd": 19946.94,
+      "entry_ref": 83.46,
       "entry_ref_from": "plan",
-      "stop": 115.21,
-      "target": 117.03,
-      "risk_per_share": 0.91,
-      "max_loss": 41.86,
+      "stop": 82.48,
+      "target": 84.44,
+      "risk_per_share": 0.98,
+      "max_loss": 234.22,
       "reward_risk": 1.0,
-      "fingerprint": "4edef9951137ebf3",
+      "fingerprint": "4f7036c8a4b06310",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 116.12 (the plan's entry), stop 115.21, target 117.03: risk 0.91 a share",
-        "max loss $41.86, reward:risk 1.00 (min 0.75)",
-        "today before this: 7 of 10 trades, $2,225.36 of $5,000 daily loss"
+        "entry 83.46 (the plan's entry), stop 82.48, target 84.44: risk 0.98 a share",
+        "max loss $234.22, reward:risk 1.00 (min 0.75)",
+        "today before this: 9 of 10 trades, $2,421.78 of $5,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 10106.9,
+  "cash_after": 41804.24,
   "today": {
-    "orders_placed": 7,
-    "entries_placed": 7,
-    "loss_at_risk": 2225.36,
+    "orders_placed": 9,
+    "entries_placed": 9,
+    "loss_at_risk": 2421.78,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-01T15:28:31Z",
-  "checked_at": "2026-12-01T15:28:39Z",
+  "prices_as_of": "2026-12-01T17:50:09Z",
+  "checked_at": "2026-12-01T17:50:09Z",
   "orders_file": "trader/orders.json"
 }
