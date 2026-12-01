@@ -13,7 +13,7 @@ person must type yes for each order. Every other rule in the skills still holds.
   call `get_account_info`. If the account is not ACTIVE, or anything suggests a
   live account, place nothing and write that down in the journal.
 - **Limits** come from `trader/config.json`, checked by `trader-risk/check.py`:
-  10 trades a day, $300 max loss per trade, $3,000 max loss per day, entries
+  10 trades a day, no max loss per trade (from Tuesday 2026-12-01 10:21), $5,000 max loss per day, entries
   09:45 to 15:30 New York time, flat by 15:55. Never edit the config or the
   limits during a run.
 - **Never** use option, crypto, close-all or cancel-all tools. No shorts, no
