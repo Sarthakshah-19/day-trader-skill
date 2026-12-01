@@ -847,6 +847,26 @@
       "qty": "239",
       "price": 83.1,
       "plain": "BUY 239 DAL at 83.10"
+    },
+    {
+      "at": "2026-12-01T15:45:12-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "LOW",
+      "side": "sell",
+      "qty": "84",
+      "price": 237.85,
+      "plain": "SELL 84 LOW at 237.85"
+    },
+    {
+      "at": "2026-12-01T15:45:12-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "MP",
+      "side": "sell",
+      "qty": "228",
+      "price": 39.4306,
+      "plain": "SELL 228 MP at 39.43"
     }
   ]
 }
