@@ -54,13 +54,13 @@ keeps some slots for breakouts that trigger later. With no slots left, skip to
    2. `python3 trader-exit/exit.py plan --target 1R --write` (stop at the
       opening-range midpoint, the default; target 1R, from Tuesday 2026-12-01).
       Monday's trades used 2R.
-   3. **News check** (from the 12:43 run on Monday 2026-11-30 onward):
-      `python3 trader-news/news.py --tickers SYMBOL --hours 24 --no-sec --dry-run`.
-      Skip the symbol only if a headline is about THIS company (its ticker or
-      company name is in the headline) and is tagged `earnings`, `halt`,
-      `legal`, `regulatory` or `risk`. Headlines about other companies, the
-      sector or the market never cause a skip, even when they are tagged.
-      Journal the headline that caused the skip.
+   3. **News check** (from Wednesday 2026-12-02): `python3 trader/news_gate.py SYMBOL`.
+      Exit 0 means clear, exit 1 means skip. It skips only for a real event
+      at THIS company in the last 24 hours: an earnings report, results,
+      guidance or earnings date; a trading halt; an FDA decision or trial
+      readout; a share offering; an SEC/DOJ probe or charges; or the company
+      agreeing to be acquired. Opinion pieces, analyst notes, sector articles
+      and other companies' news never cause a skip. Journal the line it prints.
    4. **Time Machine check** (from the 12:43 run on Monday 2026-11-30 onward):
       `python3 trader-timemachine/timemachine.py run --until 15:55 --write`.
       Skip the symbol if the verdict line starts with "Leans toward the stop"
