@@ -71,9 +71,14 @@ keeps some slots for breakouts that trigger later. With no slots left, skip to
    5. `python3 trader-alerts/alerts.py quote SYMBOL --write` refreshes
       `trader/prices.json`, so sizing and the risk check measure the risk from
       the live price when it is higher than the plan's entry, and reward:risk
-      falls when the price has run. Then
-      `python3 trader-budget/size.py --write`. If it refuses, note why and move
-      on.
+      falls when the price has run. Then size by the Time Machine's odds
+      (from Tuesday 2026-12-01 12:43): `python3 trader/odds_size.py` picks
+      this trade's dollar size from the verdict (strongly toward the target
+      $30,000, leans toward the target $20,000, coin flip or break-even
+      $10,000) and writes `trader/config.trade.json`. Then
+      `python3 trader-budget/size.py --config trader/config.trade.json --write`.
+      The $30,000 is a ceiling: cash or the position cap can make it smaller.
+      If either step refuses, note why and move on. Journal the size tier.
    6. `python3 trader-risk/check.py`. Only a PASS goes on.
    7. `python3 trader-broker/ticket.py show`, then
       `python3 trader-broker/ticket.py approve --index 1 --reply "yes"`. This
@@ -110,6 +115,8 @@ P&L for each group, and count how many candidates each check skipped. Say plainl
 whether the week beat holding SPY. Do not dress up a loss.
 
 ## Save (end of every run)
+
+Write plain hyphens, never em dashes: the repository's tests reject them.
 
 The journal is `trader/journal/YYYY-MM-DD.md`, one per day, appended run by run
 with the New York time. Commit `trader/journal/`, `trader/state/`,
