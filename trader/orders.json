@@ -1,29 +1,29 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-01T14:59:33Z",
+  "created_at": "2026-12-01T15:28:39Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (RKLB orb 2026-12-01)",
+  "source": "trader/plan.json (EL orb 2026-12-01)",
   "orders": [
     {
-      "symbol": "RKLB",
+      "symbol": "EL",
       "side": "buy",
-      "qty": "156",
+      "qty": "46",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "58.83",
-      "stop_loss_stop_price": "55.77",
-      "why": "opening-range breakout on RKLB: 156 shares, bound by your position cap (156 x 1.66 = $258.96 at the stop)",
+      "take_profit_limit_price": "117.03",
+      "stop_loss_stop_price": "115.21",
+      "why": "opening-range breakout on EL: 46 shares, bound by your cash after the buffer (46 x 0.91 = $41.86 at the stop)",
       "plan": {
-        "entry": 57.43,
-        "stop": 55.77,
-        "target": 58.83,
-        "risk_per_share": 1.66,
-        "max_loss": 258.96,
+        "entry": 116.12,
+        "stop": 115.21,
+        "target": 117.03,
+        "risk_per_share": 0.91,
+        "max_loss": 41.86,
         "setup": "orb",
-        "entry_time": "9:50 AM",
+        "entry_time": "10:10 AM",
         "flat_by": "15:55"
       }
     }

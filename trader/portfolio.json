@@ -1,63 +1,75 @@
 {
-  "cash": 57681.58,
+  "cash": 10108.28,
   "positions": [
     {
-      "ticker": "WULF",
-      "shares": 699.0,
-      "lots": [
-        {
-          "id": "WULF-1",
-          "date": "2026-12-01",
-          "shares": 699.0,
-          "cost": 8961.18
-        }
-      ]
-    },
-    {
-      "ticker": "ASTS",
-      "shares": 298.0,
-      "lots": [
-        {
-          "id": "ASTS-1",
-          "date": "2026-12-01",
-          "shares": 298.0,
-          "cost": 8983.42
-        }
-      ]
-    },
-    {
       "ticker": "CIFR",
-      "shares": 967.0,
+      "shares": 967,
       "lots": [
         {
           "id": "CIFR-1",
           "date": "2026-12-01",
-          "shares": 967.0,
-          "cost": 6787.9
+          "shares": 967,
+          "cost": 6787.900015
         }
       ]
     },
     {
       "ticker": "MP",
-      "shares": 228.0,
+      "shares": 228,
       "lots": [
         {
           "id": "MP-1",
           "date": "2026-12-01",
-          "shares": 228.0,
+          "shares": 228,
           "cost": 8974.08
         }
       ]
     },
     {
       "ticker": "RKLB",
-      "shares": 156.0,
+      "shares": 156,
       "lots": [
         {
           "id": "RKLB-1",
           "date": "2026-12-01",
-          "shares": 156.0,
+          "shares": 156,
           "cost": 8957.52
+        }
+      ]
+    },
+    {
+      "ticker": "U",
+      "shares": 568.0,
+      "lots": [
+        {
+          "id": "U-1",
+          "date": "2026-12-01",
+          "shares": 568.0,
+          "cost": 29831.36
+        }
+      ]
+    },
+    {
+      "ticker": "CELH",
+      "shares": 873.0,
+      "lots": [
+        {
+          "id": "CELH-1",
+          "date": "2026-12-01",
+          "shares": 873.0,
+          "cost": 29869.89
+        }
+      ]
+    },
+    {
+      "ticker": "EL",
+      "shares": 46.0,
+      "lots": [
+        {
+          "id": "EL-1",
+          "date": "2026-12-01",
+          "shares": 46.0,
+          "cost": 5340.14
         }
       ]
     }

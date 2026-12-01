@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T14:59:50Z",
+  "as_of": "2026-12-01T15:28:31Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -10,7 +10,10 @@
     "CIFR": 7.01,
     "MP": 39.29,
     "RKLB": 57.425,
-    "FCX": 52.855
+    "FCX": 52.855,
+    "U": 52.49,
+    "CELH": 34.185,
+    "EL": 116.065
   },
   "detail": {
     "DDOG": {
@@ -60,6 +63,24 @@
       "time": "2026-12-01T14:59:49Z",
       "source": "yahoo",
       "fetched": "2026-12-01T14:59:50Z"
+    },
+    "U": {
+      "prev_close": 51.32,
+      "time": "2026-12-01T15:27:23Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T15:27:25Z"
+    },
+    "CELH": {
+      "prev_close": 32.16,
+      "time": "2026-12-01T15:28:05Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T15:28:07Z"
+    },
+    "EL": {
+      "prev_close": 114.94,
+      "time": "2026-12-01T15:28:23Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T15:28:31Z"
     }
   }
 }
