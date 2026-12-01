@@ -1,47 +1,46 @@
 {
-  "date": "2026-11-30",
-  "now_new_york": "2026-11-30 12:49",
+  "date": "2026-12-01",
+  "now_new_york": "2026-12-01 09:59",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "TXN",
+      "symbol": "RKLB",
       "side": "buy",
       "kind": "entry",
-      "amount": "31 shares",
-      "value_usd": 8932.96,
-      "entry_ref": 288.16,
+      "amount": "156 shares",
+      "value_usd": 8959.08,
+      "entry_ref": 57.43,
       "entry_ref_from": "plan",
-      "stop": 286.27,
-      "target": 291.94,
-      "risk_per_share": 1.89,
-      "max_loss": 58.59,
-      "reward_risk": 2.0,
-      "fingerprint": "49f51f504edde355",
-      "verdict": "PASS",
-      "reasons": [],
+      "stop": 55.77,
+      "target": 58.83,
+      "risk_per_share": 1.66,
+      "max_loss": 258.96,
+      "reward_risk": 0.84,
+      "fingerprint": "238c9b16422f603d",
+      "verdict": "BLOCK",
+      "reasons": [
+        "duplicate: a buy RKLB was already placed today"
+      ],
       "warnings": [],
       "info": [
-        "entry 288.16 (the plan's entry), stop 286.27, target 291.94: risk 1.89 a share",
-        "max loss $58.59 (limit $300), reward:risk 2.00 (min 1)",
-        "today before this: 7 of 10 trades, $1,048.89 of $3,000 daily loss"
+        "entry 57.43 (the plan's entry), stop 55.77, target 58.83: risk 1.66 a share",
+        "max loss $258.96 (limit $300), reward:risk 0.84 (min 0.75)",
+        "today before this: 5 of 10 trades, $1,311.12 of $3,000 daily loss"
       ]
     }
   ],
-  "pass": 1,
-  "block": 0,
-  "warnings": [
-    "no price for ASH: valued at its cost basis $19,959.66",
-    "no price for ASTS: valued at its cost basis $7,190.75"
-  ],
-  "cash_after": 46430.41,
+  "pass": 0,
+  "block": 1,
+  "warnings": [],
+  "cash_after": 100345.68,
   "today": {
-    "orders_placed": 7,
-    "entries_placed": 7,
-    "loss_at_risk": 1048.89,
+    "orders_placed": 5,
+    "entries_placed": 5,
+    "loss_at_risk": 1311.12,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-11-30T17:49:37Z",
-  "checked_at": "2026-11-30T17:49:38Z",
+  "prices_as_of": "2026-12-01T14:59:47Z",
+  "checked_at": "2026-12-01T14:59:48Z",
   "orders_file": "trader/orders.json"
 }

@@ -1,10 +1,16 @@
 {
-  "as_of": "2026-11-30T17:49:37Z",
+  "as_of": "2026-12-01T14:59:50Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
     "DDOG": 169.06,
-    "TXN": 287.885
+    "TXN": 287.885,
+    "WULF": 12.798,
+    "ASTS": 30.06,
+    "CIFR": 7.01,
+    "MP": 39.29,
+    "RKLB": 57.425,
+    "FCX": 52.855
   },
   "detail": {
     "DDOG": {
@@ -18,6 +24,42 @@
       "time": "2026-11-30T17:49:33Z",
       "source": "yahoo",
       "fetched": "2026-11-30T17:49:37Z"
+    },
+    "WULF": {
+      "prev_close": 11.91,
+      "time": "2026-12-01T14:57:38Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T14:57:38Z"
+    },
+    "ASTS": {
+      "prev_close": 28.59,
+      "time": "2026-12-01T14:57:53Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T14:57:54Z"
+    },
+    "CIFR": {
+      "prev_close": 6.32,
+      "time": "2026-12-01T14:58:10Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T14:58:10Z"
+    },
+    "MP": {
+      "prev_close": 37.125,
+      "time": "2026-12-01T14:58:53Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T14:59:00Z"
+    },
+    "RKLB": {
+      "prev_close": 54.27,
+      "time": "2026-12-01T14:59:31Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T14:59:33Z"
+    },
+    "FCX": {
+      "prev_close": 50.7039,
+      "time": "2026-12-01T14:59:49Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T14:59:50Z"
     }
   }
 }
