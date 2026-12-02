@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T15:27:51Z",
+  "as_of": "2026-12-02T17:50:29Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -22,7 +22,12 @@
     "NWL": 6.685,
     "TEVA": 40.38,
     "PWR": 681.94,
-    "RTX": 203.971
+    "RTX": 203.971,
+    "NXPI": 268.31,
+    "KO": 95.435,
+    "FTNT": 145.475,
+    "CSCO": 101.7,
+    "AZN": 186.64
   },
   "detail": {
     "DDOG": {
@@ -144,6 +149,36 @@
       "time": "2026-12-02T15:27:21Z",
       "source": "yahoo",
       "fetched": "2026-12-02T15:27:51Z"
+    },
+    "NXPI": {
+      "prev_close": 270.27,
+      "time": "2026-12-02T17:48:31Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T17:48:45Z"
+    },
+    "KO": {
+      "prev_close": 93.98,
+      "time": "2026-12-02T17:49:12Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T17:49:21Z"
+    },
+    "FTNT": {
+      "prev_close": 145.5,
+      "time": "2026-12-02T17:49:40Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T17:49:41Z"
+    },
+    "CSCO": {
+      "prev_close": 101.68,
+      "time": "2026-12-02T17:50:07Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T17:50:07Z"
+    },
+    "AZN": {
+      "prev_close": 181.46,
+      "time": "2026-12-02T17:49:55Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T17:50:29Z"
     }
   }
 }

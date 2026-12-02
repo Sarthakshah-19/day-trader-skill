@@ -1,7 +1,9 @@
-{"cash": 30257.87, "positions": [
- {"ticker": "NWL", "shares": 1485, "lots": [{"id": "NWL-1", "date": "2026-12-02", "shares": 1485, "cost": 9934.65}]},
+{"cash": 10119.82, "positions": [
+ {"ticker": "AZN", "shares": 3, "lots": [{"id": "AZN-1", "date": "2026-12-02", "shares": 3, "cost": 560.07}]},
+ {"ticker": "CSCO", "shares": 98, "lots": [{"id": "CSCO-1", "date": "2026-12-02", "shares": 98, "cost": 9966.6}]},
+ {"ticker": "FTNT", "shares": 68, "lots": [{"id": "FTNT-1", "date": "2026-12-02", "shares": 68, "cost": 9896.04}]},
+ {"ticker": "KO", "shares": 209, "lots": [{"id": "KO-1", "date": "2026-12-02", "shares": 209, "cost": 19942.78}]},
+ {"ticker": "NXPI", "shares": 37, "lots": [{"id": "NXPI-1", "date": "2026-12-02", "shares": 37, "cost": 9931.91}]},
  {"ticker": "PWR", "shares": 29, "lots": [{"id": "PWR-1", "date": "2026-12-02", "shares": 29, "cost": 19814.29}]},
- {"ticker": "SHOP", "shares": 69, "lots": [{"id": "SHOP-1", "date": "2026-12-02", "shares": 69, "cost": 9863.55}]},
- {"ticker": "SN", "shares": 40, "lots": [{"id": "SN-1", "date": "2026-12-02", "shares": 40, "cost": 9924.0}]},
  {"ticker": "TEVA", "shares": 494, "lots": [{"id": "TEVA-1", "date": "2026-12-02", "shares": 494, "cost": 19947.72}]}
 ]}
