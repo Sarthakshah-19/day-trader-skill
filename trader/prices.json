@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T14:58:16Z",
+  "as_of": "2026-12-02T15:27:51Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -21,7 +21,8 @@
     "SHOP": 142.975,
     "NWL": 6.685,
     "TEVA": 40.38,
-    "PWR": 681.94
+    "PWR": 681.94,
+    "RTX": 203.971
   },
   "detail": {
     "DDOG": {
@@ -137,6 +138,12 @@
       "time": "2026-12-02T14:58:14Z",
       "source": "yahoo",
       "fetched": "2026-12-02T14:58:16Z"
+    },
+    "RTX": {
+      "prev_close": 200.21,
+      "time": "2026-12-02T15:27:21Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T15:27:51Z"
     }
   }
 }

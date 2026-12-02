@@ -1,44 +1,44 @@
 {
   "date": "2026-12-02",
-  "now_new_york": "2026-12-02 09:58",
+  "now_new_york": "2026-12-02 10:27",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "PWR",
+      "symbol": "RTX",
       "side": "buy",
       "kind": "entry",
-      "amount": "29 shares",
-      "value_usd": 19776.26,
-      "entry_ref": 681.94,
-      "entry_ref_from": "plan",
-      "stop": 657.52,
-      "target": 703.8,
-      "risk_per_share": 24.42,
-      "max_loss": 708.18,
-      "reward_risk": 0.9,
-      "fingerprint": "e75f48893896ffb4",
+      "amount": "49 shares",
+      "value_usd": 9994.53,
+      "entry_ref": 203.97,
+      "entry_ref_from": "price",
+      "stop": 202.08,
+      "target": 205.76,
+      "risk_per_share": 1.89,
+      "max_loss": 92.61,
+      "reward_risk": 0.95,
+      "fingerprint": "ba6e97d98b5689b3",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 681.94 (the plan's entry), stop 657.52, target 703.80: risk 24.42 a share",
-        "max loss $708.18, reward:risk 0.90 (min 0.75)",
-        "today before this: 4 of 10 trades, $1,249.15 of $5,000 daily loss"
+        "entry 203.97 (the latest price), stop 202.08, target 205.76: risk 1.89 a share",
+        "max loss $92.61, reward:risk 0.95 (min 0.75)",
+        "today before this: 5 of 10 trades, $1,957.33 of $5,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 30295.9,
+  "cash_after": 20263.34,
   "today": {
-    "orders_placed": 4,
-    "entries_placed": 4,
-    "loss_at_risk": 1249.15,
+    "orders_placed": 5,
+    "entries_placed": 5,
+    "loss_at_risk": 1957.33,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-02T14:58:16Z",
-  "checked_at": "2026-12-02T14:58:16Z",
+  "prices_as_of": "2026-12-02T15:27:51Z",
+  "checked_at": "2026-12-02T15:27:51Z",
   "orders_file": "trader/orders.json"
 }

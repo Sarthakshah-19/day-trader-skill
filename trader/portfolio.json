@@ -1,65 +1,7 @@
-{
-  "cash": 30257.87,
-  "positions": [
-    {
-      "ticker": "SN",
-      "shares": 40.0,
-      "lots": [
-        {
-          "id": "SN-1",
-          "date": "2026-12-02",
-          "shares": 40.0,
-          "cost": 9924.0
-        }
-      ]
-    },
-    {
-      "ticker": "SHOP",
-      "shares": 69.0,
-      "lots": [
-        {
-          "id": "SHOP-1",
-          "date": "2026-12-02",
-          "shares": 69.0,
-          "cost": 9863.55
-        }
-      ]
-    },
-    {
-      "ticker": "NWL",
-      "shares": 1485.0,
-      "lots": [
-        {
-          "id": "NWL-1",
-          "date": "2026-12-02",
-          "shares": 1485.0,
-          "cost": 9934.65
-        }
-      ]
-    },
-    {
-      "ticker": "TEVA",
-      "shares": 494.0,
-      "lots": [
-        {
-          "id": "TEVA-1",
-          "date": "2026-12-02",
-          "shares": 494.0,
-          "cost": 19947.72
-        }
-      ]
-    },
-    {
-      "ticker": "PWR",
-      "shares": 29.0,
-      "lots": [
-        {
-          "id": "PWR-1",
-          "date": "2026-12-02",
-          "shares": 29.0,
-          "cost": 19814.29
-        }
-      ]
-    }
-  ]
-}
+{"cash": 30257.87, "positions": [
+ {"ticker": "NWL", "shares": 1485, "lots": [{"id": "NWL-1", "date": "2026-12-02", "shares": 1485, "cost": 9934.65}]},
+ {"ticker": "PWR", "shares": 29, "lots": [{"id": "PWR-1", "date": "2026-12-02", "shares": 29, "cost": 19814.29}]},
+ {"ticker": "SHOP", "shares": 69, "lots": [{"id": "SHOP-1", "date": "2026-12-02", "shares": 69, "cost": 9863.55}]},
+ {"ticker": "SN", "shares": 40, "lots": [{"id": "SN-1", "date": "2026-12-02", "shares": 40, "cost": 9924.0}]},
+ {"ticker": "TEVA", "shares": 494, "lots": [{"id": "TEVA-1", "date": "2026-12-02", "shares": 494, "cost": 19947.72}]}
+]}
