@@ -526,6 +526,36 @@ def cmd_approve(a):
     return 0
 
 
+def cmd_autopilot(a):
+    """Record the owner's standing paper authorization (trader/AUTOPILOT.md) for one order.
+
+    Not a typed yes: it is marked as the standing authorization, and it only works on a
+    paper config, on a weekday inside the authorized dates, for an order the risk check passed.
+    """
+    orders, cfg, risk, state, today, now = _load(a)
+    if not cfg.get("paper", True) or str(cfg.get("broker", "alpaca")).lower() != "alpaca":
+        raise TicketError("standing authorization covers the Alpaca paper account only")
+    if not (a.start <= today <= a.end):
+        raise TicketError("today (%s) is outside the authorized dates %s to %s" % (today, a.start, a.end))
+    order = _pick(orders, a.index)
+    ready, label, rv = status_of(order, risk, state, today)
+    if not ready:
+        raise TicketError("order %d is not ready: %s" % (a.index, label))
+    loss, stop = max_loss(order)
+    note = "standing paper authorization, %s (%s to %s)" % (a.source, a.start, a.end)
+    rec = {"at": ny_iso(now), "date": today, "index": a.index, "fingerprint": fingerprint(order),
+           "symbol": str(order.get("symbol", "")).upper(), "side": order.get("side"),
+           "qty": order.get("qty"), "kind": kind_of(order, rv), "max_loss": loss, "stop": stop,
+           "plain": plain(order), "status": "approved", "reply": note, "authorization": "standing",
+           "paper": True, "broker": "alpaca"}
+    state.setdefault("orders", []).append(rec)
+    write_json(a.state, state)
+    print("Recorded the %s for order %d: %s." % (note, a.index, plain(order)))
+    print("Now call place_stock_order with exactly:")
+    print(json.dumps(tool_input(order), indent=2))
+    return 0
+
+
 def cmd_decline(a):
     orders, cfg, risk, state, today, now = _load(a)
     order = _pick(orders, a.index)
@@ -669,6 +699,12 @@ def main(argv=None):
     common(p)
     p.add_argument("--index", type=int, required=True)
     p.add_argument("--reply", required=True, help="the user's reply, word for word")
+    p = sub.add_parser("autopilot", help="record the owner's standing paper authorization for one order")
+    common(p)
+    p.add_argument("--index", type=int, required=True)
+    p.add_argument("--source", default="trader/AUTOPILOT.md")
+    p.add_argument("--start", default="2026-11-30")
+    p.add_argument("--end", default="2026-12-04")
     p = sub.add_parser("decline", help="record a no")
     common(p)
     p.add_argument("--index", type=int, required=True)
@@ -709,7 +745,7 @@ def main(argv=None):
         ap.print_help()
         return 1
     try:
-        return {"show": cmd_show, "approve": cmd_approve, "decline": cmd_decline, "result": cmd_result,
+        return {"show": cmd_show, "approve": cmd_approve, "autopilot": cmd_autopilot, "decline": cmd_decline, "result": cmd_result,
                 "fill": cmd_fill, "flatten": cmd_flatten, "log": cmd_log}[a.cmd](a)
     except TicketError as e:
         print("ticket.py: %s" % e, file=sys.stderr)

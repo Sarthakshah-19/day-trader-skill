@@ -81,8 +81,11 @@ keeps some slots for breakouts that trigger later. With no slots left, skip to
       If either step refuses, note why and move on. Journal the size tier.
    6. `python3 trader-risk/check.py`. Only a PASS goes on.
    7. `python3 trader-broker/ticket.py show`, then
-      `python3 trader-broker/ticket.py approve --index 1 --reply "yes"`. This
-      records the standing paper authorization for this one order.
+      `python3 trader-broker/ticket.py autopilot --index 1`. This records the
+      owner's standing paper authorization (this file) for this one order. It
+      refuses outside the week's dates or on a non-paper config. Never type a
+      "yes" on the owner's behalf with `approve`: that command is for a reply
+      the owner actually typed.
    8. Call `place_stock_order` with exactly the JSON the ticket printed. Leave
       out `why` and `plan`, which never go to Alpaca.
    9. Record the result with `python3 trader-broker/ticket.py result --index 1
