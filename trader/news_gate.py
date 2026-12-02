@@ -41,7 +41,8 @@ EVENTS = (
     ("fda", r"\b(fda|pdufa|complete response letter|crl|topline|top-line|phase (1|2|3|i|ii|iii)\b[^.]*\b(data|results|trial))\b"),
     ("dilution", r"\b(public offering|priced? (an? )?(\$[\d.,]+ ?\w* )?offering|proposed offering|at-the-market|atm program"
                  r"|secondary offering|share sale|convertible (senior )?notes)\b"),
-    ("legal", r"\b(sec (probe|investigation|charges|subpoena)|doj|department of justice|subpoena|indict\w*|fraud|class action)\b"),
+    ("legal", r"\b(sec (probe|investigation|charges|subpoena)|doj|department of justice|subpoena|indict\w*"
+              r"|fraud (charges?|probe|investigation|lawsuit|allegations?)|(charged|accused|sued) (with|of|for) fraud|class action)\b"),
     ("buyout", r"\b(to be acquired|agrees? to be (bought|acquired)|take[- ]private|go[- ]private|tender offer"
                r"|definitive (merger )?agreement to be acquired|buyout)\b"),
 )
@@ -60,6 +61,10 @@ def company_words(sym):
         name = ""
     words = [w for w in re.findall(r"[A-Za-z][A-Za-z'&-]+", name) if w.lower().strip("'") not in STOP and len(w) > 2]
     return name, words[:2]
+
+
+OPINION = re.compile(r"\?\s*$|\b(since (its |the )?last earnings|buy before|should you|is it time|time for you"
+                     r"|stock to (buy|watch)|what to expect|here'?s why|what investors)\b", re.I)
 
 
 def about_company(title, sym, words):
@@ -83,7 +88,7 @@ def main():
     name, words = company_words(sym)
     for it in items:
         title = it.get("title") or ""
-        if not about_company(title, sym, words):
+        if not about_company(title, sym, words) or OPINION.search(title):
             continue
         for label, rx in EVENTS:
             if re.search(rx, title, re.I):
