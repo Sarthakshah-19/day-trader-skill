@@ -1297,6 +1297,76 @@
       "qty": "3",
       "price": 186.69,
       "plain": "BUY 3 AZN at 186.69"
+    },
+    {
+      "at": "2026-12-02T15:44:35-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "NXPI",
+      "side": "sell",
+      "qty": "37",
+      "price": 265.2141,
+      "plain": "SELL 37 NXPI at 265.21"
+    },
+    {
+      "at": "2026-12-02T15:44:35-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "FTNT",
+      "side": "sell",
+      "qty": "68",
+      "price": 147.36,
+      "plain": "SELL 68 FTNT at 147.36"
+    },
+    {
+      "at": "2026-12-02T15:44:35-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "KO",
+      "side": "sell",
+      "qty": "209",
+      "price": 94.88,
+      "plain": "SELL 209 KO at 94.88"
+    },
+    {
+      "at": "2026-12-02T15:44:35-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "AZN",
+      "side": "sell",
+      "qty": "3",
+      "price": 186.67,
+      "plain": "SELL 3 AZN at 186.67"
+    },
+    {
+      "at": "2026-12-02T15:44:35-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "CSCO",
+      "side": "sell",
+      "qty": "98",
+      "price": 101.5603,
+      "plain": "SELL 98 CSCO at 101.56"
+    },
+    {
+      "at": "2026-12-02T15:44:35-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "PWR",
+      "side": "sell",
+      "qty": "29",
+      "price": 681.55,
+      "plain": "SELL 29 PWR at 681.55"
+    },
+    {
+      "at": "2026-12-02T15:44:35-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "TEVA",
+      "side": "sell",
+      "qty": "494",
+      "price": 40.01,
+      "plain": "SELL 494 TEVA at 40.01"
     }
   ]
 }
