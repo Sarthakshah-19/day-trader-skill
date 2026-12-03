@@ -13,7 +13,7 @@ person must type yes for each order. Every other rule in the skills still holds.
   call `get_account_info`. If the account is not ACTIVE, or anything suggests a
   live account, place nothing and write that down in the journal.
 - **Limits** come from `trader/config.json`, checked by `trader-risk/check.py`:
-  10 trades a day, no max loss per trade (from Tuesday 2026-12-01 10:21), $5,000 max loss per day, entries
+  10 trades a day (15 on Friday 2026-12-04), no max loss per trade (from Tuesday 2026-12-01 10:21), $5,000 max loss per day, entries
   09:45 to 15:30 New York time, flat by 15:55. Never edit the config or the
   limits during a run.
 - **Never** use option, crypto, close-all or cancel-all tools. No shorts, no
@@ -40,6 +40,15 @@ day after the 9:51 run, 8 after the 10:21 run, 10 after the 12:43 run. That
 keeps some slots for breakouts that trigger later. With no slots left, skip to
 "Save".
 
+**Friday 2026-12-04 (the owner's rules for the last day):** entry runs come
+through the day instead of at three fixed times (about 9:50, 10:20, 10:50,
+11:50, 12:20, 12:50, 13:50, 14:20 and 14:50). Slots for each run = 15 minus
+today's entries, at most 4 per run, so later breakouts still get a chance.
+The first run starts as the first 5-minute bar after the opening range
+closes (9:50), the earliest a breakout can be confirmed. After-earnings
+movers are allowed: `news_gate.py` no longer skips a report that is already
+out, only one still to come during today's session.
+
 1. `python3 trader-scanner/scan.py orb --quiet` writes `trader/watchlist.json`.
 2. `python3 trader/pick.py --exclude SYM1,SYM2,...` with every symbol already
    traded today. It fetches a live price for each breakout and keeps only the
@@ -56,8 +65,9 @@ keeps some slots for breakouts that trigger later. With no slots left, skip to
       Monday's trades used 2R.
    3. **News check** (from Wednesday 2026-12-02): `python3 trader/news_gate.py SYMBOL`.
       Exit 0 means clear, exit 1 means skip. It skips only for a real event
-      at THIS company in the last 24 hours: an earnings report, results,
-      guidance or earnings date; a trading halt; an FDA decision or trial
+      at THIS company in the last 24 hours: an earnings report still to come
+      during today's session (from Friday 2026-12-04; before that, any
+      report, results, guidance or earnings date); a trading halt; an FDA decision or trial
       readout; a share offering; an SEC/DOJ probe or charges; or the company
       agreeing to be acquired. Opinion pieces, analyst notes, sector articles
       and other companies' news never cause a skip. Journal the line it prints.
