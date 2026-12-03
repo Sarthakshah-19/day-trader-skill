@@ -1,29 +1,29 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-03T15:27:29Z",
+  "created_at": "2026-12-03T17:50:38Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (TER orb 2026-12-03)",
+  "source": "trader/plan.json (CIEN orb 2026-12-03)",
   "orders": [
     {
-      "symbol": "TER",
+      "symbol": "CIEN",
       "side": "buy",
-      "qty": "39",
+      "qty": "33",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "256.82",
-      "stop_loss_stop_price": "243.98",
-      "why": "opening-range breakout on TER: 39 shares, bound by your max order (39 x 7.30 = $284.70 at the stop)",
+      "take_profit_limit_price": "306.86",
+      "stop_loss_stop_price": "298.50",
+      "why": "opening-range breakout on CIEN: 33 shares, bound by your max order (33 x 4.18 = $137.94 at the stop)",
       "plan": {
-        "entry": 251.28,
-        "stop": 243.98,
-        "target": 256.82,
-        "risk_per_share": 7.3,
-        "max_loss": 284.7,
+        "entry": 302.68,
+        "stop": 298.5,
+        "target": 306.86,
+        "risk_per_share": 4.18,
+        "max_loss": 137.94,
         "setup": "orb",
-        "entry_time": "10:20 AM",
+        "entry_time": "11:50 AM",
         "flat_by": "15:55"
       }
     }

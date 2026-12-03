@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "TER",
+  "symbol": "CIEN",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "10:20 AM",
-  "bar_start": "10:15",
-  "bar_index": 9,
-  "price": 250.4,
-  "level": 246.93,
+  "time": "11:50 AM",
+  "bar_start": "11:45",
+  "bar_index": 27,
+  "price": 302.68,
+  "level": 302.47,
   "interval": "5m",
   "opening_range": {
-    "high": 246.93,
-    "low": 241.03,
+    "high": 302.47,
+    "low": 294.53,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T15:27:21Z",
-  "reason": "the 10:15 bar closed above the range high"
+  "checked_at": "2026-12-03T17:50:32Z",
+  "reason": "the 11:45 bar closed above the range high"
 }

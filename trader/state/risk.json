@@ -1,44 +1,44 @@
 {
   "date": "2026-12-03",
-  "now_new_york": "2026-12-03 10:27",
+  "now_new_york": "2026-12-03 12:50",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "TER",
+      "symbol": "CIEN",
       "side": "buy",
       "kind": "entry",
-      "amount": "39 shares",
-      "value_usd": 9799.92,
-      "entry_ref": 251.28,
+      "amount": "33 shares",
+      "value_usd": 9988.44,
+      "entry_ref": 302.68,
       "entry_ref_from": "plan",
-      "stop": 243.98,
-      "target": 256.82,
-      "risk_per_share": 7.3,
-      "max_loss": 284.7,
-      "reward_risk": 0.76,
-      "fingerprint": "fd50d7273c1e918b",
+      "stop": 298.5,
+      "target": 306.86,
+      "risk_per_share": 4.18,
+      "max_loss": 137.94,
+      "reward_risk": 1.0,
+      "fingerprint": "24e64b83e509a490",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 251.28 (the plan's entry), stop 243.98, target 256.82: risk 7.30 a share",
-        "max loss $284.70, reward:risk 0.76 (min 0.75)",
-        "today before this: 7 of 10 trades, $1,018.56 of $5,000 daily loss"
+        "entry 302.68 (the plan's entry), stop 298.50, target 306.86: risk 4.18 a share",
+        "max loss $137.94, reward:risk 1.00 (min 0.75)",
+        "today before this: 9 of 10 trades, $1,421.46 of $5,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 20783.27,
+  "cash_after": 50694.46,
   "today": {
-    "orders_placed": 7,
-    "entries_placed": 7,
-    "loss_at_risk": 1018.56,
+    "orders_placed": 9,
+    "entries_placed": 9,
+    "loss_at_risk": 1421.46,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-03T15:27:28Z",
-  "checked_at": "2026-12-03T15:27:29Z",
+  "prices_as_of": "2026-12-03T17:50:37Z",
+  "checked_at": "2026-12-03T17:50:38Z",
   "orders_file": "trader/orders.json"
 }
