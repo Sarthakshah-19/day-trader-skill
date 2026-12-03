@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-02",
-  "now_new_york": "2026-12-02 12:50",
+  "date": "2026-12-03",
+  "now_new_york": "2026-12-03 09:58",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "AZN",
+      "symbol": "TEVA",
       "side": "buy",
       "kind": "entry",
-      "amount": "3 shares",
-      "value_usd": 561.12,
-      "entry_ref": 187.04,
+      "amount": "489 shares",
+      "value_usd": 19990.32,
+      "entry_ref": 40.88,
       "entry_ref_from": "plan",
-      "stop": 185.33,
-      "target": 188.75,
-      "risk_per_share": 1.71,
-      "max_loss": 5.13,
+      "stop": 40.07,
+      "target": 41.69,
+      "risk_per_share": 0.81,
+      "max_loss": 396.09,
       "reward_risk": 1.0,
-      "fingerprint": "4663cee1785b4b98",
+      "fingerprint": "aa778c3f782352cc",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 187.04 (the plan's entry), stop 185.33, target 188.75: risk 1.71 a share",
-        "max loss $5.13, reward:risk 1.00 (min 0.75)",
-        "today before this: 9 of 10 trades, $2,357.87 of $5,000 daily loss"
+        "entry 40.88 (the plan's entry), stop 40.07, target 41.69: risk 0.81 a share",
+        "max loss $396.09, reward:risk 1.00 (min 0.75)",
+        "today before this: 5 of 10 trades, $579.02 of $5,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 10118.77,
+  "cash_after": 79833.14,
   "today": {
-    "orders_placed": 9,
-    "entries_placed": 9,
-    "loss_at_risk": 2357.87,
+    "orders_placed": 5,
+    "entries_placed": 5,
+    "loss_at_risk": 579.02,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-02T17:50:29Z",
-  "checked_at": "2026-12-02T17:50:29Z",
+  "prices_as_of": "2026-12-03T14:58:00Z",
+  "checked_at": "2026-12-03T14:58:00Z",
   "orders_file": "trader/orders.json"
 }

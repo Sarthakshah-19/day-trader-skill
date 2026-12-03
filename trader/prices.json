@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T17:50:29Z",
+  "as_of": "2026-12-03T14:58:00Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -20,14 +20,18 @@
     "SN": 247.38,
     "SHOP": 142.975,
     "NWL": 6.685,
-    "TEVA": 40.38,
+    "TEVA": 40.82,
     "PWR": 681.94,
     "RTX": 203.971,
     "NXPI": 268.31,
-    "KO": 95.435,
+    "KO": 94.44,
     "FTNT": 145.475,
     "CSCO": 101.7,
-    "AZN": 186.64
+    "AZN": 186.64,
+    "CAH": 268.19,
+    "SBUX": 109.98,
+    "ISRG": 417.395,
+    "CCEP": 118.625
   },
   "detail": {
     "DDOG": {
@@ -133,10 +137,10 @@
       "fetched": "2026-12-02T14:57:40Z"
     },
     "TEVA": {
-      "prev_close": 39.32,
-      "time": "2026-12-02T14:57:51Z",
+      "prev_close": 40.05,
+      "time": "2026-12-03T14:57:57Z",
       "source": "yahoo",
-      "fetched": "2026-12-02T14:57:57Z"
+      "fetched": "2026-12-03T14:58:00Z"
     },
     "PWR": {
       "prev_close": 652.45,
@@ -157,10 +161,10 @@
       "fetched": "2026-12-02T17:48:45Z"
     },
     "KO": {
-      "prev_close": 93.98,
-      "time": "2026-12-02T17:49:12Z",
+      "prev_close": 94.59,
+      "time": "2026-12-03T14:56:55Z",
       "source": "yahoo",
-      "fetched": "2026-12-02T17:49:21Z"
+      "fetched": "2026-12-03T14:57:01Z"
     },
     "FTNT": {
       "prev_close": 145.5,
@@ -179,6 +183,30 @@
       "time": "2026-12-02T17:49:55Z",
       "source": "yahoo",
       "fetched": "2026-12-02T17:50:29Z"
+    },
+    "CAH": {
+      "prev_close": 268.875,
+      "time": "2026-12-03T14:56:12Z",
+      "source": "yahoo",
+      "fetched": "2026-12-03T14:56:31Z"
+    },
+    "SBUX": {
+      "prev_close": 110.01,
+      "time": "2026-12-03T14:57:13Z",
+      "source": "yahoo",
+      "fetched": "2026-12-03T14:57:16Z"
+    },
+    "ISRG": {
+      "prev_close": 420.49,
+      "time": "2026-12-03T14:57:29Z",
+      "source": "yahoo",
+      "fetched": "2026-12-03T14:57:35Z"
+    },
+    "CCEP": {
+      "prev_close": 118.45,
+      "time": "2026-12-03T14:57:46Z",
+      "source": "yahoo",
+      "fetched": "2026-12-03T14:57:50Z"
     }
   }
 }

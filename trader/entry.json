@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "AZN",
+  "symbol": "TEVA",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "status": "triggered",
-  "time": "10:25 AM",
-  "bar_start": "10:20",
-  "bar_index": 10,
-  "price": 187.04,
-  "level": 186.68,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 40.88,
+  "level": 40.5,
   "interval": "5m",
   "opening_range": {
-    "high": 186.68,
-    "low": 183.99,
+    "high": 40.5,
+    "low": 39.65,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T17:50:25Z",
-  "reason": "the 10:20 bar closed above the range high"
+  "checked_at": "2026-12-03T14:57:57Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
