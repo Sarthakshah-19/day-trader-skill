@@ -1,7 +1,4 @@
-{"cash": 30770.1, "positions": [
- {"ticker": "CIEN", "shares": 33, "lots": [{"id": "CIEN-1", "date": "2026-12-03", "shares": 33, "cost": 9977.55}]},
- {"ticker": "ISRG", "shares": 23, "lots": [{"id": "ISRG-1", "date": "2026-12-03", "shares": 23, "cost": 9597.619998}]},
- {"ticker": "MA", "shares": 30, "lots": [{"id": "MA-1", "date": "2026-12-03", "shares": 30, "cost": 19935.24999}]},
- {"ticker": "SBUX", "shares": 90, "lots": [{"id": "SBUX-1", "date": "2026-12-03", "shares": 90, "cost": 9905.4}]},
- {"ticker": "TEVA", "shares": 489, "lots": [{"id": "TEVA-1", "date": "2026-12-03", "shares": 489, "cost": 19985.43}]}
-]}
+{
+  "cash": 99614.86,
+  "positions": []
+}

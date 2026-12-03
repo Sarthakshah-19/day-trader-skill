@@ -1727,6 +1727,36 @@
       "qty": "33",
       "price": 302.35,
       "plain": "BUY 33 CIEN at 302.35"
+    },
+    {
+      "at": "2026-12-03T15:44:15-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "MA",
+      "side": "sell",
+      "qty": "30",
+      "price": 665.54,
+      "plain": "SELL 30 MA at 665.54"
+    },
+    {
+      "at": "2026-12-03T15:44:15-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "ISRG",
+      "side": "sell",
+      "qty": "23",
+      "price": 417.19,
+      "plain": "SELL 23 ISRG at 417.19"
+    },
+    {
+      "at": "2026-12-03T15:44:15-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "SBUX",
+      "side": "sell",
+      "qty": "90",
+      "price": 109.638,
+      "plain": "SELL 90 SBUX at 109.64"
     }
   ]
 }
