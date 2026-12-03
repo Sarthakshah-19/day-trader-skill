@@ -30,7 +30,7 @@ import urllib.request
 UA = "Mozilla/5.0 (compatible; day-trader-skill/2.0; autopilot news gate)"
 
 EVENTS = (
-    ("earnings", r"\b(reports?|reported|posts?|posted|delivers?|announces?)\b[^.]*\b(results|earnings|quarter|q[1-4]|revenue|eps)\b"
+    ("earnings", r"\b(reports?|reported|posts?|posted|delivers?|announces?)\b[^.]*\b(results|earnings|revenue|eps)\b"
                  r"|\b(q[1-4]|first|second|third|fourth|fiscal)[- ](quarter )?(results|earnings)\b"
                  r"|\bearnings (preview|date|call|release|report|day|week|beat|miss)\b"
                  r"|\b(ahead of|before|into|after) (its |the |q[1-4] )?(earnings|results|report)\b"
