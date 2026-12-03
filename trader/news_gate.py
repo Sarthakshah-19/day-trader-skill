@@ -46,6 +46,9 @@ EVENTS = (
     ("buyout", r"\b(to be acquired|agrees? to be (bought|acquired)|take[- ]private|go[- ]private|tender offer"
                r"|definitive (merger )?agreement to be acquired|buyout)\b"),
 )
+# An earnings report still to come inside today's session (during market hours).
+UPCOMING = (r"\b(to report|will report|set to report|reports? (today|this morning|at noon|during)|ahead of (its |the |q[1-4] )?"
+            r"(earnings|results|report) (today|this morning))\b")
 STOP = {"inc", "corp", "corporation", "company", "co", "ltd", "plc", "holdings", "group", "the", "and",
         "technologies", "technology", "class", "common", "stock", "shares", "sa", "nv", "ag", "se", "lp"}
 
@@ -86,14 +89,22 @@ def main():
         print("%s: CLEAR (news unavailable: %s)" % (sym, (out.stderr or "no output").strip()[:120]))
         return 0
     name, words = company_words(sym)
+    reported = []
     for it in items:
         title = it.get("title") or ""
         if not about_company(title, sym, words) or OPINION.search(title):
             continue
         for label, rx in EVENTS:
             if re.search(rx, title, re.I):
+                if label == "earnings" and not re.search(UPCOMING, title, re.I):
+                    # From Friday 2026-12-04: a report that is already out is no reason to skip.
+                    # The stock is an after-earnings mover; the breakout and stop handle it.
+                    reported.append(title[:90])
+                    break
                 print("%s: SKIP (%s) %s  [%s]" % (sym, label, title, (it.get("time") or "")[:16]))
                 return 1
+    for note in reported[:1]:
+        print("%s: earnings already reported, allowed (after-earnings mover): %s" % (sym, note))
     print("%s: CLEAR (%d headlines, none is a %s event)" % (sym, len(items), name or sym))
     return 0
 
