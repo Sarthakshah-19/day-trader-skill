@@ -1,29 +1,29 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-03T14:58:00Z",
+  "created_at": "2026-12-03T15:27:29Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (TEVA orb 2026-12-03)",
+  "source": "trader/plan.json (TER orb 2026-12-03)",
   "orders": [
     {
-      "symbol": "TEVA",
+      "symbol": "TER",
       "side": "buy",
-      "qty": "489",
+      "qty": "39",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "41.69",
-      "stop_loss_stop_price": "40.07",
-      "why": "opening-range breakout on TEVA: 489 shares, bound by your max order (489 x 0.81 = $396.09 at the stop)",
+      "take_profit_limit_price": "256.82",
+      "stop_loss_stop_price": "243.98",
+      "why": "opening-range breakout on TER: 39 shares, bound by your max order (39 x 7.30 = $284.70 at the stop)",
       "plan": {
-        "entry": 40.88,
-        "stop": 40.07,
-        "target": 41.69,
-        "risk_per_share": 0.81,
-        "max_loss": 396.09,
+        "entry": 251.28,
+        "stop": 243.98,
+        "target": 256.82,
+        "risk_per_share": 7.3,
+        "max_loss": 284.7,
         "setup": "orb",
-        "entry_time": "9:50 AM",
+        "entry_time": "10:20 AM",
         "flat_by": "15:55"
       }
     }

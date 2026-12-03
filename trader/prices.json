@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T14:58:00Z",
+  "as_of": "2026-12-03T15:27:28Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -31,7 +31,9 @@
     "CAH": 268.19,
     "SBUX": 109.98,
     "ISRG": 417.395,
-    "CCEP": 118.625
+    "CCEP": 118.625,
+    "WMT": 126.09,
+    "TER": 251.28
   },
   "detail": {
     "DDOG": {
@@ -207,6 +209,18 @@
       "time": "2026-12-03T14:57:46Z",
       "source": "yahoo",
       "fetched": "2026-12-03T14:57:50Z"
+    },
+    "WMT": {
+      "prev_close": 126.64,
+      "time": "2026-12-03T15:27:09Z",
+      "source": "yahoo",
+      "fetched": "2026-12-03T15:27:09Z"
+    },
+    "TER": {
+      "prev_close": 241.0,
+      "time": "2026-12-03T15:27:24Z",
+      "source": "yahoo",
+      "fetched": "2026-12-03T15:27:28Z"
     }
   }
 }
