@@ -42,8 +42,12 @@ keeps some slots for breakouts that trigger later. With no slots left, skip to
 
 **Friday 2026-12-04 (the owner's rules for the last day):** entry runs come
 through the day instead of at three fixed times (about 9:50, 10:20, 10:50,
-11:50, 12:20, 12:50, 13:50, 14:20 and 14:50). Slots for each run = 15 minus
-today's entries, at most 4 per run, so later breakouts still get a chance.
+11:50, 12:20, 12:50, 13:50, 14:20 and 14:50). The owner asked to trade the
+first 15 breakouts: slots for each run = 15 minus today's entries, with no
+per-run cap. Size with `python3 trader/odds_size.py --split N`, where N = the
+smaller of the slots still open and the picks still left to try in this
+run (this trade included), so the cash is shared
+and the last entries of a busy run are not squeezed to a few shares.
 The first run starts as the first 5-minute bar after the opening range
 closes (9:50), the earliest a breakout can be confirmed. After-earnings
 movers are allowed: `news_gate.py` no longer skips a report that is already
