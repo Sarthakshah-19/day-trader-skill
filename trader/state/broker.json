@@ -2419,6 +2419,46 @@
       "qty": "21",
       "price": 186.98,
       "plain": "BUY 21 AMT at 186.98"
+    },
+    {
+      "at": "2026-12-04T15:44:16-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "LEGN",
+      "side": "sell",
+      "qty": "608",
+      "price": 19.41,
+      "plain": "SELL 608 LEGN at 19.41"
+    },
+    {
+      "at": "2026-12-04T15:44:16-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "SGRY",
+      "side": "sell",
+      "qty": "378",
+      "price": 26.48,
+      "plain": "SELL 378 SGRY at 26.48"
+    },
+    {
+      "at": "2026-12-04T15:44:16-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "VSXY",
+      "side": "sell",
+      "qty": "83",
+      "price": 75.33,
+      "plain": "SELL 83 VSXY at 75.33"
+    },
+    {
+      "at": "2026-12-04T15:44:16-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "ZTS",
+      "side": "sell",
+      "qty": "66",
+      "price": 81.0,
+      "plain": "SELL 66 ZTS at 81.00"
     }
   ]
 }
