@@ -1,7 +1,53 @@
-{"cash": 55584.52, "positions": [
-  {"ticker": "HCA", "shares": 21, "lots": [{"id": "HCA-1", "date": "2026-12-04", "shares": 21, "cost": 9921.03}]},
-  {"ticker": "LEGN", "shares": 608, "lots": [{"id": "LEGN-1", "date": "2026-12-04", "shares": 608, "cost": 11989.76}]},
-  {"ticker": "SGRY", "shares": 378, "lots": [{"id": "SGRY-1", "date": "2026-12-04", "shares": 378, "cost": 9960.3}]},
-  {"ticker": "VSXY", "shares": 83, "lots": [{"id": "VSXY-1", "date": "2026-12-04", "shares": 83, "cost": 6348.67}]},
-  {"ticker": "ZTS", "shares": 66, "lots": [{"id": "ZTS-1", "date": "2026-12-04", "shares": 66, "cost": 5400.12}]}
-]}
+{
+  "cash": 65391.73,
+  "positions": [
+    {
+      "ticker": "LEGN",
+      "shares": 608,
+      "lots": [
+        {
+          "id": "LEGN-1",
+          "date": "2026-12-04",
+          "shares": 608,
+          "cost": 11989.76
+        }
+      ]
+    },
+    {
+      "ticker": "SGRY",
+      "shares": 378,
+      "lots": [
+        {
+          "id": "SGRY-1",
+          "date": "2026-12-04",
+          "shares": 378,
+          "cost": 9960.3
+        }
+      ]
+    },
+    {
+      "ticker": "VSXY",
+      "shares": 83,
+      "lots": [
+        {
+          "id": "VSXY-1",
+          "date": "2026-12-04",
+          "shares": 83,
+          "cost": 6348.67
+        }
+      ]
+    },
+    {
+      "ticker": "ZTS",
+      "shares": 66,
+      "lots": [
+        {
+          "id": "ZTS-1",
+          "date": "2026-12-04",
+          "shares": 66,
+          "cost": 5400.12
+        }
+      ]
+    }
+  ]
+}
