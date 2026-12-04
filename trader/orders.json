@@ -1,29 +1,29 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-04T14:58:27Z",
+  "created_at": "2026-12-04T15:27:45Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (LEGN orb 2026-12-04)",
+  "source": "trader/plan.json (AMT orb 2026-12-04)",
   "orders": [
     {
-      "symbol": "LEGN",
+      "symbol": "AMT",
       "side": "buy",
-      "qty": "608",
+      "qty": "29",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "20.45",
-      "stop_loss_stop_price": "18.83",
-      "why": "opening-range breakout on LEGN: 608 shares, bound by your max order (608 x 0.85 = $516.80 at the stop)",
+      "take_profit_limit_price": "188.04",
+      "stop_loss_stop_price": "185.76",
+      "why": "opening-range breakout on AMT: 29 shares, bound by your max order (29 x 1.22 = $35.38 at the stop)",
       "plan": {
-        "entry": 19.68,
-        "stop": 18.83,
-        "target": 20.45,
-        "risk_per_share": 0.85,
-        "max_loss": 516.8,
+        "entry": 186.98,
+        "stop": 185.76,
+        "target": 188.04,
+        "risk_per_share": 1.22,
+        "max_loss": 35.38,
         "setup": "orb",
-        "entry_time": "9:50 AM",
+        "entry_time": "10:15 AM",
         "flat_by": "15:55"
       }
     }

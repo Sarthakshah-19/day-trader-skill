@@ -1,44 +1,44 @@
 {
   "date": "2026-12-04",
-  "now_new_york": "2026-12-04 09:58",
+  "now_new_york": "2026-12-04 10:27",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "LEGN",
+      "symbol": "AMT",
       "side": "buy",
       "kind": "entry",
-      "amount": "608 shares",
-      "value_usd": 11965.44,
-      "entry_ref": 19.68,
+      "amount": "29 shares",
+      "value_usd": 5422.42,
+      "entry_ref": 186.98,
       "entry_ref_from": "plan",
-      "stop": 18.83,
-      "target": 20.45,
-      "risk_per_share": 0.85,
-      "max_loss": 516.8,
-      "reward_risk": 0.91,
-      "fingerprint": "60db049431f462c7",
+      "stop": 185.76,
+      "target": 188.04,
+      "risk_per_share": 1.22,
+      "max_loss": 35.38,
+      "reward_risk": 0.87,
+      "fingerprint": "da5956d376e363f9",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 19.68 (the plan's entry), stop 18.83, target 20.45: risk 0.85 a share",
-        "max loss $516.80, reward:risk 0.91 (min 0.75)",
-        "today before this: 8 of 15 trades, $808.06 of $5,000 daily loss"
+        "entry 186.98 (the plan's entry), stop 185.76, target 188.04: risk 1.22 a share",
+        "max loss $35.38, reward:risk 0.87 (min 0.75)",
+        "today before this: 14 of 15 trades, $1,588.93 of $5,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 21998.64,
+  "cash_after": 10080.43,
   "today": {
-    "orders_placed": 8,
-    "entries_placed": 8,
-    "loss_at_risk": 808.06,
+    "orders_placed": 14,
+    "entries_placed": 14,
+    "loss_at_risk": 1588.93,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-04T14:58:27Z",
-  "checked_at": "2026-12-04T14:58:27Z",
+  "prices_as_of": "2026-12-04T15:27:44Z",
+  "checked_at": "2026-12-04T15:27:45Z",
   "orders_file": "trader/orders.json"
 }

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T14:58:27Z",
+  "as_of": "2026-12-04T15:27:44Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -47,7 +47,14 @@
     "BF.B": 30.66,
     "SGRY": 26.33,
     "PGR": 233.18,
-    "LEGN": 19.68
+    "LEGN": 19.68,
+    "CPRT": 29.07,
+    "GD": 381.99,
+    "D": 70.01,
+    "CBOE": 375.6,
+    "UBER": 66.13,
+    "ZTS": 81.75,
+    "AMT": 186.98
   },
   "detail": {
     "DDOG": {
@@ -319,6 +326,48 @@
       "time": "2026-12-04T14:58:15Z",
       "source": "yahoo",
       "fetched": "2026-12-04T14:58:27Z"
+    },
+    "CPRT": {
+      "prev_close": 27.77,
+      "time": "2026-12-04T15:25:50Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T15:25:51Z"
+    },
+    "GD": {
+      "prev_close": 374.17,
+      "time": "2026-12-04T15:26:09Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T15:26:24Z"
+    },
+    "D": {
+      "prev_close": 69.1625,
+      "time": "2026-12-04T15:26:30Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T15:26:50Z"
+    },
+    "CBOE": {
+      "prev_close": 369.73,
+      "time": "2026-12-04T15:25:53Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T15:27:06Z"
+    },
+    "UBER": {
+      "prev_close": 65.34,
+      "time": "2026-12-04T15:27:19Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T15:27:21Z"
+    },
+    "ZTS": {
+      "prev_close": 78.59,
+      "time": "2026-12-04T15:27:25Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T15:27:27Z"
+    },
+    "AMT": {
+      "prev_close": 181.78,
+      "time": "2026-12-04T15:27:17Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T15:27:44Z"
     }
   }
 }

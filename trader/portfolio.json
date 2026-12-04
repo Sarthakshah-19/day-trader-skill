@@ -1,6 +1,30 @@
 {
-  "cash": 21528.35,
+  "cash": 11576.27,
   "positions": [
+    {
+      "ticker": "AMT",
+      "shares": 21,
+      "lots": [
+        {
+          "id": "AMT-1",
+          "date": "2026-12-04",
+          "shares": 21,
+          "cost": 3926.58
+        }
+      ]
+    },
+    {
+      "ticker": "CBOE",
+      "shares": 13,
+      "lots": [
+        {
+          "id": "CBOE-1",
+          "date": "2026-12-04",
+          "shares": 13,
+          "cost": 4891.51
+        }
+      ]
+    },
     {
       "ticker": "CF",
       "shares": 49,
@@ -14,14 +38,26 @@
       ]
     },
     {
-      "ticker": "DOW",
-      "shares": 337,
+      "ticker": "CPRT",
+      "shares": 178,
       "lots": [
         {
-          "id": "DOW-1",
+          "id": "CPRT-1",
           "date": "2026-12-04",
-          "shares": 337,
-          "cost": 9921.36
+          "shares": 178,
+          "cost": 5176.24
+        }
+      ]
+    },
+    {
+      "ticker": "D",
+      "shares": 74,
+      "lots": [
+        {
+          "id": "D-1",
+          "date": "2026-12-04",
+          "shares": 74,
+          "cost": 5181.48
         }
       ]
     },
@@ -50,6 +86,18 @@
       ]
     },
     {
+      "ticker": "GD",
+      "shares": 13,
+      "lots": [
+        {
+          "id": "GD-1",
+          "date": "2026-12-04",
+          "shares": 13,
+          "cost": 4967.17
+        }
+      ]
+    },
+    {
       "ticker": "HCA",
       "shares": 21,
       "lots": [
@@ -74,18 +122,6 @@
       ]
     },
     {
-      "ticker": "PGR",
-      "shares": 42,
-      "lots": [
-        {
-          "id": "PGR-1",
-          "date": "2026-12-04",
-          "shares": 42,
-          "cost": 9795.24
-        }
-      ]
-    },
-    {
       "ticker": "SGRY",
       "shares": 378,
       "lots": [
@@ -106,6 +142,18 @@
           "date": "2026-12-04",
           "shares": 83,
           "cost": 6348.67
+        }
+      ]
+    },
+    {
+      "ticker": "ZTS",
+      "shares": 66,
+      "lots": [
+        {
+          "id": "ZTS-1",
+          "date": "2026-12-04",
+          "shares": 66,
+          "cost": 5400.12
         }
       ]
     }
