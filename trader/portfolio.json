@@ -1,15 +1,15 @@
 {
-  "cash": 11576.27,
+  "cash": 22198.54,
   "positions": [
     {
       "ticker": "AMT",
-      "shares": 21,
+      "shares": 29,
       "lots": [
         {
           "id": "AMT-1",
           "date": "2026-12-04",
-          "shares": 21,
-          "cost": 3926.58
+          "shares": 29,
+          "cost": 5422.42
         }
       ]
     },
@@ -46,30 +46,6 @@
           "date": "2026-12-04",
           "shares": 178,
           "cost": 5176.24
-        }
-      ]
-    },
-    {
-      "ticker": "D",
-      "shares": 74,
-      "lots": [
-        {
-          "id": "D-1",
-          "date": "2026-12-04",
-          "shares": 74,
-          "cost": 5181.48
-        }
-      ]
-    },
-    {
-      "ticker": "EW",
-      "shares": 64,
-      "lots": [
-        {
-          "id": "EW-1",
-          "date": "2026-12-04",
-          "shares": 64,
-          "cost": 6855.68
         }
       ]
     },
