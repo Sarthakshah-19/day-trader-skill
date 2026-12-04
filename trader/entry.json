@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CIEN",
+  "symbol": "VYLR",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "status": "triggered",
-  "time": "11:50 AM",
-  "bar_start": "11:45",
-  "bar_index": 27,
-  "price": 302.68,
-  "level": 302.47,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 72.56,
+  "level": 72.0,
   "interval": "5m",
   "opening_range": {
-    "high": 302.47,
-    "low": 294.53,
+    "high": 72.0,
+    "low": 71.61,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T17:50:32Z",
-  "reason": "the 11:45 bar closed above the range high"
+  "checked_at": "2026-12-04T14:58:36Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

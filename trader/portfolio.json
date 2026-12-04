@@ -1,4 +1,113 @@
 {
-  "cash": 99614.86,
-  "positions": []
+  "cash": 21528.35,
+  "positions": [
+    {
+      "ticker": "CF",
+      "shares": 49,
+      "lots": [
+        {
+          "id": "CF-1",
+          "date": "2026-12-04",
+          "shares": 49,
+          "cost": 5932.92
+        }
+      ]
+    },
+    {
+      "ticker": "DOW",
+      "shares": 337,
+      "lots": [
+        {
+          "id": "DOW-1",
+          "date": "2026-12-04",
+          "shares": 337,
+          "cost": 9921.36
+        }
+      ]
+    },
+    {
+      "ticker": "EW",
+      "shares": 64,
+      "lots": [
+        {
+          "id": "EW-1",
+          "date": "2026-12-04",
+          "shares": 64,
+          "cost": 6855.68
+        }
+      ]
+    },
+    {
+      "ticker": "FERG",
+      "shares": 28,
+      "lots": [
+        {
+          "id": "FERG-1",
+          "date": "2026-12-04",
+          "shares": 28,
+          "cost": 7358.68
+        }
+      ]
+    },
+    {
+      "ticker": "HCA",
+      "shares": 21,
+      "lots": [
+        {
+          "id": "HCA-1",
+          "date": "2026-12-04",
+          "shares": 21,
+          "cost": 9921.03
+        }
+      ]
+    },
+    {
+      "ticker": "LEGN",
+      "shares": 608,
+      "lots": [
+        {
+          "id": "LEGN-1",
+          "date": "2026-12-04",
+          "shares": 608,
+          "cost": 11989.76
+        }
+      ]
+    },
+    {
+      "ticker": "PGR",
+      "shares": 42,
+      "lots": [
+        {
+          "id": "PGR-1",
+          "date": "2026-12-04",
+          "shares": 42,
+          "cost": 9795.24
+        }
+      ]
+    },
+    {
+      "ticker": "SGRY",
+      "shares": 378,
+      "lots": [
+        {
+          "id": "SGRY-1",
+          "date": "2026-12-04",
+          "shares": 378,
+          "cost": 9960.3
+        }
+      ]
+    },
+    {
+      "ticker": "VSXY",
+      "shares": 83,
+      "lots": [
+        {
+          "id": "VSXY-1",
+          "date": "2026-12-04",
+          "shares": 83,
+          "cost": 6348.67
+        }
+      ]
+    }
+  ]
 }

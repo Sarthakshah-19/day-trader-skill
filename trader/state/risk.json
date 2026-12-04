@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-03",
-  "now_new_york": "2026-12-03 12:50",
+  "date": "2026-12-04",
+  "now_new_york": "2026-12-04 09:58",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "CIEN",
+      "symbol": "LEGN",
       "side": "buy",
       "kind": "entry",
-      "amount": "33 shares",
-      "value_usd": 9988.44,
-      "entry_ref": 302.68,
+      "amount": "608 shares",
+      "value_usd": 11965.44,
+      "entry_ref": 19.68,
       "entry_ref_from": "plan",
-      "stop": 298.5,
-      "target": 306.86,
-      "risk_per_share": 4.18,
-      "max_loss": 137.94,
-      "reward_risk": 1.0,
-      "fingerprint": "24e64b83e509a490",
+      "stop": 18.83,
+      "target": 20.45,
+      "risk_per_share": 0.85,
+      "max_loss": 516.8,
+      "reward_risk": 0.91,
+      "fingerprint": "60db049431f462c7",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 302.68 (the plan's entry), stop 298.50, target 306.86: risk 4.18 a share",
-        "max loss $137.94, reward:risk 1.00 (min 0.75)",
-        "today before this: 9 of 10 trades, $1,421.46 of $5,000 daily loss"
+        "entry 19.68 (the plan's entry), stop 18.83, target 20.45: risk 0.85 a share",
+        "max loss $516.80, reward:risk 0.91 (min 0.75)",
+        "today before this: 8 of 15 trades, $808.06 of $5,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 50694.46,
+  "cash_after": 21998.64,
   "today": {
-    "orders_placed": 9,
-    "entries_placed": 9,
-    "loss_at_risk": 1421.46,
+    "orders_placed": 8,
+    "entries_placed": 8,
+    "loss_at_risk": 808.06,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-03T17:50:37Z",
-  "checked_at": "2026-12-03T17:50:38Z",
+  "prices_as_of": "2026-12-04T14:58:27Z",
+  "checked_at": "2026-12-04T14:58:27Z",
   "orders_file": "trader/orders.json"
 }

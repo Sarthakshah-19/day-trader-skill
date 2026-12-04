@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T17:50:37Z",
+  "as_of": "2026-12-04T14:58:27Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -35,7 +35,19 @@
     "WMT": 126.09,
     "TER": 251.28,
     "MA": 664.76,
-    "CIEN": 302.669
+    "CIEN": 302.669,
+    "CF": 120.971,
+    "VSXY": 76.715,
+    "EW": 107.018,
+    "WSO": 324.24,
+    "FERG": 262.205,
+    "DOW": 29.43,
+    "HCA": 472.29,
+    "CTAS": 224.95,
+    "BF.B": 30.66,
+    "SGRY": 26.33,
+    "PGR": 233.18,
+    "LEGN": 19.68
   },
   "detail": {
     "DDOG": {
@@ -235,6 +247,78 @@
       "time": "2026-12-03T17:50:37Z",
       "source": "yahoo",
       "fetched": "2026-12-03T17:50:37Z"
+    },
+    "CF": {
+      "prev_close": 120.24,
+      "time": "2026-12-04T14:56:06Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:56:10Z"
+    },
+    "VSXY": {
+      "prev_close": 69.3,
+      "time": "2026-12-04T14:56:21Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:56:25Z"
+    },
+    "EW": {
+      "prev_close": 104.96,
+      "time": "2026-12-04T14:56:06Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:56:45Z"
+    },
+    "WSO": {
+      "prev_close": 317.338,
+      "time": "2026-12-04T14:56:54Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:57:01Z"
+    },
+    "FERG": {
+      "prev_close": 260.64,
+      "time": "2026-12-04T14:56:44Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:57:07Z"
+    },
+    "DOW": {
+      "prev_close": 29.33,
+      "time": "2026-12-04T14:57:13Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:57:23Z"
+    },
+    "HCA": {
+      "prev_close": 461.965,
+      "time": "2026-12-04T14:57:34Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:57:38Z"
+    },
+    "CTAS": {
+      "prev_close": 218.39,
+      "time": "2026-12-04T14:57:39Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:57:52Z"
+    },
+    "BF.B": {
+      "prev_close": 29.63,
+      "time": "2026-12-04T14:57:53Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:57:57Z"
+    },
+    "SGRY": {
+      "prev_close": 26.45,
+      "time": "2026-12-04T14:57:59Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:58:08Z"
+    },
+    "PGR": {
+      "prev_close": 228.37,
+      "time": "2026-12-04T14:57:52Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:58:19Z"
+    },
+    "LEGN": {
+      "prev_close": 18.48,
+      "time": "2026-12-04T14:58:15Z",
+      "source": "yahoo",
+      "fetched": "2026-12-04T14:58:27Z"
     }
   }
 }
