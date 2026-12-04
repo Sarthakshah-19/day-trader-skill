@@ -173,6 +173,10 @@ def tool_input(order):
     for k in ALPACA_FIELDS:
         if k in order and order[k] is not None:
             out[k] = _str_num(order[k]) if k in STRING_FIELDS else order[k]
+    sym = str(out.get("symbol") or "")
+    if re.fullmatch(r"[A-Z]{1,5}-[A-Z]", sym):
+        # Class shares: Yahoo writes BF-B, Alpaca wants BF.B.
+        out["symbol"] = sym.replace("-", ".")
     return out
 
 
