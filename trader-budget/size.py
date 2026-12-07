@@ -806,6 +806,9 @@ def run_plan(a, cfg):
         cash = _f(pf.get("cash")) if isinstance(pf, dict) else None
     s = size_trade(plan, cfg, a.budget, limit, price, cash, today)
     order = bracket_order(s)
+    if order and a.tif != "day":
+        # a swing trade: the bracket's stop and target stay working overnight
+        order["time_in_force"] = a.tif
     if order and a.write:
         src = "trader/plan.json (%s %s %s)" % (s["symbol"], s["setup"] or "plan", s["date"] or today)
         write_orders(a.write, [order], cfg, src, now)
@@ -858,6 +861,9 @@ def main(argv=None):
     ap.add_argument("--write", nargs="?", const="trader/orders.json", metavar="PATH",
                     help="write the proposed order (default trader/orders.json)")
     ap.add_argument("--json", action="store_true", help="print JSON instead of the report")
+    ap.add_argument("--tif", default="day", choices=["day", "gtc"],
+                    help="time in force for the bracket: day (default, a day trade) or gtc (a swing\n"
+                         "trade held overnight, so the stop and target stay working)")
     g = ap.add_argument_group("weights mode (split a budget across a list)")
     g.add_argument("--weights", help="inline weights: AAPL=22.04,AXP=17.14")
     g.add_argument("--targets", help="a weights file: {\"weights\": [{\"ticker\", \"weight\"}]}")
