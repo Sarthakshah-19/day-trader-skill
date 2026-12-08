@@ -2543,6 +2543,16 @@
       "qty": "52",
       "price": 183.1,
       "plain": "BUY 52 CRM at 183.10"
+    },
+    {
+      "at": "2026-12-08T15:44:09-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "ROIV",
+      "side": "sell",
+      "qty": "378",
+      "price": 46.55,
+      "plain": "SELL 378 ROIV at 46.55"
     }
   ]
 }
