@@ -96,10 +96,14 @@ skip to "Save".
    3. **News check:** `python3 trader/news_gate.py SYMBOL`. Exit 0 = clear,
       exit 1 = skip. Journal the line it prints.
    4. **Time Machine:** `python3 trader-timemachine/timemachine.py run --until
-      15:55 --write`. Skip the symbol if the verdict starts with "Leans toward
-      the stop" or "Strongly toward the stop", or if the tool refuses. Journal
-      the four odds, the verdict and the seed (19). The verdict no longer sets
-      the size.
+      15:55 --write`. From Wednesday 2026-12-09: skip the symbol only if its
+      **average R** (`mc.avg_R` in `trader/timemachine.json`, printed as "average
+      R") is **0 or below**, or if the tool refuses. The verdict line is no longer
+      a skip reason: it compares target-first with stop-first odds, and at a 2R
+      target with most replays ending "neither" it reads "toward the stop" for
+      almost every trade (Tuesday 09:50: all 20 breakouts skipped, CRWD among
+      them with average R +0.10). Journal the four odds, the average R, the
+      verdict and the seed (19). The Time Machine does not set the size.
    5. `python3 trader-alerts/alerts.py quote SYMBOL --write`, then
       `python3 trader-budget/size.py --write` (sizes to the $250 max loss with
       the live price). If it refuses, note why and move on.
