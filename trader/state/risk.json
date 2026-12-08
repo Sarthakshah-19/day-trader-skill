@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-04",
-  "now_new_york": "2026-12-04 10:27",
+  "date": "2026-12-08",
+  "now_new_york": "2026-12-08 14:40",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "AMT",
+      "symbol": "ROIV",
       "side": "buy",
       "kind": "entry",
-      "amount": "29 shares",
-      "value_usd": 5422.42,
-      "entry_ref": 186.98,
+      "amount": "378 shares",
+      "value_usd": 17554.32,
+      "entry_ref": 46.44,
       "entry_ref_from": "plan",
-      "stop": 185.76,
-      "target": 188.04,
-      "risk_per_share": 1.22,
-      "max_loss": 35.38,
-      "reward_risk": 0.87,
-      "fingerprint": "da5956d376e363f9",
+      "stop": 45.78,
+      "target": 47.67,
+      "risk_per_share": 0.66,
+      "max_loss": 249.48,
+      "reward_risk": 1.86,
+      "fingerprint": "5c4e452fa989899f",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 186.98 (the plan's entry), stop 185.76, target 188.04: risk 1.22 a share",
-        "max loss $35.38, reward:risk 0.87 (min 0.75)",
-        "today before this: 14 of 15 trades, $1,588.93 of $5,000 daily loss"
+        "entry 46.44 (the plan's entry), stop 45.78, target 47.67: risk 0.66 a share",
+        "max loss $249.48 (limit $250), reward:risk 1.86 (min 1.5)",
+        "today before this: 0 of 8 trades, $0 of $5,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 10080.43,
+  "cash_after": 81244.26,
   "today": {
-    "orders_placed": 14,
-    "entries_placed": 14,
-    "loss_at_risk": 1588.93,
+    "orders_placed": 0,
+    "entries_placed": 0,
+    "loss_at_risk": 0.0,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-04T15:27:44Z",
-  "checked_at": "2026-12-04T15:27:45Z",
+  "prices_as_of": "2026-12-08T19:40:01Z",
+  "checked_at": "2026-12-08T19:40:01Z",
   "orders_file": "trader/orders.json"
 }
