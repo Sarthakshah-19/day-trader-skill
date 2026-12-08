@@ -6,7 +6,8 @@ bought by 10:21 while SPY fell 0.8% from its open, and 10 of them hit their
 stop. Long breakouts work when the market is going up with them.
 
 Day mode (default): PASS when SPY's latest completed 5-minute close is above
-both its opening-range midpoint (first 15 minutes) and today's open.
+today's open. (Until Tuesday 2026-12-08 it also had to be above the
+opening-range midpoint; the owner relaxed it to the open alone.)
 
 Swing mode (--swing): PASS when SPY is no more than 1% under yesterday's close
 (a bounce bought into a market sliding hard tends to keep sliding overnight).
@@ -71,7 +72,7 @@ def main():
     rng = done[:3]
     hi, lo = max(b[2] for b in rng), min(b[3] for b in rng)
     mid, opn, last = (hi + lo) / 2, rng[0][1], done[-1][4]
-    ok = last > mid and last > opn
+    ok = last > opn
     print("%s: %s last 5m close %.2f, opening range %.2f-%.2f (mid %.2f), open %.2f%s"
           % (a.symbol, "PASS" if ok else "BLOCK", last, lo, hi, mid, opn,
              "" if ok else ": the market is not going up, no long breakouts this run"))

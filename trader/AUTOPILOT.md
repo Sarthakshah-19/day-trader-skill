@@ -34,7 +34,7 @@ Every other rule in the skills still holds.
 
 | rule | week 1 | week 2 | lesson |
 |---|---|---|---|
-| Market filter | none | long breakouts only when SPY is above its opening-range midpoint and its open (`market_gate.py`) | Friday: 15 breakouts bought into a falling market, 10 stopped out |
+| Market filter | none | long breakouts only when SPY is above its open (`market_gate.py`; the opening-range midpoint was dropped Tuesday 2026-12-08 at the owner's request) | Friday: 15 breakouts bought into a falling market, 10 stopped out |
 | Target | 1R (2R Monday) | **2R** | at 1R a 34% win rate loses; at 2R it breaks even near 33% |
 | Size | $10k-$30k by Time Machine verdict | **$250 at risk per trade** | big "leans toward the target" trades lost $444 while coin flips made $318; wide stops (TEVA, LEGN) gave the biggest losses |
 | Trades | 10 a day (15 Friday) | **6 day trades** + up to 2 swing entries | more trades only added more losers |
@@ -96,7 +96,7 @@ skip to "Save".
    3. **News check:** `python3 trader/news_gate.py SYMBOL`. Exit 0 = clear,
       exit 1 = skip. Journal the line it prints.
    4. **Time Machine:** `python3 trader-timemachine/timemachine.py run --until
-      15:55 --write`. From Wednesday 2026-12-09: skip the symbol only if its
+      15:55 --write`. From Tuesday 2026-12-08 14:35: skip the symbol only if its
       **average R** (`mc.avg_R` in `trader/timemachine.json`, printed as "average
       R") is **0 or below**, or if the tool refuses. The verdict line is no longer
       a skip reason: it compares target-first with stop-first odds, and at a 2R
