@@ -1,44 +1,44 @@
 {
   "date": "2026-12-08",
-  "now_new_york": "2026-12-08 14:40",
+  "now_new_york": "2026-12-08 15:21",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "ROIV",
+      "symbol": "CRM",
       "side": "buy",
       "kind": "entry",
-      "amount": "378 shares",
-      "value_usd": 17554.32,
-      "entry_ref": 46.44,
+      "amount": "52 shares",
+      "value_usd": 9525.36,
+      "entry_ref": 183.18,
       "entry_ref_from": "plan",
-      "stop": 45.78,
-      "target": 47.67,
-      "risk_per_share": 0.66,
-      "max_loss": 249.48,
-      "reward_risk": 1.86,
-      "fingerprint": "5c4e452fa989899f",
+      "stop": 178.45,
+      "target": 192.64,
+      "risk_per_share": 4.73,
+      "max_loss": 245.96,
+      "reward_risk": 2.0,
+      "fingerprint": "3c1ab0e7838238e8",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 46.44 (the plan's entry), stop 45.78, target 47.67: risk 0.66 a share",
-        "max loss $249.48 (limit $250), reward:risk 1.86 (min 1.5)",
-        "today before this: 0 of 8 trades, $0 of $5,000 daily loss"
+        "entry 183.18 (the plan's entry), stop 178.45, target 192.64: risk 4.73 a share",
+        "max loss $245.96 (limit $250), reward:risk 2.00 (min 1.5)",
+        "today before this: 1 of 8 trades, $249.83 of $5,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 81244.26,
+  "cash_after": 64610.41,
   "today": {
-    "orders_placed": 0,
-    "entries_placed": 0,
-    "loss_at_risk": 0.0,
+    "orders_placed": 1,
+    "entries_placed": 1,
+    "loss_at_risk": 249.83,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-08T19:40:01Z",
-  "checked_at": "2026-12-08T19:40:01Z",
+  "prices_as_of": "2026-12-08T20:21:42Z",
+  "checked_at": "2026-12-08T20:21:45Z",
   "orders_file": "trader/orders.json"
 }

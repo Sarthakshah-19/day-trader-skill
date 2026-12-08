@@ -1,1 +1,41 @@
-{"cash": 98798.58, "positions": []}
+{
+  "cash": 64614.57,
+  "positions": [
+    {
+      "ticker": "ROIV",
+      "shares": 378,
+      "lots": [
+        {
+          "id": "ROIV-1",
+          "date": "2026-12-08",
+          "shares": 378,
+          "cost": 17550.54
+        }
+      ]
+    },
+    {
+      "ticker": "NOW",
+      "shares": 83.0,
+      "lots": [
+        {
+          "id": "NOW-1",
+          "date": "2026-12-08",
+          "shares": 83.0,
+          "cost": 7112.27
+        }
+      ]
+    },
+    {
+      "ticker": "CRM",
+      "shares": 52.0,
+      "lots": [
+        {
+          "id": "CRM-1",
+          "date": "2026-12-08",
+          "shares": 52.0,
+          "cost": 9521.2
+        }
+      ]
+    }
+  ]
+}

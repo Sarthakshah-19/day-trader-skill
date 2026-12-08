@@ -1,1 +1,24 @@
-{"positions": []}
+{
+  "positions": [
+    {
+      "symbol": "NOW",
+      "entry_date": "2026-12-08",
+      "shares": 83,
+      "entry": 85.69,
+      "stop": 82.66,
+      "target": 91.6,
+      "exit_by": "2026-12-10",
+      "order_id": "bfcb2164-dd3d-4c17-a44f-f6211d039adb"
+    },
+    {
+      "symbol": "CRM",
+      "entry_date": "2026-12-08",
+      "shares": 52,
+      "entry": 183.1,
+      "stop": 178.45,
+      "target": 192.64,
+      "exit_by": "2026-12-10",
+      "order_id": "b6da2e6e-1a0a-46d1-a6c8-60279f4444f4"
+    }
+  ]
+}

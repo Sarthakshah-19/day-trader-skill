@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-08",
+  "picks": [
+    {
+      "symbol": "NOW",
+      "rsi_yesterday": 24.5,
+      "last": 85.62,
+      "prev_close": 83.49,
+      "open": 83.75,
+      "stop": 82.66,
+      "risk_pct": 3.46,
+      "day_change_pct": 2.55
+    },
+    {
+      "symbol": "CRM",
+      "rsi_yesterday": 29.2,
+      "last": 183.15,
+      "prev_close": 180.21,
+      "open": 181.37,
+      "stop": 178.45,
+      "risk_pct": 2.57,
+      "day_change_pct": 1.63
+    },
+    {
+      "symbol": "MSFT",
+      "rsi_yesterday": 32.4,
+      "last": 476.87,
+      "prev_close": 458.57,
+      "open": 462.18,
+      "stop": 448.26,
+      "risk_pct": 6.0,
+      "day_change_pct": 3.99
+    },
+    {
+      "symbol": "ORCL",
+      "rsi_yesterday": 33.3,
+      "last": 97.22,
+      "prev_close": 94.8,
+      "open": 95.28,
+      "stop": 91.8,
+      "risk_pct": 5.57,
+      "day_change_pct": 2.55
+    },
+    {
+      "symbol": "ADBE",
+      "rsi_yesterday": 34.1,
+      "last": 220.73,
+      "prev_close": 214.91,
+      "open": 214.5,
+      "stop": 212.93,
+      "risk_pct": 3.53,
+      "day_change_pct": 2.71
+    },
+    {
+      "symbol": "INTU",
+      "rsi_yesterday": 34.3,
+      "last": 282.21,
+      "prev_close": 273.77,
+      "open": 275.0,
+      "stop": 271.51,
+      "risk_pct": 3.79,
+      "day_change_pct": 3.08
+    }
+  ],
+  "notes": [
+    "NVDA: RSI 31.7 but not turning up (last 130.55, prev close 130.87, open 130.69)",
+    "COIN: RSI 34.7, turning up, but the stop is 9.6% away",
+    "MSTR: RSI 25.7 but not turning up (last 64.94, prev close 65.07, open 64.87)",
+    "BAC: RSI 30.4 but not turning up (last 46.42, prev close 46.54, open 46.80)"
+  ]
+}

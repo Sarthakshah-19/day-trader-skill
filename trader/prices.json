@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T19:40:01Z",
+  "as_of": "2026-12-08T20:21:42Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -55,7 +55,9 @@
     "UBER": 66.13,
     "ZTS": 81.75,
     "AMT": 186.98,
-    "ROIV": 46.44
+    "ROIV": 46.44,
+    "NOW": 85.67,
+    "CRM": 183.18
   },
   "detail": {
     "DDOG": {
@@ -375,6 +377,18 @@
       "time": "2026-12-08T19:40:00Z",
       "source": "yahoo",
       "fetched": "2026-12-08T19:40:01Z"
+    },
+    "NOW": {
+      "prev_close": 83.49,
+      "time": "2026-12-08T20:21:19Z",
+      "source": "yahoo",
+      "fetched": "2026-12-08T20:21:19Z"
+    },
+    "CRM": {
+      "prev_close": 180.21,
+      "time": "2026-12-08T20:21:41Z",
+      "source": "yahoo",
+      "fetched": "2026-12-08T20:21:42Z"
     }
   }
 }
