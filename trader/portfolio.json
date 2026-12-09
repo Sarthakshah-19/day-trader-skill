@@ -1,18 +1,6 @@
 {
-  "cash": 25893.16,
+  "cash": 42829.38,
   "positions": [
-    {
-      "ticker": "ALAB",
-      "shares": 42,
-      "lots": [
-        {
-          "id": "ALAB-1",
-          "date": "2026-12-09",
-          "shares": 42,
-          "cost": 8012.76
-        }
-      ]
-    },
     {
       "ticker": "ARGX",
       "shares": 11,
@@ -46,18 +34,6 @@
           "date": "2026-12-09",
           "shares": 373,
           "cost": 14878.97
-        }
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "shares": 7,
-      "lots": [
-        {
-          "id": "MPWR-1",
-          "date": "2026-12-09",
-          "shares": 7,
-          "cost": 9370.2
         }
       ]
     },
