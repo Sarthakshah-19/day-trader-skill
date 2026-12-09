@@ -1,44 +1,44 @@
 {
   "date": "2026-12-09",
-  "now_new_york": "2026-12-09 09:56",
+  "now_new_york": "2026-12-09 10:28",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "ARGX",
+      "symbol": "CHWY",
       "side": "buy",
       "kind": "entry",
-      "amount": "11 shares",
-      "value_usd": 13239.6,
-      "entry_ref": 1203.6,
+      "amount": "247 shares",
+      "value_usd": 6459.05,
+      "entry_ref": 26.15,
       "entry_ref_from": "plan",
-      "stop": 1182.5,
-      "target": 1243.1,
-      "risk_per_share": 21.1,
-      "max_loss": 232.1,
-      "reward_risk": 1.87,
-      "fingerprint": "1ea0050c4af84fdb",
+      "stop": 25.14,
+      "target": 28.17,
+      "risk_per_share": 1.01,
+      "max_loss": 249.47,
+      "reward_risk": 2.0,
+      "fingerprint": "a72eba31c8a340c0",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 1203.60 (the plan's entry), stop 1182.50, target 1243.10: risk 21.10 a share",
-        "max loss $232.10 (limit $250), reward:risk 1.87 (min 1.5)",
-        "today before this: 2 of 8 trades, $483.88 of $5,000 daily loss"
+        "entry 26.15 (the plan's entry), stop 25.14, target 28.17: risk 1.01 a share",
+        "max loss $249.47 (limit $250), reward:risk 2.00 (min 1.5)",
+        "today before this: 4 of 8 trades, $960.42 of $5,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 40398.28,
+  "cash_after": 25929.62,
   "today": {
-    "orders_placed": 2,
-    "entries_placed": 2,
-    "loss_at_risk": 483.88,
+    "orders_placed": 4,
+    "entries_placed": 4,
+    "loss_at_risk": 960.42,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-09T14:56:18Z",
-  "checked_at": "2026-12-09T14:56:19Z",
+  "prices_as_of": "2026-12-09T15:28:20Z",
+  "checked_at": "2026-12-09T15:28:20Z",
   "orders_file": "trader/orders.json"
 }
