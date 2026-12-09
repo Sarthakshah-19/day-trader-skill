@@ -2805,6 +2805,46 @@
       "qty": "7",
       "price": 1338.6,
       "plain": "BUY 7 MPWR at 1338.60"
+    },
+    {
+      "at": "2026-12-09T15:44:42-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "TDG",
+      "side": "sell",
+      "qty": "11",
+      "price": 1267.43,
+      "plain": "SELL 11 TDG at 1267.43"
+    },
+    {
+      "at": "2026-12-09T15:44:42-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "CMG",
+      "side": "sell",
+      "qty": "373",
+      "price": 40.67,
+      "plain": "SELL 373 CMG at 40.67"
+    },
+    {
+      "at": "2026-12-09T15:44:42-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "CHWY",
+      "side": "sell",
+      "qty": "247",
+      "price": 26.07,
+      "plain": "SELL 247 CHWY at 26.07"
+    },
+    {
+      "at": "2026-12-09T15:44:42-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "ARGX",
+      "side": "sell",
+      "qty": "11",
+      "price": 1191.85,
+      "plain": "SELL 11 ARGX at 1191.85"
     }
   ]
 }

@@ -1,42 +1,6 @@
 {
-  "cash": 42829.38,
+  "cash": 91490.66,
   "positions": [
-    {
-      "ticker": "ARGX",
-      "shares": 11,
-      "lots": [
-        {
-          "id": "ARGX-1",
-          "date": "2026-12-09",
-          "shares": 11,
-          "cost": 13236.450007
-        }
-      ]
-    },
-    {
-      "ticker": "CHWY",
-      "shares": 247,
-      "lots": [
-        {
-          "id": "CHWY-1",
-          "date": "2026-12-09",
-          "shares": 247,
-          "cost": 6404.71
-        }
-      ]
-    },
-    {
-      "ticker": "CMG",
-      "shares": 373,
-      "lots": [
-        {
-          "id": "CMG-1",
-          "date": "2026-12-09",
-          "shares": 373,
-          "cost": 14878.97
-        }
-      ]
-    },
     {
       "ticker": "NOW",
       "shares": 83,
@@ -46,18 +10,6 @@
           "date": "2026-12-08",
           "shares": 83,
           "cost": 7112.27
-        }
-      ]
-    },
-    {
-      "ticker": "TDG",
-      "shares": 11,
-      "lots": [
-        {
-          "id": "TDG-1",
-          "date": "2026-12-09",
-          "shares": 11,
-          "cost": 13693.24
         }
       ]
     }
