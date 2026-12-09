@@ -2763,6 +2763,48 @@
       "qty": "247",
       "price": 25.93,
       "plain": "BUY 247 CHWY at 25.93"
+    },
+    {
+      "at": "2026-12-09T10:56:22-05:00",
+      "date": "2026-12-09",
+      "index": 1,
+      "fingerprint": "b992c8ac9c176b90",
+      "symbol": "MPWR",
+      "side": "buy",
+      "qty": "7",
+      "kind": "entry",
+      "max_loss": 220.99,
+      "stop": 1310.97,
+      "plain": "BUY 7 MPWR, market, good for today / stop-loss 1310.97 / take-profit 1405.68 / max loss about $220.99 if the stop fills at 1310.97 (it can fill worse in a fast market)",
+      "status": "approved",
+      "reply": "yes",
+      "paper": true,
+      "broker": "alpaca"
+    },
+    {
+      "at": "2026-12-09T10:56:34-05:00",
+      "date": "2026-12-09",
+      "index": 1,
+      "fingerprint": "b992c8ac9c176b90",
+      "symbol": "MPWR",
+      "side": "buy",
+      "plain": "BUY 7 MPWR, market, good for today / stop-loss 1310.97 / take-profit 1405.68 / max loss about $220.99 if the stop fills at 1310.97 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "7",
+      "kind": "entry",
+      "max_loss": 220.99,
+      "stop": 1310.97,
+      "broker_order_id": "6d1c75ce-8452-47fc-9c49-50ea76efc6b7"
+    },
+    {
+      "at": "2026-12-09T10:56:34-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "MPWR",
+      "side": "buy",
+      "qty": "7",
+      "price": 1338.6,
+      "plain": "BUY 7 MPWR at 1338.60"
     }
   ]
 }

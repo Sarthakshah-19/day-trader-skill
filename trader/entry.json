@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CHWY",
+  "symbol": "MPWR",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-09",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 26.15,
-  "level": 25.88,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 1342.54,
+  "level": 1334.34,
   "interval": "5m",
   "opening_range": {
-    "high": 25.88,
-    "low": 24.4,
+    "high": 1334.34,
+    "low": 1287.61,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T15:28:15Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-09T15:56:11Z",
+  "reason": "the 10:05 bar closed above the range high"
 }

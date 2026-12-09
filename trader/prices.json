@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T15:28:20Z",
+  "as_of": "2026-12-09T15:56:16Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -62,7 +62,8 @@
     "TDG": 1244.258,
     "ARGX": 1203.6,
     "ALAB": 190.76,
-    "CHWY": 25.925
+    "CHWY": 25.925,
+    "MPWR": 1339.48
   },
   "detail": {
     "DDOG": {
@@ -424,6 +425,12 @@
       "time": "2026-12-09T15:28:15Z",
       "source": "yahoo",
       "fetched": "2026-12-09T15:28:20Z"
+    },
+    "MPWR": {
+      "prev_close": 1299.29,
+      "time": "2026-12-09T15:56:13Z",
+      "source": "yahoo",
+      "fetched": "2026-12-09T15:56:16Z"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "cash": 25983.96,
+  "cash": 25893.16,
   "positions": [
     {
       "ticker": "ALAB",
@@ -50,14 +50,14 @@
       ]
     },
     {
-      "ticker": "CRM",
-      "shares": 52,
+      "ticker": "MPWR",
+      "shares": 7,
       "lots": [
         {
-          "id": "CRM-1",
-          "date": "2026-12-08",
-          "shares": 52,
-          "cost": 9521.2
+          "id": "MPWR-1",
+          "date": "2026-12-09",
+          "shares": 7,
+          "cost": 9370.2
         }
       ]
     },

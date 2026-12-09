@@ -1,29 +1,29 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-09T15:28:20Z",
+  "created_at": "2026-12-09T15:56:17Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (CHWY orb 2026-12-09)",
+  "source": "trader/plan.json (MPWR orb 2026-12-09)",
   "orders": [
     {
-      "symbol": "CHWY",
+      "symbol": "MPWR",
       "side": "buy",
-      "qty": "247",
+      "qty": "7",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "28.17",
-      "stop_loss_stop_price": "25.14",
-      "why": "opening-range breakout on CHWY: 247 shares, bound by your $250 max loss per trade (247 x 1.01 = $249.47 at the stop)",
+      "take_profit_limit_price": "1405.68",
+      "stop_loss_stop_price": "1310.97",
+      "why": "opening-range breakout on MPWR: 7 shares, bound by your $250 max loss per trade (7 x 31.57 = $220.99 at the stop)",
       "plan": {
-        "entry": 26.15,
-        "stop": 25.14,
-        "target": 28.17,
-        "risk_per_share": 1.01,
-        "max_loss": 249.47,
+        "entry": 1342.54,
+        "stop": 1310.97,
+        "target": 1405.68,
+        "risk_per_share": 31.57,
+        "max_loss": 220.99,
         "setup": "orb",
-        "entry_time": "9:55 AM",
+        "entry_time": "10:10 AM",
         "flat_by": "15:55"
       }
     }
