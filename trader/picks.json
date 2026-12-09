@@ -1,395 +1,384 @@
 {
- "created_at": "2026-12-08T19:39:34Z",
+ "created_at": "2026-12-09T14:55:16Z",
  "band_r": 0.5,
  "above_r": 0.15,
  "picks": [
   {
-   "symbol": "PLD",
-   "entry": 127.64,
-   "stop": 127.22,
-   "risk": 0.42,
-   "trigger": "2:00 PM",
-   "live": 127.62,
-   "off_r": -0.05
+   "symbol": "CMG",
+   "entry": 39.85,
+   "stop": 39.19,
+   "risk": 0.66,
+   "trigger": "9:50 AM",
+   "live": 39.855,
+   "off_r": 0.01
   },
   {
-   "symbol": "MO",
-   "entry": 79.24,
-   "stop": 78.81,
-   "risk": 0.43,
-   "trigger": "11:05 AM",
-   "live": 79.26,
-   "off_r": 0.05
-  },
-  {
-   "symbol": "TSLA",
-   "entry": 361.2,
-   "stop": 356.56,
-   "risk": 4.64,
-   "trigger": "2:10 PM",
-   "live": 360.941,
-   "off_r": -0.06
-  },
-  {
-   "symbol": "ROIV",
-   "entry": 46.41,
-   "stop": 45.78,
-   "risk": 0.63,
-   "trigger": "11:10 AM",
-   "live": 46.45,
-   "off_r": 0.06
-  },
-  {
-   "symbol": "COIN",
-   "entry": 98.94,
-   "stop": 97.96,
-   "risk": 0.98,
-   "trigger": "1:15 PM",
-   "live": 99.02,
-   "off_r": 0.08
-  },
-  {
-   "symbol": "VRSK",
-   "entry": 208.51,
-   "stop": 204.06,
-   "risk": 4.45,
-   "trigger": "11:00 AM",
-   "live": 209.07,
-   "off_r": 0.13
+   "symbol": "TDG",
+   "entry": 1245.57,
+   "stop": 1224.3,
+   "risk": 21.27,
+   "trigger": "9:50 AM",
+   "live": 1244.66,
+   "off_r": -0.04
   },
   {
    "symbol": "CRL",
-   "entry": 341.35,
-   "stop": 337.2,
-   "risk": 4.15,
-   "trigger": "10:20 AM",
-   "live": 340.765,
-   "off_r": -0.14
+   "entry": 345.65,
+   "stop": 339.43,
+   "risk": 6.22,
+   "trigger": "9:50 AM",
+   "live": 345.365,
+   "off_r": -0.05
   },
   {
-   "symbol": "WMB",
-   "entry": 73.54,
-   "stop": 72.92,
-   "risk": 0.62,
-   "trigger": "11:25 AM",
-   "live": 73.445,
-   "off_r": -0.15
+   "symbol": "ARGX",
+   "entry": 1202.7,
+   "stop": 1182.5,
+   "risk": 20.2,
+   "trigger": "9:50 AM",
+   "live": 1201.64,
+   "off_r": -0.05
   },
   {
-   "symbol": "XOM",
-   "entry": 163.21,
-   "stop": 162.47,
-   "risk": 0.74,
-   "trigger": "12:55 PM",
-   "live": 163.05,
-   "off_r": -0.22
+   "symbol": "CCL",
+   "entry": 29.26,
+   "stop": 28.97,
+   "risk": 0.29,
+   "trigger": "9:50 AM",
+   "live": 29.275,
+   "off_r": 0.05
   },
   {
-   "symbol": "CAH",
-   "entry": 270.26,
-   "stop": 267.96,
-   "risk": 2.3,
-   "trigger": "12:00 PM",
-   "live": 269.75,
-   "off_r": -0.22
+   "symbol": "PWR",
+   "entry": 636.04,
+   "stop": 624.93,
+   "risk": 11.11,
+   "trigger": "9:50 AM",
+   "live": 635.3,
+   "off_r": -0.07
+  },
+  {
+   "symbol": "GSK",
+   "entry": 52.76,
+   "stop": 52.36,
+   "risk": 0.4,
+   "trigger": "9:50 AM",
+   "live": 52.73,
+   "off_r": -0.08
+  },
+  {
+   "symbol": "ZTS",
+   "entry": 84.86,
+   "stop": 83.96,
+   "risk": 0.9,
+   "trigger": "9:50 AM",
+   "live": 84.78,
+   "off_r": -0.09
+  },
+  {
+   "symbol": "EQT",
+   "entry": 51.89,
+   "stop": 51.2,
+   "risk": 0.69,
+   "trigger": "9:50 AM",
+   "live": 51.83,
+   "off_r": -0.09
+  },
+  {
+   "symbol": "ASST",
+   "entry": 11.13,
+   "stop": 10.8,
+   "risk": 0.33,
+   "trigger": "9:50 AM",
+   "live": 11.17,
+   "off_r": 0.12
   },
   {
    "symbol": "LYV",
+   "entry": 195.99,
+   "stop": 193.72,
+   "risk": 2.27,
+   "trigger": "9:50 AM",
+   "live": 195.69,
+   "off_r": -0.13
+  },
+  {
+   "symbol": "TTD",
+   "entry": 15.85,
+   "stop": 15.52,
+   "risk": 0.33,
+   "trigger": "9:50 AM",
+   "live": 15.898,
+   "off_r": 0.15
+  },
+  {
+   "symbol": "AMT",
+   "entry": 188.35,
+   "stop": 186.42,
+   "risk": 1.93,
+   "trigger": "9:50 AM",
+   "live": 188.065,
+   "off_r": -0.15
+  },
+  {
+   "symbol": "ARES",
+   "entry": 136.18,
+   "stop": 134.01,
+   "risk": 2.17,
+   "trigger": "9:50 AM",
+   "live": 135.86,
+   "off_r": -0.15
+  },
+  {
+   "symbol": "COR",
+   "entry": 363.91,
+   "stop": 360.52,
+   "risk": 3.39,
+   "trigger": "9:50 AM",
+   "live": 363.25,
+   "off_r": -0.19
+  },
+  {
+   "symbol": "BKNG",
+   "entry": 154.8,
+   "stop": 153.39,
+   "risk": 1.41,
+   "trigger": "9:50 AM",
+   "live": 154.5,
+   "off_r": -0.21
+  },
+  {
+   "symbol": "MMM",
    "entry": 193.57,
-   "stop": 191.59,
-   "risk": 1.98,
-   "trigger": "11:25 AM",
-   "live": 192.96,
-   "off_r": -0.31
+   "stop": 191.57,
+   "risk": 2.0,
+   "trigger": "9:50 AM",
+   "live": 193.105,
+   "off_r": -0.23
   },
   {
-   "symbol": "GMAB",
-   "entry": 56.68,
-   "stop": 56.14,
-   "risk": 0.54,
-   "trigger": "11:00 AM",
-   "live": 56.505,
-   "off_r": -0.32
+   "symbol": "MLM",
+   "entry": 555.28,
+   "stop": 541.84,
+   "risk": 13.44,
+   "trigger": "9:50 AM",
+   "live": 551.9,
+   "off_r": -0.25
   },
   {
-   "symbol": "ANT",
-   "entry": 116.17,
-   "stop": 114.03,
-   "risk": 2.14,
-   "trigger": "12:05 PM",
-   "live": 115.382,
-   "off_r": -0.37
-  },
-  {
-   "symbol": "AON",
-   "entry": 336.69,
-   "stop": 335.48,
+   "symbol": "CE",
+   "entry": 47.37,
+   "stop": 46.16,
    "risk": 1.21,
-   "trigger": "1:20 PM",
-   "live": 336.205,
-   "off_r": -0.4
+   "trigger": "9:50 AM",
+   "live": 47.04,
+   "off_r": -0.27
+  },
+  {
+   "symbol": "BMY",
+   "entry": 63.29,
+   "stop": 62.35,
+   "risk": 0.94,
+   "trigger": "9:50 AM",
+   "live": 63.04,
+   "off_r": -0.27
+  },
+  {
+   "symbol": "GILD",
+   "entry": 172.61,
+   "stop": 170.93,
+   "risk": 1.68,
+   "trigger": "9:50 AM",
+   "live": 172.055,
+   "off_r": -0.33
+  },
+  {
+   "symbol": "SPXC",
+   "entry": 145.2,
+   "stop": 141.74,
+   "risk": 3.46,
+   "trigger": "9:50 AM",
+   "live": 144.0,
+   "off_r": -0.35
+  },
+  {
+   "symbol": "GD",
+   "entry": 381.44,
+   "stop": 378.08,
+   "risk": 3.36,
+   "trigger": "9:50 AM",
+   "live": 380.265,
+   "off_r": -0.35
+  },
+  {
+   "symbol": "REGN",
+   "entry": 1066.91,
+   "stop": 1054.9,
+   "risk": 12.01,
+   "trigger": "9:50 AM",
+   "live": 1061.495,
+   "off_r": -0.45
+  },
+  {
+   "symbol": "CRH",
+   "entry": 95.5,
+   "stop": 93.91,
+   "risk": 1.59,
+   "trigger": "9:50 AM",
+   "live": 94.745,
+   "off_r": -0.47
   }
  ],
  "dropped": [
   {
-   "symbol": "SKHY",
-   "entry": 129.3,
-   "stop": 128.24,
-   "risk": 1.06,
-   "trigger": "2:15 PM",
-   "live": 128.598,
-   "off_r": -0.66,
-   "why": "0.66R under the entry, too close to the stop"
+   "symbol": "QNT",
+   "entry": 53.4,
+   "stop": 51.27,
+   "risk": 2.13,
+   "trigger": "9:50 AM",
+   "live": 54.18,
+   "off_r": 0.37,
+   "why": "ran 0.37R past the entry"
   },
   {
-   "symbol": "CRCL",
-   "entry": 47.07,
-   "stop": 46.35,
-   "risk": 0.72,
-   "trigger": "2:05 PM",
-   "live": 47.25,
-   "off_r": 0.25,
-   "why": "ran 0.25R past the entry"
+   "symbol": "SLS",
+   "entry": 17.64,
+   "stop": 16.88,
+   "risk": 0.76,
+   "trigger": "9:50 AM",
+   "live": 17.82,
+   "off_r": 0.24,
+   "why": "ran 0.24R past the entry"
   },
   {
-   "symbol": "SLB",
-   "entry": 48.1,
-   "stop": 47.78,
-   "risk": 0.32,
-   "trigger": "2:00 PM",
-   "live": 48.265,
-   "off_r": 0.52,
-   "why": "ran 0.52R past the entry"
-  },
-  {
-   "symbol": "CMI",
-   "entry": 433.61,
-   "stop": 430.05,
-   "risk": 3.56,
-   "trigger": "2:00 PM",
-   "live": 434.15,
-   "off_r": 0.15,
-   "why": "ran 0.15R past the entry"
-  },
-  {
-   "symbol": "ITW",
-   "entry": 283.26,
-   "stop": 282.23,
-   "risk": 1.03,
-   "trigger": "1:35 PM",
-   "live": 283.42,
-   "off_r": 0.16,
-   "why": "ran 0.16R past the entry"
-  },
-  {
-   "symbol": "OC",
-   "entry": 124.82,
-   "stop": 120.61,
-   "risk": 4.21,
-   "trigger": "1:20 PM",
-   "live": 132.56,
-   "off_r": 1.84,
-   "why": "ran 1.84R past the entry"
-  },
-  {
-   "symbol": "SOFI",
-   "entry": 12.89,
-   "stop": 12.81,
-   "risk": 0.08,
-   "trigger": "1:05 PM",
-   "live": 12.961,
-   "off_r": 0.89,
-   "why": "ran 0.89R past the entry"
-  },
-  {
-   "symbol": "HSY",
-   "entry": 181.3,
-   "stop": 180.47,
-   "risk": 0.83,
-   "trigger": "1:00 PM",
-   "live": 183.12,
-   "off_r": 2.19,
-   "why": "ran 2.19R past the entry"
-  },
-  {
-   "symbol": "CBOE",
-   "entry": 383.39,
-   "stop": 380.13,
-   "risk": 3.26,
-   "trigger": "12:40 PM",
-   "live": 384.72,
-   "off_r": 0.41,
-   "why": "ran 0.41R past the entry"
-  },
-  {
-   "symbol": "BMY",
-   "entry": 64.74,
-   "stop": 64.48,
-   "risk": 0.26,
-   "trigger": "12:20 PM",
-   "live": 64.24,
-   "off_r": -1.92,
-   "why": "1.92R under the entry, too close to the stop"
-  },
-  {
-   "symbol": "RTX",
-   "entry": 203.07,
-   "stop": 202.12,
-   "risk": 0.95,
-   "trigger": "12:00 PM",
-   "live": 204.0,
-   "off_r": 0.98,
-   "why": "ran 0.98R past the entry"
-  },
-  {
-   "symbol": "DELL",
-   "entry": 341.47,
-   "stop": 337.78,
-   "risk": 3.69,
-   "trigger": "12:00 PM",
-   "live": 342.03,
-   "off_r": 0.15,
-   "why": "ran 0.15R past the entry"
-  },
-  {
-   "symbol": "ATI",
-   "entry": 202.03,
-   "stop": 199.57,
-   "risk": 2.46,
-   "trigger": "11:50 AM",
-   "live": 204.11,
-   "off_r": 0.85,
-   "why": "ran 0.85R past the entry"
-  },
-  {
-   "symbol": "TRGP",
-   "entry": 312.83,
-   "stop": 310.96,
-   "risk": 1.87,
-   "trigger": "11:50 AM",
-   "live": 313.755,
-   "off_r": 0.49,
-   "why": "ran 0.49R past the entry"
-  },
-  {
-   "symbol": "HONA",
-   "entry": 163.47,
-   "stop": 162.25,
-   "risk": 1.22,
-   "trigger": "11:40 AM",
-   "live": 163.815,
+   "symbol": "UAL",
+   "entry": 103.38,
+   "stop": 101.27,
+   "risk": 2.11,
+   "trigger": "9:50 AM",
+   "live": 103.98,
    "off_r": 0.28,
    "why": "ran 0.28R past the entry"
   },
   {
-   "symbol": "STT",
-   "entry": 162.23,
-   "stop": 160.87,
-   "risk": 1.36,
-   "trigger": "11:25 AM",
-   "live": 163.81,
-   "off_r": 1.16,
-   "why": "ran 1.16R past the entry"
+   "symbol": "COIN",
+   "entry": 108.81,
+   "stop": 105.62,
+   "risk": 3.19,
+   "trigger": "9:50 AM",
+   "live": 110.525,
+   "off_r": 0.54,
+   "why": "ran 0.54R past the entry"
   },
   {
-   "symbol": "PDD",
-   "entry": 88.78,
-   "stop": 87.52,
-   "risk": 1.26,
-   "trigger": "11:15 AM",
-   "live": 89.45,
-   "off_r": 0.53,
-   "why": "ran 0.53R past the entry"
+   "symbol": "AAL",
+   "entry": 11.77,
+   "stop": 11.57,
+   "risk": 0.2,
+   "trigger": "9:50 AM",
+   "live": 11.815,
+   "off_r": 0.22,
+   "why": "ran 0.22R past the entry"
   },
   {
-   "symbol": "APP",
-   "entry": 409.56,
-   "stop": 396.5,
-   "risk": 13.06,
-   "trigger": "11:10 AM",
-   "live": 423.32,
-   "off_r": 1.05,
-   "why": "ran 1.05R past the entry"
-  },
-  {
-   "symbol": "COGT",
-   "entry": 27.16,
-   "stop": 25.88,
-   "risk": 1.28,
-   "trigger": "11:10 AM",
-   "live": 25.92,
-   "off_r": -0.97,
-   "why": "0.97R under the entry, too close to the stop"
-  },
-  {
-   "symbol": "GIS",
-   "entry": 32.94,
-   "stop": 32.76,
+   "symbol": "SOFI",
+   "entry": 13.44,
+   "stop": 13.26,
    "risk": 0.18,
-   "trigger": "11:10 AM",
-   "live": 32.74,
-   "off_r": -1.11,
-   "why": "1.11R under the entry, too close to the stop"
+   "trigger": "9:50 AM",
+   "live": 13.47,
+   "off_r": 0.17,
+   "why": "ran 0.17R past the entry"
   },
   {
-   "symbol": "ASO",
-   "entry": 59.26,
-   "stop": 57.92,
-   "risk": 1.34,
-   "trigger": "11:10 AM",
-   "live": 60.735,
-   "off_r": 1.1,
-   "why": "ran 1.10R past the entry"
+   "symbol": "BMNR",
+   "entry": 12.45,
+   "stop": 12.22,
+   "risk": 0.23,
+   "trigger": "9:50 AM",
+   "live": 12.59,
+   "off_r": 0.61,
+   "why": "ran 0.61R past the entry"
   },
   {
-   "symbol": "CASY",
-   "entry": 721.5,
-   "stop": 715.47,
-   "risk": 6.03,
-   "trigger": "11:05 AM",
-   "live": 716.17,
-   "off_r": -0.88,
-   "why": "0.88R under the entry, too close to the stop"
+   "symbol": "DAL",
+   "entry": 80.59,
+   "stop": 79.5,
+   "risk": 1.09,
+   "trigger": "9:50 AM",
+   "live": 81.24,
+   "off_r": 0.6,
+   "why": "ran 0.60R past the entry"
   },
   {
-   "symbol": "ABBV",
-   "entry": 290.46,
-   "stop": 288.57,
-   "risk": 1.89,
-   "trigger": "11:00 AM",
-   "live": 291.115,
-   "off_r": 0.35,
-   "why": "ran 0.35R past the entry"
+   "symbol": "HOOD",
+   "entry": 72.51,
+   "stop": 71.49,
+   "risk": 1.02,
+   "trigger": "9:50 AM",
+   "live": 73.065,
+   "off_r": 0.54,
+   "why": "ran 0.54R past the entry"
   },
   {
-   "symbol": "DXCM",
-   "entry": 77.35,
-   "stop": 76.31,
-   "risk": 1.04,
-   "trigger": "10:30 AM",
-   "live": 77.715,
-   "off_r": 0.35,
-   "why": "ran 0.35R past the entry"
+   "symbol": "MSTR",
+   "entry": 69.62,
+   "stop": 68.46,
+   "risk": 1.16,
+   "trigger": "9:50 AM",
+   "live": 70.37,
+   "off_r": 0.65,
+   "why": "ran 0.65R past the entry"
   },
   {
-   "symbol": "NVS",
-   "entry": 156.43,
-   "stop": 155.93,
-   "risk": 0.5,
-   "trigger": "10:25 AM",
-   "live": 156.065,
-   "off_r": -0.73,
-   "why": "0.73R under the entry, too close to the stop"
+   "symbol": "BIIB",
+   "entry": 303.36,
+   "stop": 300.04,
+   "risk": 3.32,
+   "trigger": "9:50 AM",
+   "live": 301.46,
+   "off_r": -0.57,
+   "why": "0.57R under the entry, too close to the stop"
   },
   {
-   "symbol": "CHTR",
-   "entry": 177.0,
-   "stop": 171.62,
-   "risk": 5.38,
-   "trigger": "10:20 AM",
-   "live": 178.43,
-   "off_r": 0.27,
-   "why": "ran 0.27R past the entry"
+   "symbol": "SNY",
+   "entry": 53.84,
+   "stop": 53.53,
+   "risk": 0.31,
+   "trigger": "9:50 AM",
+   "live": 53.62,
+   "off_r": -0.71,
+   "why": "0.71R under the entry, too close to the stop"
+  },
+  {
+   "symbol": "ICE",
+   "entry": 184.21,
+   "stop": 182.57,
+   "risk": 1.64,
+   "trigger": "9:50 AM",
+   "live": 184.72,
+   "off_r": 0.31,
+   "why": "ran 0.31R past the entry"
+  },
+  {
+   "symbol": "LLY",
+   "entry": 1426.9,
+   "stop": 1414.66,
+   "risk": 12.24,
+   "trigger": "9:50 AM",
+   "live": 1416.275,
+   "off_r": -0.87,
+   "why": "0.87R under the entry, too close to the stop"
+  },
+  {
+   "symbol": "RTX",
+   "entry": 205.99,
+   "stop": 204.02,
+   "risk": 1.97,
+   "trigger": "9:50 AM",
+   "live": 204.988,
+   "off_r": -0.51,
+   "why": "0.51R under the entry, too close to the stop"
   }
  ]
 }

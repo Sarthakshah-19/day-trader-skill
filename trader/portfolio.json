@@ -1,4 +1,65 @@
-{"cash": 82210.47, "positions": [
-  {"ticker": "NOW", "shares": 83, "lots": [{"id": "NOW-1", "date": "2026-12-08", "shares": 83, "cost": 7112.27}]},
-  {"ticker": "CRM", "shares": 52, "lots": [{"id": "CRM-1", "date": "2026-12-08", "shares": 52, "cost": 9521.2}]}
-]}
+{
+ "cash": 40401.43,
+ "positions": [
+  {
+   "ticker": "ARGX",
+   "shares": 11,
+   "lots": [
+    {
+     "id": "ARGX-1",
+     "date": "2026-12-09",
+     "shares": 11,
+     "cost": 13236.45
+    }
+   ]
+  },
+  {
+   "ticker": "CMG",
+   "shares": 373,
+   "lots": [
+    {
+     "id": "CMG-1",
+     "date": "2026-12-09",
+     "shares": 373,
+     "cost": 14878.97
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "shares": 52,
+   "lots": [
+    {
+     "id": "CRM-1",
+     "date": "2026-12-08",
+     "shares": 52,
+     "cost": 9521.2
+    }
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "shares": 83,
+   "lots": [
+    {
+     "id": "NOW-1",
+     "date": "2026-12-08",
+     "shares": 83,
+     "cost": 7112.27
+    }
+   ]
+  },
+  {
+   "ticker": "TDG",
+   "shares": 11,
+   "lots": [
+    {
+     "id": "TDG-1",
+     "date": "2026-12-09",
+     "shares": 11,
+     "cost": 13693.24
+    }
+   ]
+  }
+ ]
+}
