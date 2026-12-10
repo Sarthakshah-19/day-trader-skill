@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T15:56:16Z",
+  "as_of": "2026-12-10T14:57:18Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -63,7 +63,11 @@
     "ARGX": 1203.6,
     "ALAB": 190.76,
     "CHWY": 25.925,
-    "MPWR": 1339.48
+    "MPWR": 1339.48,
+    "LIFE": 37.455,
+    "MDB": 276.22,
+    "SG": 13.346,
+    "EYE": 18.95
   },
   "detail": {
     "DDOG": {
@@ -431,6 +435,30 @@
       "time": "2026-12-09T15:56:13Z",
       "source": "yahoo",
       "fetched": "2026-12-09T15:56:16Z"
+    },
+    "LIFE": {
+      "prev_close": 36.24,
+      "time": "2026-12-10T14:55:49Z",
+      "source": "yahoo",
+      "fetched": "2026-12-10T14:56:10Z"
+    },
+    "MDB": {
+      "prev_close": 270.65,
+      "time": "2026-12-10T14:56:32Z",
+      "source": "yahoo",
+      "fetched": "2026-12-10T14:56:33Z"
+    },
+    "SG": {
+      "prev_close": 13.32,
+      "time": "2026-12-10T14:56:46Z",
+      "source": "yahoo",
+      "fetched": "2026-12-10T14:56:54Z"
+    },
+    "EYE": {
+      "prev_close": 18.86,
+      "time": "2026-12-10T14:57:11Z",
+      "source": "yahoo",
+      "fetched": "2026-12-10T14:57:18Z"
     }
   }
 }

@@ -1,15 +1,39 @@
 {
-  "cash": 91490.66,
+  "cash": 60159.97,
   "positions": [
     {
-      "ticker": "NOW",
-      "shares": 83,
+      "ticker": "EYE",
+      "shares": 735,
       "lots": [
         {
-          "id": "NOW-1",
-          "date": "2026-12-08",
-          "shares": 83,
-          "cost": 7112.27
+          "id": "EYE-1",
+          "date": "2026-12-10",
+          "shares": 735,
+          "cost": 13972.35
+        }
+      ]
+    },
+    {
+      "ticker": "MDB",
+      "shares": 46,
+      "lots": [
+        {
+          "id": "MDB-1",
+          "date": "2026-12-10",
+          "shares": 46,
+          "cost": 12720.84
+        }
+      ]
+    },
+    {
+      "ticker": "SG",
+      "shares": 862,
+      "lots": [
+        {
+          "id": "SG-1",
+          "date": "2026-12-10",
+          "shares": 862,
+          "cost": 11524.94
         }
       ]
     }

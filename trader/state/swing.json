@@ -1,14 +1,3 @@
 {
-  "positions": [
-    {
-      "symbol": "NOW",
-      "entry_date": "2026-12-08",
-      "shares": 83,
-      "entry": 85.69,
-      "stop": 82.66,
-      "target": 91.6,
-      "exit_by": "2026-12-10",
-      "order_id": "bfcb2164-dd3d-4c17-a44f-f6211d039adb"
-    }
-  ]
+  "positions": []
 }
