@@ -2971,6 +2971,16 @@
       "qty": "735",
       "price": 19.01,
       "plain": "BUY 735 EYE at 19.01"
+    },
+    {
+      "at": "2026-12-10T15:43:59-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "EYE",
+      "side": "sell",
+      "qty": "735",
+      "price": 19.33,
+      "plain": "SELL 735 EYE at 19.33"
     }
   ]
 }
