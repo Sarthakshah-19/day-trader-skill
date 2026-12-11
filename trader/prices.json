@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T14:57:18Z",
+  "as_of": "2026-12-11T14:56:29Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -47,7 +47,7 @@
     "BF.B": 30.66,
     "SGRY": 26.33,
     "PGR": 233.18,
-    "LEGN": 19.68,
+    "LEGN": 16.98,
     "CPRT": 29.07,
     "GD": 381.99,
     "D": 70.01,
@@ -67,7 +67,9 @@
     "LIFE": 37.455,
     "MDB": 276.22,
     "SG": 13.346,
-    "EYE": 18.95
+    "EYE": 18.95,
+    "PANW": 443.13,
+    "ATAT": 41.84
   },
   "detail": {
     "DDOG": {
@@ -335,10 +337,10 @@
       "fetched": "2026-12-04T14:58:19Z"
     },
     "LEGN": {
-      "prev_close": 18.48,
-      "time": "2026-12-04T14:58:15Z",
+      "prev_close": 16.4,
+      "time": "2026-12-11T14:56:09Z",
       "source": "yahoo",
-      "fetched": "2026-12-04T14:58:27Z"
+      "fetched": "2026-12-11T14:56:29Z"
     },
     "CPRT": {
       "prev_close": 27.77,
@@ -459,6 +461,18 @@
       "time": "2026-12-10T14:57:11Z",
       "source": "yahoo",
       "fetched": "2026-12-10T14:57:18Z"
+    },
+    "PANW": {
+      "prev_close": 439.12,
+      "time": "2026-12-11T14:55:58Z",
+      "source": "yahoo",
+      "fetched": "2026-12-11T14:56:00Z"
+    },
+    "ATAT": {
+      "prev_close": 40.8,
+      "time": "2026-12-11T14:56:10Z",
+      "source": "yahoo",
+      "fetched": "2026-12-11T14:56:19Z"
     }
   }
 }

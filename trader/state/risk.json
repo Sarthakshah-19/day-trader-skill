@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-10",
-  "now_new_york": "2026-12-10 09:57",
+  "date": "2026-12-11",
+  "now_new_york": "2026-12-11 09:56",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "EYE",
+      "symbol": "LEGN",
       "side": "buy",
       "kind": "entry",
-      "amount": "735 shares",
-      "value_usd": 14016.45,
-      "entry_ref": 19.07,
+      "amount": "781 shares",
+      "value_usd": 13331.67,
+      "entry_ref": 17.07,
       "entry_ref_from": "plan",
-      "stop": 18.73,
-      "target": 19.75,
-      "risk_per_share": 0.34,
-      "max_loss": 249.9,
+      "stop": 16.75,
+      "target": 17.71,
+      "risk_per_share": 0.32,
+      "max_loss": 249.92,
       "reward_risk": 2.0,
-      "fingerprint": "00511246be26163f",
+      "fingerprint": "b3f48c84008f2032",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 19.07 (the plan's entry), stop 18.73, target 19.75: risk 0.34 a share",
-        "max loss $249.90 (limit $250), reward:risk 2.00 (min 1.5)",
-        "today before this: 2 of 8 trades, $495.62 of $5,000 daily loss"
+        "entry 17.07 (the plan's entry), stop 16.75, target 17.71: risk 0.32 a share",
+        "max loss $249.92 (limit $250), reward:risk 2.00 (min 1.5)",
+        "today before this: 2 of 8 trades, $499.23 of $5,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 60115.87,
+  "cash_after": 64786.74,
   "today": {
     "orders_placed": 2,
     "entries_placed": 2,
-    "loss_at_risk": 495.62,
+    "loss_at_risk": 499.23,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-10T14:57:18Z",
-  "checked_at": "2026-12-10T14:57:22Z",
+  "prices_as_of": "2026-12-11T14:56:29Z",
+  "checked_at": "2026-12-11T14:56:29Z",
   "orders_file": "trader/orders.json"
 }

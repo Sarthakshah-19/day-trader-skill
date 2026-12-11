@@ -1,1 +1,41 @@
-{"cash": 98076.86, "positions": []}
+{
+  "cash": 49041.51,
+  "positions": [
+    {
+      "ticker": "PANW",
+      "shares": 45.0,
+      "lots": [
+        {
+          "id": "PANW-1",
+          "date": "2026-12-11",
+          "shares": 45.0,
+          "cost": 19957.5
+        }
+      ]
+    },
+    {
+      "ticker": "LEGN",
+      "shares": 781.0,
+      "lots": [
+        {
+          "id": "LEGN-1",
+          "date": "2026-12-11",
+          "shares": 781.0,
+          "cost": 13261.38
+        }
+      ]
+    },
+    {
+      "ticker": "ATAT",
+      "shares": 378.0,
+      "lots": [
+        {
+          "id": "ATAT-1",
+          "date": "2026-12-11",
+          "shares": 378.0,
+          "cost": 15815.52
+        }
+      ]
+    }
+  ]
+}
