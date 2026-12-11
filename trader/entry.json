@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "UNP",
+  "symbol": "HD",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "10:20 AM",
-  "bar_start": "10:15",
-  "bar_index": 9,
-  "price": 286.04,
-  "level": 285.81,
+  "time": "10:30 AM",
+  "bar_start": "10:25",
+  "bar_index": 11,
+  "price": 350.55,
+  "level": 350.08,
   "interval": "5m",
   "opening_range": {
-    "high": 285.81,
-    "low": 282.89,
+    "high": 350.08,
+    "low": 346.59,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T15:25:19Z",
-  "reason": "the 10:15 bar closed above the range high"
+  "checked_at": "2026-12-11T15:54:58Z",
+  "reason": "the 10:25 bar closed above the range high"
 }

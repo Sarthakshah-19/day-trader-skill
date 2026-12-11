@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T15:25:21Z",
+  "as_of": "2026-12-11T15:55:03Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -71,7 +71,8 @@
     "PANW": 443.13,
     "ATAT": 41.84,
     "V": 432.26,
-    "UNP": 286.16
+    "UNP": 286.16,
+    "HD": 350.42
   },
   "detail": {
     "DDOG": {
@@ -487,6 +488,12 @@
       "time": "2026-12-11T15:25:21Z",
       "source": "yahoo",
       "fetched": "2026-12-11T15:25:21Z"
+    },
+    "HD": {
+      "prev_close": 345.15,
+      "time": "2026-12-11T15:54:58Z",
+      "source": "yahoo",
+      "fetched": "2026-12-11T15:55:03Z"
     }
   }
 }
