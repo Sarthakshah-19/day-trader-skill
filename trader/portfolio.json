@@ -1,39 +1,63 @@
 {
-  "cash": 49041.51,
+  "cash": 10252.59,
   "positions": [
     {
-      "ticker": "PANW",
-      "shares": 45.0,
+      "ticker": "ATAT",
+      "shares": 378,
       "lots": [
         {
-          "id": "PANW-1",
+          "id": "ATAT-1",
           "date": "2026-12-11",
-          "shares": 45.0,
-          "cost": 19957.5
+          "shares": 378,
+          "cost": 15815.52
         }
       ]
     },
     {
       "ticker": "LEGN",
-      "shares": 781.0,
+      "shares": 781,
       "lots": [
         {
           "id": "LEGN-1",
           "date": "2026-12-11",
-          "shares": 781.0,
+          "shares": 781,
           "cost": 13261.38
         }
       ]
     },
     {
-      "ticker": "ATAT",
-      "shares": 378.0,
+      "ticker": "PANW",
+      "shares": 45,
       "lots": [
         {
-          "id": "ATAT-1",
+          "id": "PANW-1",
           "date": "2026-12-11",
-          "shares": 378.0,
-          "cost": 15815.52
+          "shares": 45,
+          "cost": 19957.5
+        }
+      ]
+    },
+    {
+      "ticker": "UNP",
+      "shares": 66,
+      "lots": [
+        {
+          "id": "UNP-1",
+          "date": "2026-12-11",
+          "shares": 66,
+          "cost": 18886.56
+        }
+      ]
+    },
+    {
+      "ticker": "V",
+      "shares": 46,
+      "lots": [
+        {
+          "id": "V-1",
+          "date": "2026-12-11",
+          "shares": 46,
+          "cost": 19902.36
         }
       ]
     }
