@@ -3191,6 +3191,36 @@
       "qty": "66",
       "price": 286.16,
       "plain": "BUY 66 UNP at 286.16"
+    },
+    {
+      "at": "2026-12-11T15:44:55-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "ATAT",
+      "side": "sell",
+      "qty": "378",
+      "price": 42.02,
+      "plain": "SELL 378 ATAT at 42.02"
+    },
+    {
+      "at": "2026-12-11T15:44:55-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "LEGN",
+      "side": "sell",
+      "qty": "781",
+      "price": 16.95,
+      "plain": "SELL 781 LEGN at 16.95"
+    },
+    {
+      "at": "2026-12-11T15:44:55-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "V",
+      "side": "sell",
+      "qty": "46",
+      "price": 429.33,
+      "plain": "SELL 46 V at 429.33"
     }
   ]
 }
