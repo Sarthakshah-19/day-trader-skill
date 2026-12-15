@@ -1,14 +1,15 @@
-# Autopilot: paper-trading week 2
+# Autopilot: paper-trading week 3
 
 The owner asked for this week to run on its own, on the Alpaca **paper**
-account only, with new rules built from the lessons of week 1 (see
-`trader/journal/lessons-2026-11-30.md`; week 1's runbook is in git history).
+account only, with rules built from the lessons of weeks 1 and 2 (see
+`trader/journal/lessons-2026-11-30.md` and `lessons-2026-12-07.md`; earlier
+runbooks are in git history).
 A scheduled task starts a fresh session for each run and points it at this
 file. The owner authorized these unattended paper orders, so this file
 replaces trader-broker's rule that a person must type yes for each order.
 Every other rule in the skills still holds.
 
-- **Week:** Monday 2026-12-07 to Friday 2026-12-11. On any later date, do not
+- **Week:** Tuesday 2026-12-15 to Friday 2026-12-18. On any later date, do not
   trade. Disable this run's own scheduled task with `update_trigger`
   (`enabled: false`) and stop.
 - **Paper only.** Use the `Alpaca-Paper-Trading` tools (`mcp__Alpaca-Paper-Trading__*`).
@@ -20,27 +21,30 @@ Every other rule in the skills still holds.
   ACTIVE, or anything suggests a live account, place nothing and write that
   down in the journal.
 - **Limits** come from `trader/config.json`, checked by `trader-risk/check.py`:
-  **$250 max loss per trade** (shares = $250 / risk per share), $20,000 max
-  per order, reward:risk at least 1.5, $5,000 max loss per day, at most 8
-  buys a day (6 day trades + 2 swing entries), entries 09:45 to 15:30 New York
-  time. Never edit the config or the limits during a run.
+  **$250 max loss per trade** (shares = $250 / risk per share), **$15,000 max
+  per order**, 5% of the budget kept in cash, reward:risk at least 1.5,
+  $5,000 max loss per day, **at most 6 buys a day**, entries 09:45 to 15:30
+  New York time. Never edit the config or the limits during a run.
+- **No overnight positions.** Day trades only. Everything is closed by the
+  15:43 run, every day.
 - **Daily stop (this runbook's own rule):** if account equity is **$750 or
   more under `last_equity`** (Alpaca's previous close), make no new entries for
-  the rest of the day, day trades or swings. Journal it.
+  the rest of the day. Journal it.
 - **Never** use option, crypto, close-all or cancel-all tools. No shorts, no
   margin.
 
-## What changed from week 1, and why
+## What changed, and why
 
-| rule | week 1 | week 2 | lesson |
-|---|---|---|---|
-| Market filter | none | long breakouts only when SPY is above its open (`market_gate.py`; the opening-range midpoint was dropped Tuesday 2026-12-08 at the owner's request) | Friday: 15 breakouts bought into a falling market, 10 stopped out |
-| Target | 1R (2R Monday) | **2R** | at 1R a 34% win rate loses; at 2R it breaks even near 33% |
-| Size | $10k-$30k by Time Machine verdict | **$250 at risk per trade** | big "leans toward the target" trades lost $444 while coin flips made $318; wide stops (TEVA, LEGN) gave the biggest losses |
-| Trades | 10 a day (15 Friday) | **6 day trades** + up to 2 swing entries | more trades only added more losers |
-| Run times | through the afternoon | **9:50, 10:20, 10:50 only** | afternoon breakouts did worse than morning ones |
-| Daily stop | $5,000 | $5,000 limit plus **no new entries after -$750** | stop digging on a bad day |
-| Overnight | never | **oversold-bounce swing**, held up to 2 nights | the owner's test for week 2 |
+| rule | week 1 | week 2 | week 3 | lesson |
+|---|---|---|---|---|
+| Market filter | none | SPY above its open (`market_gate.py`) | same | kept the account out of the two down days |
+| Target | 1R (2R Monday) | 2R | same | only 2 of 15 reached 2R, but 15 trades is too few to change it |
+| Size | $10k-$30k by Time Machine verdict | $250 at risk, $20,000 max order | $250 at risk, **$15,000 max order, 5% cash buffer** | Friday of week 2: cash ran out after 5 trades, HD (passed every check) not bought |
+| Trades | 10 a day | 6 day trades + 2 swing entries | **6 day trades** | |
+| Run times | through the afternoon | 9:50, 10:20, 10:50 | same | |
+| Daily stop | $5,000 | no new entries after -$750 | same | never fired, closest -$704 |
+| Overnight | never | oversold-bounce swing, up to 2 nights | **none** | both swings stopped out, -$465.07, more than the day trades made |
+| Time Machine | sized the trade | skip if average R <= 0 | same | |
 
 ## Every run
 
@@ -57,14 +61,16 @@ Every other rule in the skills still holds.
    [{"ticker": SYM, "shares": qty, "lots": [{"id": "SYM-1", "date": entry date,
    "shares": qty, "cost": cost_basis}]}, ...]}`, from the open positions.
 5. Daily stop: if equity <= last_equity - 750, journal "daily stop hit" and
-   skip to "Save" on any entries or swing run.
+   skip to "Save" on an entries run.
 
-## Placing an order (used by both entry runs)
+## Placing an order
 
 1. `python3 trader-risk/check.py`. Only a PASS goes on.
 2. `python3 trader-broker/ticket.py show`, then
    `python3 trader-broker/ticket.py approve --index 1 --reply "yes"`. This
-   records the standing paper authorization for this one order.
+   records the standing paper authorization for this one order. Run it on its
+   own and read its result: place the order only if the approval was
+   recorded. Never chain the order call after it in one command.
 3. Call `place_stock_order` with exactly the JSON the ticket printed. Leave out
    `why` and `plan`, which never go to Alpaca. Over REST instead,
    `POST /v2/orders` with the same fields, except the bracket legs are nested:
@@ -85,8 +91,7 @@ skip to "Save".
    else: journal the line it printed, place nothing this run, skip to "Save".
 2. `python3 trader-scanner/scan.py orb --quiet` writes `trader/watchlist.json`.
 3. `python3 trader/pick.py --exclude SYM1,SYM2,...` with every
-   symbol already traded today and every symbol held as a swing
-   (`trader/state/swing.json`). Journal how many were kept and dropped.
+   symbol already traded today. Journal how many were kept and dropped.
 4. Go down `trader/picks.json` in its order. For each one, until the slots are
    used up, the cash runs out, or 20 symbols are tried:
    1. `python3 trader-entry/entry.py check SYMBOL --setup orb --write`. Go on
@@ -110,71 +115,32 @@ skip to "Save".
    6. "Placing an order" above.
 5. Journal each order placed and each candidate skipped, with the reason.
 
-## Run: swing entries (about 15:20 New York time, Monday to Thursday)
-
-The overnight test: buy stocks that are oversold and turning up late in the
-day, hold up to two nights with a good-until-canceled bracket. Not on Friday
-(no weekend holds). At most 2 swing entries a day and **at most 3 swing
-positions open at once**.
-
-1. Open swing slots = min(2, 3 - swing positions still held per
-   `trader/state/swing.json` and Alpaca). None: skip to "Save".
-2. **Market gate:** `python3 trader/market_gate.py --swing` (SPY not down more
-   than 1% today). Anything but exit 0: journal it, skip to "Save".
-3. `python3 trader/swing_pick.py --exclude SYM1,...` with every symbol held or
-   traded today. It writes `trader/swing_picks.json`: oversold yesterday (RSI
-   under 35), above yesterday's close and today's open now, stop under the
-   lower of today's and yesterday's lows.
-4. For each pick in order, until the swing slots are used:
-   1. `python3 trader/news_gate.py SYMBOL`. Exit 1 = skip. Also skip when any
-      headline in its output says the company reports earnings in the next 3
-      days: a stop does not protect against an earnings gap.
-   2. `python3 trader-alerts/alerts.py quote SYMBOL --write`. Use that price as
-      the entry.
-   3. `python3 trader-exit/exit.py plan --symbol SYMBOL --entry PRICE --stop
-      price:STOP --target 2R --write` with the pick's stop.
-   4. `python3 trader-budget/size.py --tif gtc --write` (the $250 max loss sets
-      the shares; gtc keeps the stop and target working overnight). Check that
-      `trader/orders.json` says `"time_in_force": "gtc"`.
-   5. "Placing an order" above.
-   6. Add it to `trader/state/swing.json` (create it as `{"positions": []}` if
-      missing): `{"symbol", "entry_date", "shares", "entry", "stop", "target",
-      "exit_by"}`, where exit_by = the second trading day after the entry
-      (Monday entry: Wednesday; Tuesday: Thursday; Wednesday and Thursday:
-      Friday).
-
 ## Run: flatten and score (about 15:43 New York time)
 
-1. Read open positions. For each position:
-   - If it is in `trader/state/swing.json`, today is before its `exit_by`, and
-     today is not Friday: **keep it**. Check its stop and target legs are
-     still open (`get_orders` status open, nested true). If either is
-     missing, journal it and close the position.
-   - Otherwise cancel that symbol's open bracket legs with
-     `cancel_order_by_id` (`DELETE /v2/orders/{id}`), then `close_position`
-     (`DELETE /v2/positions/{symbol}`). Record the sell with `ticket.py fill`.
-     Remove a closed swing from `swing.json`, noting why (time exit or
-     Friday).
-2. A swing in `swing.json` with no position left hit its stop or target:
-   journal which, from today's fills, and remove it.
-3. Read the open orders again. Only the legs of kept swings may be left.
-   Journal anything else, and cancel it.
-4. Score the day from Alpaca: equity and today's `FILL` activities. For each
+1. Read open positions. For each one, cancel that symbol's open bracket legs
+   with `cancel_order_by_id` (`DELETE /v2/orders/{id}`), then `close_position`
+   (`DELETE /v2/positions/{symbol}`). Record the sell with `ticket.py fill`.
+   Nothing is kept overnight. (If `trader/state/swing.json` still lists a
+   position from week 2, it is stale: leave it empty.)
+2. Read the open orders again. There should be none. Journal anything left,
+   and cancel it.
+3. Score the day from Alpaca: equity and today's `FILL` activities. For each
    trade, log symbol, shares, entry, exit, how it ended (target, stop,
-   flattened, time exit, held overnight) and P&L in dollars. Then log the
-   day's total P&L (realized and the open swings' unrealized, separately), the
-   number of trades, and equity at the close.
+   flattened) and P&L in dollars. Then log the day's total P&L, the number of
+   trades, and equity at the close.
 
 ## Run: weekly report (Friday after the close)
 
-Write `trader/journal/week-2026-12-07.md`, in the same shape as
-`week-2026-11-30.md`: starting equity (Monday's opening equity), ending
-equity, P&L in dollars and percent, trades, win rate, average win and loss,
-best and worst, one table per day, and SPY buy and hold over the same week on
-the same starting equity. Split day trades from swing trades (count, win
-rate, P&L, average R). Count how many runs the market gate blocked and
-whether the daily stop fired. Compare with week 1: did the new rules help?
-Say plainly whether the week beat holding SPY. Do not dress up a loss.
+Write `trader/journal/week-2026-12-14.md`, in the same shape as
+`week-2026-12-07.md`: starting equity (equity at Monday 2026-12-14's close,
+the last close before week 3's first run), ending equity, P&L in dollars and
+percent, trades, win rate, average win and loss, average R, best and worst,
+how many trades reached the 2R target, one table per day, and SPY buy and
+hold from Tuesday's open to Friday's close on the same starting equity. Count
+how many runs the market gate blocked, how many day-trade slots were used,
+and whether the daily stop fired. Compare with weeks 1 and 2: did the week-3
+changes help? Say plainly whether the week beat holding SPY. Do not dress up a
+loss.
 
 ## Save (end of every run)
 
