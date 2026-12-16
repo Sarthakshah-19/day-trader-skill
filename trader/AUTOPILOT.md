@@ -33,9 +33,15 @@ Every other rule in the skills still holds.
   `asset_class` is `us_option` (or whose symbol is an option contract like
   `NVDA261218C00125000`). Leave them exactly as they are and list them in the
   journal as "owner's option positions, not touched".
-- **Daily stop (this runbook's own rule):** if account equity is **$750 or
-  more under `last_equity`** (Alpaca's previous close), make no new entries for
-  the rest of the day. Journal it.
+- **Daily stop (this runbook's own rule):** if the **autopilot's own stock
+  P&L today** is **-$750 or worse**, make no new entries for the rest of the
+  day. Journal it. The owner's option trades never count toward it (owner's
+  instruction, 2026-12-16): do not use equity minus `last_equity`, which
+  includes them. Stock P&L today = sum of today's stock sell fills (qty x
+  price) - sum of today's stock buy fills + current `market_value` of open
+  stock positions (`asset_class` `us_equity`; every stock position is opened
+  the same day). Option fills have symbols like `NVDA261230C00130000`
+  (ticker, 6-digit date, C or P, 8-digit strike): leave them out.
 - **Never** use option, crypto, close-all or cancel-all tools. No shorts, no
   margin.
 
@@ -67,8 +73,9 @@ Every other rule in the skills still holds.
    [{"ticker": SYM, "shares": qty, "lots": [{"id": "SYM-1", "date": entry date,
    "shares": qty, "cost": cost_basis}]}, ...]}`, from the open stock positions
    (`asset_class` `us_equity` only; leave option positions out).
-5. Daily stop: if equity <= last_equity - 750, journal "daily stop hit" and
-   skip to "Save" on an entries run.
+5. Daily stop: work out the stock P&L today as in the rule above. If it is
+   -750 or worse, journal "daily stop hit" and skip to "Save" on an entries
+   run. Journal the number either way.
 
 ## Placing an order
 
@@ -138,9 +145,10 @@ skip to "Save".
    cancel it.
 3. Score the day from Alpaca: equity and today's `FILL` activities. For each
    trade, log symbol, shares, entry, exit, how it ended (target, stop,
-   flattened) and P&L in dollars. Score stock trades only; list the owner's
-   option fills separately, and note that account equity (and so the daily
-   stop) includes them. Then log the day's total P&L, the number of
+   flattened) and P&L in dollars. Score stock trades only. List the owner's
+   option positions and fills separately under "owner's options (not the
+   autopilot's)": they are in account equity but not in the autopilot's P&L
+   or the daily stop. Then log the day's total P&L, the number of
    trades, and equity at the close.
 
 ## Run: weekly report (Friday after the close)
@@ -152,7 +160,9 @@ percent, trades, win rate, average win and loss, average R, best and worst,
 how many trades reached the 2R target, one table per day, and SPY buy and
 hold from Tuesday's open to Friday's close on the same starting equity. Count
 how many runs the market gate blocked, how many day-trade slots were used,
-how the 11:20 and 11:50 entries did against the earlier ones,
+how the 11:20 and 11:50 entries did against the earlier ones, the
+autopilot's P&L with the owner's option trades taken out (report those in
+their own short section),
 and whether the daily stop fired. Compare with weeks 1 and 2: did the week-3
 changes help? Say plainly whether the week beat holding SPY. Do not dress up a
 loss.
