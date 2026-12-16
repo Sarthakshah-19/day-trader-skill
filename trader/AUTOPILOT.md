@@ -41,7 +41,7 @@ Every other rule in the skills still holds.
 | Target | 1R (2R Monday) | 2R | same | only 2 of 15 reached 2R, but 15 trades is too few to change it |
 | Size | $10k-$30k by Time Machine verdict | $250 at risk, $20,000 max order | $250 at risk, **$15,000 max order, 5% cash buffer** | Friday of week 2: cash ran out after 5 trades, HD (passed every check) not bought |
 | Trades | 10 a day | 6 day trades + 2 swing entries | **6 day trades** | |
-| Run times | through the afternoon | 9:50, 10:20, 10:50 | same | |
+| Run times | through the afternoon | 9:50, 10:20, 10:50 | 9:50, 10:20, 10:50, **plus 11:20 and 11:50 from Thursday 2026-12-17** | Tue and Wed of week 3: all three runs blocked; Wednesday SPY turned up after 11 and closed +0.8% from its open |
 | Daily stop | $5,000 | no new entries after -$750 | same | never fired, closest -$704 |
 | Overnight | never | oversold-bounce swing, up to 2 nights | **none** | both swings stopped out, -$465.07, more than the day trades made |
 | Time Machine | sized the trade | skip if average R <= 0 | same | |
@@ -81,10 +81,12 @@ Every other rule in the skills still holds.
    once filled), or `--status failed --note "..."`. Never retry a failed order
    in the same run.
 
-## Run: day-trade entries (about 9:50, 10:20 and 10:50 New York time)
+## Run: day-trade entries (about 9:50, 10:20, 10:50, 11:20 and 11:50 New York time)
 
 Slots = 6 minus today's entries, and at most 3 entries for the day after the
-9:50 run, 5 after the 10:20 run, 6 after the 10:50 run. With no slots left,
+9:50 run, 5 after the 10:20 run, 6 after the 10:50, 11:20 and 11:50 runs
+(the two later runs, added Wednesday 2026-12-16 at the owner's request, only
+use slots the morning left open). Same gate, same steps. With no slots left,
 skip to "Save".
 
 1. **Market gate:** `python3 trader/market_gate.py`. Exit 0 = PASS. Anything
@@ -138,6 +140,7 @@ percent, trades, win rate, average win and loss, average R, best and worst,
 how many trades reached the 2R target, one table per day, and SPY buy and
 hold from Tuesday's open to Friday's close on the same starting equity. Count
 how many runs the market gate blocked, how many day-trade slots were used,
+how the 11:20 and 11:50 entries did against the earlier ones,
 and whether the daily stop fired. Compare with weeks 1 and 2: did the week-3
 changes help? Say plainly whether the week beat holding SPY. Do not dress up a
 loss.
