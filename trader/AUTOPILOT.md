@@ -25,8 +25,14 @@ Every other rule in the skills still holds.
   per order**, 5% of the budget kept in cash, reward:risk at least 1.5,
   $5,000 max loss per day, **at most 6 buys a day**, entries 09:45 to 15:30
   New York time. Never edit the config or the limits during a run.
-- **No overnight positions.** Day trades only. Everything is closed by the
-  15:43 run, every day.
+- **No overnight positions.** Day trades only. Every stock position is closed
+  by the 15:43 run, every day.
+- **The owner's own option trades are not the autopilot's.** From 2026-12-17
+  the owner may buy and sell options by hand on this paper account. Never
+  close, cancel, size against or count any position or order whose
+  `asset_class` is `us_option` (or whose symbol is an option contract like
+  `NVDA261218C00125000`). Leave them exactly as they are and list them in the
+  journal as "owner's option positions, not touched".
 - **Daily stop (this runbook's own rule):** if account equity is **$750 or
   more under `last_equity`** (Alpaca's previous close), make no new entries for
   the rest of the day. Journal it.
@@ -59,7 +65,8 @@ Every other rule in the skills still holds.
 4. Rewrite `trader/portfolio.json` from Alpaca, so sizing and the risk check
    see the real account: `{"cash": <account cash>, "positions":
    [{"ticker": SYM, "shares": qty, "lots": [{"id": "SYM-1", "date": entry date,
-   "shares": qty, "cost": cost_basis}]}, ...]}`, from the open positions.
+   "shares": qty, "cost": cost_basis}]}, ...]}`, from the open stock positions
+   (`asset_class` `us_equity` only; leave option positions out).
 5. Daily stop: if equity <= last_equity - 750, journal "daily stop hit" and
    skip to "Save" on an entries run.
 
@@ -119,16 +126,21 @@ skip to "Save".
 
 ## Run: flatten and score (about 15:43 New York time)
 
-1. Read open positions. For each one, cancel that symbol's open bracket legs
+1. Read open positions. Skip every option position (`asset_class`
+   `us_option`): it is the owner's, never close it. For each stock position,
+   cancel that symbol's open bracket legs
    with `cancel_order_by_id` (`DELETE /v2/orders/{id}`), then `close_position`
    (`DELETE /v2/positions/{symbol}`). Record the sell with `ticket.py fill`.
    Nothing is kept overnight. (If `trader/state/swing.json` still lists a
    position from week 2, it is stale: leave it empty.)
-2. Read the open orders again. There should be none. Journal anything left,
-   and cancel it.
+2. Read the open orders again. Apart from orders for option contracts (the
+   owner's, leave them), there should be none. Journal anything else left, and
+   cancel it.
 3. Score the day from Alpaca: equity and today's `FILL` activities. For each
    trade, log symbol, shares, entry, exit, how it ended (target, stop,
-   flattened) and P&L in dollars. Then log the day's total P&L, the number of
+   flattened) and P&L in dollars. Score stock trades only; list the owner's
+   option fills separately, and note that account equity (and so the daily
+   stop) includes them. Then log the day's total P&L, the number of
    trades, and equity at the close.
 
 ## Run: weekly report (Friday after the close)
