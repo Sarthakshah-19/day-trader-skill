@@ -3473,6 +3473,36 @@
       "qty": "40",
       "price": 373.74,
       "plain": "BUY 40 TRV at 373.74"
+    },
+    {
+      "at": "2026-12-17T15:45:06-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "NTSK",
+      "side": "sell",
+      "qty": "177",
+      "price": 36.07,
+      "plain": "SELL 177 NTSK at 36.07"
+    },
+    {
+      "at": "2026-12-17T15:45:06-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "TRV",
+      "side": "sell",
+      "qty": "40",
+      "price": 375.86,
+      "plain": "SELL 40 TRV at 375.86"
+    },
+    {
+      "at": "2026-12-17T15:45:06-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "UPS",
+      "side": "sell",
+      "qty": "136",
+      "price": 109.21,
+      "plain": "SELL 136 UPS at 109.21"
     }
   ]
 }
