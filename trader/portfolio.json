@@ -1,7 +1,65 @@
-{"cash": 32537.87, "positions": [
- {"ticker": "CCI", "shares": 170, "lots": [{"id": "CCI-1", "date": "2026-12-17", "shares": 170, "cost": 14937.9}]},
- {"ticker": "HAS", "shares": 126, "lots": [{"id": "HAS-1", "date": "2026-12-17", "shares": 126, "cost": 14996.52}]},
- {"ticker": "ICE", "shares": 86, "lots": [{"id": "ICE-1", "date": "2026-12-17", "shares": 86, "cost": 14978.62}]},
- {"ticker": "NTSK", "shares": 177, "lots": [{"id": "NTSK-1", "date": "2026-12-17", "shares": 177, "cost": 6264.03}]},
- {"ticker": "UPS", "shares": 136, "lots": [{"id": "UPS-1", "date": "2026-12-17", "shares": 136, "cost": 14938.24}]}
-]}
+{
+  "cash": 32400.37,
+  "positions": [
+    {
+      "ticker": "HAS",
+      "shares": 126,
+      "lots": [
+        {
+          "id": "HAS-1",
+          "date": "2026-12-17",
+          "shares": 126,
+          "cost": 14996.52
+        }
+      ]
+    },
+    {
+      "ticker": "ICE",
+      "shares": 86,
+      "lots": [
+        {
+          "id": "ICE-1",
+          "date": "2026-12-17",
+          "shares": 86,
+          "cost": 14978.62
+        }
+      ]
+    },
+    {
+      "ticker": "NTSK",
+      "shares": 177,
+      "lots": [
+        {
+          "id": "NTSK-1",
+          "date": "2026-12-17",
+          "shares": 177,
+          "cost": 6264.03
+        }
+      ]
+    },
+    {
+      "ticker": "UPS",
+      "shares": 136,
+      "lots": [
+        {
+          "id": "UPS-1",
+          "date": "2026-12-17",
+          "shares": 136,
+          "cost": 14938.24
+        }
+      ]
+    },
+    {
+      "ticker": "TRV",
+      "shares": 40.0,
+      "lots": [
+        {
+          "id": "TRV-1",
+          "date": "2026-12-17",
+          "shares": 40.0,
+          "cost": 14949.6
+        }
+      ]
+    }
+  ]
+}

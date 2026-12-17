@@ -3431,6 +3431,48 @@
       "qty": "136",
       "price": 109.84,
       "plain": "BUY 136 UPS at 109.84"
+    },
+    {
+      "at": "2026-12-17T10:55:49-05:00",
+      "date": "2026-12-17",
+      "index": 1,
+      "fingerprint": "14c906b4836586c7",
+      "symbol": "TRV",
+      "side": "buy",
+      "qty": "40",
+      "kind": "entry",
+      "max_loss": 114.8,
+      "stop": 371.36,
+      "plain": "BUY 40 TRV, market, good for today / stop-loss 371.36 / take-profit 379.97 / max loss about $114.80 if the stop fills at 371.36 (it can fill worse in a fast market)",
+      "status": "approved",
+      "reply": "yes",
+      "paper": true,
+      "broker": "alpaca"
+    },
+    {
+      "at": "2026-12-17T10:56:16-05:00",
+      "date": "2026-12-17",
+      "index": 1,
+      "fingerprint": "14c906b4836586c7",
+      "symbol": "TRV",
+      "side": "buy",
+      "plain": "BUY 40 TRV, market, good for today / stop-loss 371.36 / take-profit 379.97 / max loss about $114.80 if the stop fills at 371.36 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "40",
+      "kind": "entry",
+      "max_loss": 114.8,
+      "stop": 371.36,
+      "broker_order_id": "84ea3fd4-1810-4e63-b930-c69f71bb84a6"
+    },
+    {
+      "at": "2026-12-17T10:56:16-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "TRV",
+      "side": "buy",
+      "qty": "40",
+      "price": 373.74,
+      "plain": "BUY 40 TRV at 373.74"
     }
   ]
 }
