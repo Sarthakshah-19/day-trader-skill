@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T14:58:13Z",
+  "as_of": "2026-12-17T15:26:52Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -75,7 +75,10 @@
     "HD": 350.42,
     "UMC": 13.5,
     "NTSK": 35.34,
-    "HAS": 118.84
+    "HAS": 118.84,
+    "ICE": 174.07,
+    "CCI": 87.805,
+    "UPS": 109.77
   },
   "detail": {
     "DDOG": {
@@ -515,6 +518,24 @@
       "time": "2026-12-17T14:58:11Z",
       "source": "yahoo",
       "fetched": "2026-12-17T14:58:13Z"
+    },
+    "ICE": {
+      "prev_close": 173.59,
+      "time": "2026-12-17T15:25:20Z",
+      "source": "yahoo",
+      "fetched": "2026-12-17T15:25:26Z"
+    },
+    "CCI": {
+      "prev_close": 87.78,
+      "time": "2026-12-17T15:26:02Z",
+      "source": "yahoo",
+      "fetched": "2026-12-17T15:26:18Z"
+    },
+    "UPS": {
+      "prev_close": 107.69,
+      "time": "2026-12-17T15:26:48Z",
+      "source": "yahoo",
+      "fetched": "2026-12-17T15:26:52Z"
     }
   }
 }

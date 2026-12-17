@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "FANG",
+  "symbol": "UPS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-17",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 165.98,
-  "level": 165.3,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 109.84,
+  "level": 109.72,
   "interval": "5m",
   "opening_range": {
-    "high": 165.3,
-    "low": 162.9,
+    "high": 109.72,
+    "low": 107.93,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-17T14:58:43Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-17T15:26:47Z",
+  "reason": "the 10:05 bar closed above the range high"
 }
