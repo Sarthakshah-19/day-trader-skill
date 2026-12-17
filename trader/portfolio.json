@@ -1,1 +1,4 @@
-{"cash": 98653.18, "positions": []}
+{"cash": 77392.63, "positions": [
+ {"ticker": "NTSK", "shares": 177, "lots": [{"id": "NTSK-1", "date": "2026-12-17", "shares": 177, "cost": 6264.03}]},
+ {"ticker": "HAS", "shares": 126, "lots": [{"id": "HAS-1", "date": "2026-12-17", "shares": 126, "cost": 14996.52}]}
+]}
