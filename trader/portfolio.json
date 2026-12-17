@@ -1,5 +1,5 @@
 {
-  "cash": 32400.37,
+  "cash": 47284.3,
   "positions": [
     {
       "ticker": "HAS",
@@ -10,18 +10,6 @@
           "date": "2026-12-17",
           "shares": 126,
           "cost": 14996.52
-        }
-      ]
-    },
-    {
-      "ticker": "ICE",
-      "shares": 86,
-      "lots": [
-        {
-          "id": "ICE-1",
-          "date": "2026-12-17",
-          "shares": 86,
-          "cost": 14978.62
         }
       ]
     },
@@ -38,6 +26,18 @@
       ]
     },
     {
+      "ticker": "TRV",
+      "shares": 40,
+      "lots": [
+        {
+          "id": "TRV-1",
+          "date": "2026-12-17",
+          "shares": 40,
+          "cost": 14949.6
+        }
+      ]
+    },
+    {
       "ticker": "UPS",
       "shares": 136,
       "lots": [
@@ -46,18 +46,6 @@
           "date": "2026-12-17",
           "shares": 136,
           "cost": 14938.24
-        }
-      ]
-    },
-    {
-      "ticker": "TRV",
-      "shares": 40.0,
-      "lots": [
-        {
-          "id": "TRV-1",
-          "date": "2026-12-17",
-          "shares": 40.0,
-          "cost": 14949.6
         }
       ]
     }
