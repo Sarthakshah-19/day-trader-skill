@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T15:26:06Z",
+  "as_of": "2026-12-18T15:55:46Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -81,7 +81,8 @@
     "UPS": 109.77,
     "TRV": 373.557,
     "GE": 334.48,
-    "CCL": 31.315
+    "CCL": 31.315,
+    "JCI": 142.28
   },
   "detail": {
     "DDOG": {
@@ -557,6 +558,12 @@
       "time": "2026-12-18T15:26:04Z",
       "source": "yahoo",
       "fetched": "2026-12-18T15:26:06Z"
+    },
+    "JCI": {
+      "prev_close": 140.51,
+      "time": "2026-12-18T15:55:42Z",
+      "source": "yahoo",
+      "fetched": "2026-12-18T15:55:46Z"
     }
   }
 }

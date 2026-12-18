@@ -3713,6 +3713,48 @@
       "qty": "143",
       "price": 104.56,
       "plain": "BUY 143 SBUX at 104.56"
+    },
+    {
+      "at": "2026-12-18T10:55:53-05:00",
+      "date": "2026-12-18",
+      "index": 1,
+      "fingerprint": "36d9cf167c99bac1",
+      "symbol": "JCI",
+      "side": "buy",
+      "qty": "105",
+      "kind": "entry",
+      "max_loss": 128.1,
+      "stop": 141.06,
+      "plain": "BUY 105 JCI, market, good for today / stop-loss 141.06 / take-profit 144.69 / max loss about $128.10 if the stop fills at 141.06 (it can fill worse in a fast market)",
+      "status": "approved",
+      "reply": "yes",
+      "paper": true,
+      "broker": "alpaca"
+    },
+    {
+      "at": "2026-12-18T10:56:15-05:00",
+      "date": "2026-12-18",
+      "index": 1,
+      "fingerprint": "36d9cf167c99bac1",
+      "symbol": "JCI",
+      "side": "buy",
+      "plain": "BUY 105 JCI, market, good for today / stop-loss 141.06 / take-profit 144.69 / max loss about $128.10 if the stop fills at 141.06 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "105",
+      "kind": "entry",
+      "max_loss": 128.1,
+      "stop": 141.06,
+      "broker_order_id": "6df0eb0c-b948-43f9-96d2-7efc43d8abc4"
+    },
+    {
+      "at": "2026-12-18T10:56:15-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "JCI",
+      "side": "buy",
+      "qty": "105",
+      "price": 142.37,
+      "plain": "BUY 105 JCI at 142.37"
     }
   ]
 }
