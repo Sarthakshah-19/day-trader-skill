@@ -1,4 +1,1 @@
-{
-  "cash": 98359.17,
-  "positions": []
-}
+{"cash": 54237.41, "positions": [{"ticker": "GE", "shares": 44, "lots": [{"id": "GE-1", "date": "2026-12-18", "shares": 44, "cost": 14724.60}]}, {"ticker": "MA", "shares": 22, "lots": [{"id": "MA-1", "date": "2026-12-18", "shares": 22, "cost": 14397.24}]}, {"ticker": "V", "shares": 35, "lots": [{"id": "V-1", "date": "2026-12-18", "shares": 35, "cost": 14998.24}]}]}

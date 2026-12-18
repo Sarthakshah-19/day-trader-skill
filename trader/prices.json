@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T15:55:40Z",
+  "as_of": "2026-12-18T14:56:25Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -34,7 +34,7 @@
     "CCEP": 118.625,
     "WMT": 126.09,
     "TER": 251.28,
-    "MA": 664.76,
+    "MA": 654.175,
     "CIEN": 302.669,
     "CF": 120.971,
     "VSXY": 76.715,
@@ -70,7 +70,7 @@
     "EYE": 18.95,
     "PANW": 443.13,
     "ATAT": 41.84,
-    "V": 432.26,
+    "V": 428.39,
     "UNP": 286.16,
     "HD": 350.42,
     "UMC": 13.5,
@@ -79,7 +79,8 @@
     "ICE": 174.07,
     "CCI": 87.805,
     "UPS": 109.77,
-    "TRV": 373.557
+    "TRV": 373.557,
+    "GE": 334.48
   },
   "detail": {
     "DDOG": {
@@ -269,10 +270,10 @@
       "fetched": "2026-12-03T15:27:28Z"
     },
     "MA": {
-      "prev_close": 672.19,
-      "time": "2026-12-03T17:49:51Z",
+      "prev_close": 646.21,
+      "time": "2026-12-18T14:56:22Z",
       "source": "yahoo",
-      "fetched": "2026-12-03T17:50:15Z"
+      "fetched": "2026-12-18T14:56:25Z"
     },
     "CIEN": {
       "prev_close": 291.34,
@@ -485,10 +486,10 @@
       "fetched": "2026-12-11T14:56:19Z"
     },
     "V": {
-      "prev_close": 430.51,
-      "time": "2026-12-11T15:24:53Z",
+      "prev_close": 423.8675,
+      "time": "2026-12-18T14:55:52Z",
       "source": "yahoo",
-      "fetched": "2026-12-11T15:24:54Z"
+      "fetched": "2026-12-18T14:55:52Z"
     },
     "UNP": {
       "prev_close": 284.58,
@@ -543,6 +544,12 @@
       "time": "2026-12-17T15:55:22Z",
       "source": "yahoo",
       "fetched": "2026-12-17T15:55:40Z"
+    },
+    "GE": {
+      "prev_close": 331.85,
+      "time": "2026-12-18T14:55:00Z",
+      "source": "yahoo",
+      "fetched": "2026-12-18T14:55:21Z"
     }
   }
 }
