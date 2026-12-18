@@ -3755,6 +3755,56 @@
       "qty": "105",
       "price": 142.37,
       "plain": "BUY 105 JCI at 142.37"
+    },
+    {
+      "at": "2026-12-18T15:45:04-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "CCL",
+      "side": "sell",
+      "qty": "342",
+      "price": 31.69,
+      "plain": "SELL 342 CCL at 31.69"
+    },
+    {
+      "at": "2026-12-18T15:45:04-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "JCI",
+      "side": "sell",
+      "qty": "105",
+      "price": 143.08,
+      "plain": "SELL 105 JCI at 143.08"
+    },
+    {
+      "at": "2026-12-18T15:45:04-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "MA",
+      "side": "sell",
+      "qty": "22",
+      "price": 654.05,
+      "plain": "SELL 22 MA at 654.05"
+    },
+    {
+      "at": "2026-12-18T15:45:04-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "SBUX",
+      "side": "sell",
+      "qty": "143",
+      "price": 105.1,
+      "plain": "SELL 143 SBUX at 105.10"
+    },
+    {
+      "at": "2026-12-18T15:45:04-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "V",
+      "side": "sell",
+      "qty": "35",
+      "price": 428.66,
+      "plain": "SELL 35 V at 428.66"
     }
   ]
 }
