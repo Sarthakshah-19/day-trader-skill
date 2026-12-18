@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T14:56:25Z",
+  "as_of": "2026-12-18T15:26:06Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -29,7 +29,7 @@
     "CSCO": 101.7,
     "AZN": 186.64,
     "CAH": 268.19,
-    "SBUX": 109.98,
+    "SBUX": 104.45,
     "ISRG": 417.395,
     "CCEP": 118.625,
     "WMT": 126.09,
@@ -80,7 +80,8 @@
     "CCI": 87.805,
     "UPS": 109.77,
     "TRV": 373.557,
-    "GE": 334.48
+    "GE": 334.48,
+    "CCL": 31.315
   },
   "detail": {
     "DDOG": {
@@ -240,10 +241,10 @@
       "fetched": "2026-12-03T14:56:31Z"
     },
     "SBUX": {
-      "prev_close": 110.01,
-      "time": "2026-12-03T14:57:13Z",
+      "prev_close": 102.78,
+      "time": "2026-12-18T15:25:24Z",
       "source": "yahoo",
-      "fetched": "2026-12-03T14:57:16Z"
+      "fetched": "2026-12-18T15:25:27Z"
     },
     "ISRG": {
       "prev_close": 420.49,
@@ -550,6 +551,12 @@
       "time": "2026-12-18T14:55:00Z",
       "source": "yahoo",
       "fetched": "2026-12-18T14:55:21Z"
+    },
+    "CCL": {
+      "prev_close": 29.34,
+      "time": "2026-12-18T15:26:04Z",
+      "source": "yahoo",
+      "fetched": "2026-12-18T15:26:06Z"
     }
   }
 }

@@ -1,29 +1,29 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-18T14:56:25Z",
+  "created_at": "2026-12-18T15:26:06Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (MA orb 2026-12-18)",
+  "source": "trader/plan.json (CCL orb 2026-12-18)",
   "orders": [
     {
-      "symbol": "MA",
+      "symbol": "CCL",
       "side": "buy",
-      "qty": "22",
+      "qty": "342",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "661.62",
-      "stop_loss_stop_price": "650.13",
-      "why": "opening-range breakout on MA: 22 shares, bound by your max order (22 x 4.05 = $89.10 at the stop)",
+      "take_profit_limit_price": "32.54",
+      "stop_loss_stop_price": "30.59",
+      "why": "opening-range breakout on CCL: 342 shares, bound by your $250 max loss per trade (342 x 0.73 = $249.66 at the stop)",
       "plan": {
-        "entry": 654.18,
-        "stop": 650.13,
-        "target": 661.62,
-        "risk_per_share": 4.05,
-        "max_loss": 89.1,
+        "entry": 31.32,
+        "stop": 30.59,
+        "target": 32.54,
+        "risk_per_share": 0.73,
+        "max_loss": 249.66,
         "setup": "orb",
-        "entry_time": "9:50 AM",
+        "entry_time": "10:20 AM",
         "flat_by": "15:55"
       }
     }
