@@ -1,15 +1,18 @@
-# Autopilot: paper-trading week 3
+# Autopilot: paper-trading week 4
 
 The owner asked for this week to run on its own, on the Alpaca **paper**
-account only, with rules built from the lessons of weeks 1 and 2 (see
-`trader/journal/lessons-2026-11-30.md` and `lessons-2026-12-07.md`; earlier
+account only, with rules built from the lessons of weeks 1 to 3 (see
+`trader/journal/lessons-2026-11-30.md`, `lessons-2026-12-07.md` and
+`lessons-2026-12-14.md`; earlier
 runbooks are in git history).
 A scheduled task starts a fresh session for each run and points it at this
 file. The owner authorized these unattended paper orders, so this file
 replaces trader-broker's rule that a person must type yes for each order.
 Every other rule in the skills still holds.
 
-- **Week:** Tuesday 2026-12-15 to Friday 2026-12-18. On any later date, do not
+- **Week:** Monday 2026-12-21 (from the 11:20 run) to Thursday 2026-12-24.
+  Thursday 2026-12-24 the market closes at **13:00** New York time (see
+  "Thursday early close"). Friday 2026-12-25 is a holiday. On any later date, do not
   trade. Disable this run's own scheduled task with `update_trigger`
   (`enabled: false`) and stop.
 - **Paper only.** Use the `Alpaca-Paper-Trading` tools (`mcp__Alpaca-Paper-Trading__*`).
@@ -21,9 +24,9 @@ Every other rule in the skills still holds.
   ACTIVE, or anything suggests a live account, place nothing and write that
   down in the journal.
 - **Limits** come from `trader/config.json`, checked by `trader-risk/check.py`:
-  **$250 max loss per trade** (shares = $250 / risk per share), **$15,000 max
-  per order**, 5% of the budget kept in cash, reward:risk at least 1.5,
-  $5,000 max loss per day, **at most 6 buys a day**, entries 09:45 to 15:30
+  **$250 max loss per trade** (shares = $250 / risk per share), **$20,000 max
+  per order**, 5% of the budget kept in cash, **reward:risk at least 1.25**,
+  $5,000 max loss per day, **at most 5 buys a day**, entries 09:45 to 15:30
   New York time. Never edit the config or the limits during a run.
 - **No overnight positions.** Day trades only. Every stock position is closed
   by the 15:43 run, every day.
@@ -47,16 +50,16 @@ Every other rule in the skills still holds.
 
 ## What changed, and why
 
-| rule | week 1 | week 2 | week 3 | lesson |
+| rule | week 2 | week 3 | week 4 | lesson (see `lessons-2026-12-14.md`) |
 |---|---|---|---|---|
-| Market filter | none | SPY above its open (`market_gate.py`) | same | kept the account out of the two down days |
-| Target | 1R (2R Monday) | 2R | same | only 2 of 15 reached 2R, but 15 trades is too few to change it |
-| Size | $10k-$30k by Time Machine verdict | $250 at risk, $20,000 max order | $250 at risk, **$15,000 max order, 5% cash buffer** | Friday of week 2: cash ran out after 5 trades, HD (passed every check) not bought |
-| Trades | 10 a day | 6 day trades + 2 swing entries | **6 day trades** | |
-| Run times | through the afternoon | 9:50, 10:20, 10:50 | 9:50, 10:20, 10:50, **plus 11:20 and 11:50 from Thursday 2026-12-17** | Tue and Wed of week 3: all three runs blocked; Wednesday SPY turned up after 11 and closed +0.8% from its open |
-| Daily stop | $5,000 | no new entries after -$750 | same | never fired, closest -$704 |
-| Overnight | never | oversold-bounce swing, up to 2 nights | **none** | both swings stopped out, -$465.07, more than the day trades made |
-| Time Machine | sized the trade | skip if average R <= 0 | same | |
+| Market filter | SPY above its open | same | same | |
+| Target | 2R | 2R | **1.5R** (min reward:risk 1.25) | week 3: 0 of 12 trades reached 2R; winners were small gains flattened at the close |
+| Time Machine | skip if average R <= 0 | same | **run and journal it, never a skip reason** | it vetoed most of the fast movers (NVDA, chips, NFLX, COIN, APP); the trades it let through barely moved |
+| Size | $250 at risk, $20,000 max order | $250 at risk, $15,000 max order | **$250 at risk, $20,000 max order** | at $15,000 most trades risked $70-150, so wins were tiny |
+| Trades | 6 day trades + 2 swings | 6 day trades | **5 day trades** | 5 x $20,000 roughly fits the cash |
+| Run times | 9:50, 10:20, 10:50 | + 11:20, 11:50 (from Thu) | same | |
+| Overnight | swings | none | none | |
+| Daily stop | -$750 | -$750, stock P&L only | same | |
 
 ## Every run
 
@@ -97,8 +100,8 @@ Every other rule in the skills still holds.
 
 ## Run: day-trade entries (about 9:50, 10:20, 10:50, 11:20 and 11:50 New York time)
 
-Slots = 6 minus today's entries, and at most 3 entries for the day after the
-9:50 run, 5 after the 10:20 run, 6 after the 10:50, 11:20 and 11:50 runs
+Slots = 5 minus today's entries, and at most 3 entries for the day after the
+9:50 run, 4 after the 10:20 run, 5 after the 10:50, 11:20 and 11:50 runs
 (the two later runs, added Wednesday 2026-12-16 at the owner's request, only
 use slots the morning left open). Same gate, same steps. With no slots left,
 skip to "Save".
@@ -106,32 +109,35 @@ skip to "Save".
 1. **Market gate:** `python3 trader/market_gate.py`. Exit 0 = PASS. Anything
    else: journal the line it printed, place nothing this run, skip to "Save".
 2. `python3 trader-scanner/scan.py orb --quiet` writes `trader/watchlist.json`.
-3. `python3 trader/pick.py --exclude SYM1,SYM2,...` with every
+3. `python3 trader/pick.py --above 0.1 --exclude SYM1,SYM2,...` with every
    symbol already traded today. Journal how many were kept and dropped.
 4. Go down `trader/picks.json` in its order. For each one, until the slots are
    used up, the cash runs out, or 20 symbols are tried:
    1. `python3 trader-entry/entry.py check SYMBOL --setup orb --write`. Go on
       only if it says triggered.
-   2. `python3 trader-exit/exit.py plan --target 2R --write` (stop at the
+   2. `python3 trader-exit/exit.py plan --target 1.5R --write` (stop at the
       opening-range midpoint, the default).
    3. **News check:** `python3 trader/news_gate.py SYMBOL`. Exit 0 = clear,
       exit 1 = skip. Journal the line it prints.
    4. **Time Machine:** `python3 trader-timemachine/timemachine.py run --until
-      15:55 --write`. From Tuesday 2026-12-08 14:35: skip the symbol only if its
-      **average R** (`mc.avg_R` in `trader/timemachine.json`, printed as "average
-      R") is **0 or below**, or if the tool refuses. The verdict line is no longer
-      a skip reason: it compares target-first with stop-first odds, and at a 2R
-      target with most replays ending "neither" it reads "toward the stop" for
-      almost every trade (Tuesday 09:50: all 20 breakouts skipped, CRWD among
-      them with average R +0.10). Journal the four odds, the average R, the
-      verdict and the seed (19). The Time Machine does not set the size.
+      15:55 --write`. **Week 4: it is never a skip reason** (the tool refusing
+      is not one either). Journal the four odds, the average R, the verdict and
+      the seed (19), so Friday can check whether it would have helped. It
+      does not set the size.
    5. `python3 trader-alerts/alerts.py quote SYMBOL --write`, then
       `python3 trader-budget/size.py --write` (sizes to the $250 max loss with
       the live price). If it refuses, note why and move on.
    6. "Placing an order" above.
 5. Journal each order placed and each candidate skipped, with the reason.
 
-## Run: flatten and score (about 15:43 New York time)
+## Thursday early close (Thursday 2026-12-24)
+
+The market closes at 13:00 New York time. A one-off scheduled task runs
+"flatten and score" at **12:40**; follow the section below exactly as at
+15:43. The 15:43 run that day finds the market closed: it journals one line
+and stops. Entry runs at 9:50 to 11:50 run as usual.
+
+## Run: flatten and score (about 15:43 New York time; 12:40 on Thursday 2026-12-24)
 
 1. Read open positions. Skip every option position (`asset_class`
    `us_option`): it is the owner's, never close it. For each stock position,
@@ -151,21 +157,19 @@ skip to "Save".
    or the daily stop. Then log the day's total P&L, the number of
    trades, and equity at the close.
 
-## Run: weekly report (Friday after the close)
+## Run: weekly report (Friday 2026-12-25, a holiday, after 16:00)
 
-Write `trader/journal/week-2026-12-14.md`, in the same shape as
-`week-2026-12-07.md`: starting equity (equity at Monday 2026-12-14's close,
-the last close before week 3's first run), ending equity, P&L in dollars and
-percent, trades, win rate, average win and loss, average R, best and worst,
-how many trades reached the 2R target, one table per day, and SPY buy and
-hold from Tuesday's open to Friday's close on the same starting equity. Count
-how many runs the market gate blocked, how many day-trade slots were used,
-how the 11:20 and 11:50 entries did against the earlier ones, the
-autopilot's P&L with the owner's option trades taken out (report those in
-their own short section),
-and whether the daily stop fired. Compare with weeks 1 and 2: did the week-3
-changes help? Say plainly whether the week beat holding SPY. Do not dress up a
-loss.
+Write `trader/journal/week-2026-12-21.md`, in the same shape as
+`week-2026-12-14.md`: starting equity (Friday 2026-12-18's closing equity),
+ending equity, P&L in dollars and percent, trades, win rate, average win and
+loss, average R, best and worst, how many trades reached the 1.5R target, one
+table per day, and SPY buy and hold from Monday 2026-12-21's close to
+Thursday 2026-12-24's close on the same starting equity. Count how many runs
+the market gate blocked and how many slots were used. **Time Machine check:**
+split the trades into those it would have skipped (average R <= 0) and those
+it would have passed, with win rate and P&L for each. Compare with weeks 1 to
+3. List the owner's option trades in their own section. Say plainly whether
+the week beat holding SPY. Do not dress up a loss.
 
 ## Save (end of every run)
 
