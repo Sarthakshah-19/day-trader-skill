@@ -3805,6 +3805,48 @@
       "qty": "35",
       "price": 428.66,
       "plain": "SELL 35 V at 428.66"
+    },
+    {
+      "at": "2026-12-22T12:49:50-05:00",
+      "date": "2026-12-22",
+      "index": 1,
+      "fingerprint": "3744f90793919a96",
+      "symbol": "STX",
+      "side": "buy",
+      "qty": "34",
+      "kind": "entry",
+      "max_loss": 201.28,
+      "stop": 578.88,
+      "plain": "BUY 34 STX, market, good for today / stop-loss 578.88 / take-profit 593.68 / max loss about $201.28 if the stop fills at 578.88 (it can fill worse in a fast market)",
+      "status": "approved",
+      "reply": "yes",
+      "paper": true,
+      "broker": "alpaca"
+    },
+    {
+      "at": "2026-12-22T12:50:17-05:00",
+      "date": "2026-12-22",
+      "index": 1,
+      "fingerprint": "3744f90793919a96",
+      "symbol": "STX",
+      "side": "buy",
+      "plain": "BUY 34 STX, market, good for today / stop-loss 578.88 / take-profit 593.68 / max loss about $201.28 if the stop fills at 578.88 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "34",
+      "kind": "entry",
+      "max_loss": 201.28,
+      "stop": 578.88,
+      "broker_order_id": "515b1a79-aebb-4ce4-926f-8f454885616c"
+    },
+    {
+      "at": "2026-12-22T12:50:17-05:00",
+      "date": "2026-12-22",
+      "status": "filled",
+      "symbol": "STX",
+      "side": "buy",
+      "qty": "34",
+      "price": 585.36,
+      "plain": "BUY 34 STX at 585.36"
     }
   ]
 }

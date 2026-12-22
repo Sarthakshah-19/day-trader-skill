@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "JCI",
+  "symbol": "STX",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "status": "triggered",
-  "time": "10:45 AM",
-  "bar_start": "10:40",
-  "bar_index": 14,
-  "price": 142.27,
-  "level": 142.13,
+  "time": "11:05 AM",
+  "bar_start": "11:00",
+  "bar_index": 18,
+  "price": 584.8,
+  "level": 584.0,
   "interval": "5m",
   "opening_range": {
-    "high": 142.13,
-    "low": 140.0,
+    "high": 584.0,
+    "low": 573.77,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T15:55:44Z",
-  "reason": "the 10:40 bar closed above the range high"
+  "checked_at": "2026-12-22T17:49:24Z",
+  "reason": "the 11:00 bar closed above the range high"
 }

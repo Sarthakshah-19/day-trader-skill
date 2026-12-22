@@ -1,1 +1,17 @@
-{"cash": 98520.52, "positions": []}
+{
+  "cash": 78618.28,
+  "positions": [
+    {
+      "ticker": "STX",
+      "shares": 34.0,
+      "lots": [
+        {
+          "id": "STX-1",
+          "date": "2026-12-22",
+          "shares": 34.0,
+          "cost": 19902.24
+        }
+      ]
+    }
+  ]
+}
