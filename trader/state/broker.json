@@ -3847,6 +3847,16 @@
       "qty": "34",
       "price": 585.36,
       "plain": "BUY 34 STX at 585.36"
+    },
+    {
+      "at": "2026-12-22T15:44:47-05:00",
+      "date": "2026-12-22",
+      "status": "filled",
+      "symbol": "STX",
+      "side": "sell",
+      "qty": "34",
+      "price": 588.99,
+      "plain": "SELL 34 STX at 588.99"
     }
   ]
 }
