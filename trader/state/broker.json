@@ -3983,6 +3983,48 @@
       "qty": "36",
       "price": 429.317778,
       "plain": "BUY 36 TLN at 429.32"
+    },
+    {
+      "at": "2026-12-23T10:25:47-05:00",
+      "date": "2026-12-23",
+      "index": 1,
+      "fingerprint": "302e2b6ee5b40271",
+      "symbol": "UL",
+      "side": "buy",
+      "qty": "305",
+      "kind": "entry",
+      "max_loss": 33.55,
+      "stop": 65.4,
+      "plain": "BUY 305 UL, market, good for today / stop-loss 65.40 / take-profit 65.65 / max loss about $33.55 if the stop fills at 65.40 (it can fill worse in a fast market)",
+      "status": "approved",
+      "reply": "yes",
+      "paper": true,
+      "broker": "alpaca"
+    },
+    {
+      "at": "2026-12-23T10:26:04-05:00",
+      "date": "2026-12-23",
+      "index": 1,
+      "fingerprint": "302e2b6ee5b40271",
+      "symbol": "UL",
+      "side": "buy",
+      "plain": "BUY 305 UL, market, good for today / stop-loss 65.40 / take-profit 65.65 / max loss about $33.55 if the stop fills at 65.40 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "305",
+      "kind": "entry",
+      "max_loss": 33.55,
+      "stop": 65.4,
+      "broker_order_id": "67ebfc4d-3419-41db-a969-26450e6d0e54"
+    },
+    {
+      "at": "2026-12-23T10:26:04-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "UL",
+      "side": "buy",
+      "qty": "305",
+      "price": 65.51,
+      "plain": "BUY 305 UL at 65.51"
     }
   ]
 }

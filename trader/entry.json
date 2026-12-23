@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "TLN",
+  "symbol": "UL",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-23",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 428.99,
-  "level": 427.73,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 65.5,
+  "level": 65.49,
   "interval": "5m",
   "opening_range": {
-    "high": 427.73,
-    "low": 417.3,
+    "high": 65.49,
+    "low": 65.31,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T14:56:20Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-23T15:25:39Z",
+  "reason": "the 10:15 bar closed above the range high"
 }
