@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T17:49:32Z",
+  "as_of": "2026-12-23T14:56:23Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -83,7 +83,10 @@
     "GE": 334.48,
     "CCL": 31.315,
     "JCI": 142.28,
-    "STX": 584.48
+    "STX": 584.48,
+    "ANT": 147.425,
+    "SMCI": 26.735,
+    "TLN": 429.32
   },
   "detail": {
     "DDOG": {
@@ -571,6 +574,24 @@
       "time": "2026-12-22T17:49:28Z",
       "source": "yahoo",
       "fetched": "2026-12-22T17:49:32Z"
+    },
+    "ANT": {
+      "prev_close": 137.85,
+      "time": "2026-12-23T14:55:57Z",
+      "source": "yahoo",
+      "fetched": "2026-12-23T14:55:58Z"
+    },
+    "SMCI": {
+      "prev_close": 25.98,
+      "time": "2026-12-23T14:56:06Z",
+      "source": "yahoo",
+      "fetched": "2026-12-23T14:56:09Z"
+    },
+    "TLN": {
+      "prev_close": 421.49,
+      "time": "2026-12-23T14:56:17Z",
+      "source": "yahoo",
+      "fetched": "2026-12-23T14:56:23Z"
     }
   }
 }

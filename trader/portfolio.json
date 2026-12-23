@@ -1,4 +1,41 @@
 {
-  "cash": 97423.81,
-  "positions": []
+  "cash": 62104.35,
+  "positions": [
+    {
+      "ticker": "ANT",
+      "shares": 58.0,
+      "lots": [
+        {
+          "id": "ANT-1",
+          "date": "2026-12-23",
+          "shares": 58.0,
+          "cost": 8556.74
+        }
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "shares": 423.0,
+      "lots": [
+        {
+          "id": "SMCI-1",
+          "date": "2026-12-23",
+          "shares": 423.0,
+          "cost": 11306.77
+        }
+      ]
+    },
+    {
+      "ticker": "TLN",
+      "shares": 36.0,
+      "lots": [
+        {
+          "id": "TLN-1",
+          "date": "2026-12-23",
+          "shares": 36.0,
+          "cost": 15455.44
+        }
+      ]
+    }
+  ]
 }
