@@ -4067,6 +4067,16 @@
       "qty": "125",
       "price": 159.02672,
       "plain": "BUY 125 XOM at 159.03"
+    },
+    {
+      "at": "2026-12-23T11:20:42-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "UL",
+      "side": "sell",
+      "qty": "305",
+      "price": 65.39,
+      "plain": "SELL 305 UL at 65.39"
     }
   ]
 }
