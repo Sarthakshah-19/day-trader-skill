@@ -4077,6 +4077,46 @@
       "qty": "305",
       "price": 65.39,
       "plain": "SELL 305 UL at 65.39"
+    },
+    {
+      "at": "2026-12-23T15:45:11-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "TLN",
+      "side": "sell",
+      "qty": "36",
+      "price": 438.86,
+      "plain": "SELL 36 TLN at 438.86"
+    },
+    {
+      "at": "2026-12-23T15:45:11-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "ANT",
+      "side": "sell",
+      "qty": "58",
+      "price": 152.87,
+      "plain": "SELL 58 ANT at 152.87"
+    },
+    {
+      "at": "2026-12-23T15:45:11-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "SMCI",
+      "side": "sell",
+      "qty": "423",
+      "price": 27.24,
+      "plain": "SELL 423 SMCI at 27.24"
+    },
+    {
+      "at": "2026-12-23T15:45:11-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "XOM",
+      "side": "sell",
+      "qty": "125",
+      "price": 159.09,
+      "plain": "SELL 125 XOM at 159.09"
     }
   ]
 }
