@@ -4025,6 +4025,48 @@
       "qty": "305",
       "price": 65.51,
       "plain": "BUY 305 UL at 65.51"
+    },
+    {
+      "at": "2026-12-23T10:56:16-05:00",
+      "date": "2026-12-23",
+      "index": 1,
+      "fingerprint": "e7cba3023f60b751",
+      "symbol": "XOM",
+      "side": "buy",
+      "qty": "125",
+      "kind": "entry",
+      "max_loss": 107.5,
+      "stop": 158.09,
+      "plain": "BUY 125 XOM, market, good for today / stop-loss 158.09 / take-profit 160.12 / max loss about $107.50 if the stop fills at 158.09 (it can fill worse in a fast market)",
+      "status": "approved",
+      "reply": "yes",
+      "paper": true,
+      "broker": "alpaca"
+    },
+    {
+      "at": "2026-12-23T10:56:35-05:00",
+      "date": "2026-12-23",
+      "index": 1,
+      "fingerprint": "e7cba3023f60b751",
+      "symbol": "XOM",
+      "side": "buy",
+      "plain": "BUY 125 XOM, market, good for today / stop-loss 158.09 / take-profit 160.12 / max loss about $107.50 if the stop fills at 158.09 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "125",
+      "kind": "entry",
+      "max_loss": 107.5,
+      "stop": 158.09,
+      "broker_order_id": "52d88cf2-d931-4c54-8f8e-5125adbac560"
+    },
+    {
+      "at": "2026-12-23T10:56:35-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "XOM",
+      "side": "buy",
+      "qty": "125",
+      "price": 159.02672,
+      "plain": "BUY 125 XOM at 159.03"
     }
   ]
 }

@@ -1,44 +1,44 @@
 {
   "date": "2026-12-23",
-  "now_new_york": "2026-12-23 10:25",
+  "now_new_york": "2026-12-23 10:56",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "UL",
+      "symbol": "XOM",
       "side": "buy",
       "kind": "entry",
-      "amount": "305 shares",
-      "value_usd": 19980.55,
-      "entry_ref": 65.51,
+      "amount": "125 shares",
+      "value_usd": 19868.75,
+      "entry_ref": 158.95,
       "entry_ref_from": "plan",
-      "stop": 65.4,
-      "target": 65.65,
-      "risk_per_share": 0.11,
-      "max_loss": 33.55,
-      "reward_risk": 1.27,
-      "fingerprint": "302e2b6ee5b40271",
+      "stop": 158.09,
+      "target": 160.12,
+      "risk_per_share": 0.86,
+      "max_loss": 107.5,
+      "reward_risk": 1.36,
+      "fingerprint": "e7cba3023f60b751",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 65.51 (the plan's entry), stop 65.40, target 65.65: risk 0.11 a share",
-        "max loss $33.55 (limit $250), reward:risk 1.27 (min 1.25)",
-        "today before this: 3 of 5 trades, $742.97 of $5,000 daily loss"
+        "entry 158.95 (the plan's entry), stop 158.09, target 160.12: risk 0.86 a share",
+        "max loss $107.50 (limit $250), reward:risk 1.36 (min 1.25)",
+        "today before this: 4 of 5 trades, $776.52 of $5,000 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 42123.8,
+  "cash_after": 22255.05,
   "today": {
-    "orders_placed": 3,
-    "entries_placed": 3,
-    "loss_at_risk": 742.97,
+    "orders_placed": 4,
+    "entries_placed": 4,
+    "loss_at_risk": 776.52,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-23T15:25:40Z",
-  "checked_at": "2026-12-23T15:25:42Z",
+  "prices_as_of": "2026-12-23T15:56:10Z",
+  "checked_at": "2026-12-23T15:56:10Z",
   "orders_file": "trader/orders.json"
 }
