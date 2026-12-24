@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T15:25:03Z",
+  "as_of": "2026-12-24T15:55:40Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -90,7 +90,8 @@
     "UL": 65.51,
     "XOM": 158.95,
     "FSK": 11.03,
-    "DXCM": 81.17
+    "DXCM": 81.17,
+    "JNJ": 257.58
   },
   "detail": {
     "DDOG": {
@@ -620,6 +621,12 @@
       "time": "2026-12-24T14:55:13Z",
       "source": "yahoo",
       "fetched": "2026-12-24T14:55:27Z"
+    },
+    "JNJ": {
+      "prev_close": 256.17,
+      "time": "2026-12-24T15:55:37Z",
+      "source": "yahoo",
+      "fetched": "2026-12-24T15:55:40Z"
     }
   }
 }

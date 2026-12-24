@@ -4285,6 +4285,48 @@
       "qty": "150",
       "price": 133.06,
       "plain": "BUY 150 CSCO at 133.06"
+    },
+    {
+      "at": "2026-12-24T10:55:45-05:00",
+      "date": "2026-12-24",
+      "index": 1,
+      "fingerprint": "abaaa3e3b3cb625f",
+      "symbol": "JNJ",
+      "side": "buy",
+      "qty": "70",
+      "kind": "entry",
+      "max_loss": 48.3,
+      "stop": 256.92,
+      "plain": "BUY 70 JNJ, market, good for today / stop-loss 256.92 / take-profit 258.65 / max loss about $48.30 if the stop fills at 256.92 (it can fill worse in a fast market)",
+      "status": "approved",
+      "reply": "yes",
+      "paper": true,
+      "broker": "alpaca"
+    },
+    {
+      "at": "2026-12-24T10:56:00-05:00",
+      "date": "2026-12-24",
+      "index": 1,
+      "fingerprint": "abaaa3e3b3cb625f",
+      "symbol": "JNJ",
+      "side": "buy",
+      "plain": "BUY 70 JNJ, market, good for today / stop-loss 256.92 / take-profit 258.65 / max loss about $48.30 if the stop fills at 256.92 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "70",
+      "kind": "entry",
+      "max_loss": 48.3,
+      "stop": 256.92,
+      "broker_order_id": "5b064a02-2c14-4312-965e-441596ce78c2"
+    },
+    {
+      "at": "2026-12-24T10:56:00-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "JNJ",
+      "side": "buy",
+      "qty": "70",
+      "price": 257.62,
+      "plain": "BUY 70 JNJ at 257.62"
     }
   ]
 }

@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CSCO",
+  "symbol": "JNJ",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-24",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 133.1,
-  "level": 132.62,
+  "time": "10:30 AM",
+  "bar_start": "10:25",
+  "bar_index": 11,
+  "price": 257.61,
+  "level": 257.6,
   "interval": "5m",
   "opening_range": {
-    "high": 132.62,
-    "low": 131.36,
+    "high": 257.6,
+    "low": 256.24,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-24T15:25:00Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-24T15:55:37Z",
+  "reason": "the 10:25 bar closed above the range high"
 }
