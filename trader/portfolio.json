@@ -1,5 +1,5 @@
 {
-  "cash": 5179.74,
+  "cash": 23164.14,
   "positions": [
     {
       "ticker": "FSK",
@@ -46,18 +46,6 @@
           "date": "2026-12-24",
           "shares": 150.0,
           "cost": 19959.0
-        }
-      ]
-    },
-    {
-      "ticker": "JNJ",
-      "shares": 70.0,
-      "lots": [
-        {
-          "id": "JNJ-1",
-          "date": "2026-12-24",
-          "shares": 70.0,
-          "cost": 18033.4
         }
       ]
     }

@@ -4327,6 +4327,16 @@
       "qty": "70",
       "price": 257.62,
       "plain": "BUY 70 JNJ at 257.62"
+    },
+    {
+      "at": "2026-12-24T11:50:52-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "JNJ",
+      "side": "sell",
+      "qty": "70",
+      "price": 256.92,
+      "plain": "SELL 70 JNJ at 256.92"
     }
   ]
 }
