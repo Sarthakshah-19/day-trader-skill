@@ -1,5 +1,5 @@
 {
-  "cash": 43172.14,
+  "cash": 23213.14,
   "positions": [
     {
       "ticker": "FSK",
@@ -34,6 +34,18 @@
           "date": "2026-12-24",
           "shares": 246.0,
           "cost": 19970.28
+        }
+      ]
+    },
+    {
+      "ticker": "CSCO",
+      "shares": 150.0,
+      "lots": [
+        {
+          "id": "CSCO-1",
+          "date": "2026-12-24",
+          "shares": 150.0,
+          "cost": 19959.0
         }
       ]
     }

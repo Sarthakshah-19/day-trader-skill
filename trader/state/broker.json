@@ -4243,6 +4243,48 @@
       "qty": "246",
       "price": 81.18,
       "plain": "BUY 246 DXCM at 81.18"
+    },
+    {
+      "at": "2026-12-24T10:25:08-05:00",
+      "date": "2026-12-24",
+      "index": 1,
+      "fingerprint": "44066f2b34aeaf0e",
+      "symbol": "CSCO",
+      "side": "buy",
+      "qty": "150",
+      "kind": "entry",
+      "max_loss": 166.5,
+      "stop": 131.99,
+      "plain": "BUY 150 CSCO, market, good for today / stop-loss 131.99 / take-profit 134.77 / max loss about $166.50 if the stop fills at 131.99 (it can fill worse in a fast market)",
+      "status": "approved",
+      "reply": "yes",
+      "paper": true,
+      "broker": "alpaca"
+    },
+    {
+      "at": "2026-12-24T10:25:26-05:00",
+      "date": "2026-12-24",
+      "index": 1,
+      "fingerprint": "44066f2b34aeaf0e",
+      "symbol": "CSCO",
+      "side": "buy",
+      "plain": "BUY 150 CSCO, market, good for today / stop-loss 131.99 / take-profit 134.77 / max loss about $166.50 if the stop fills at 131.99 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "150",
+      "kind": "entry",
+      "max_loss": 166.5,
+      "stop": 131.99,
+      "broker_order_id": "18e7ea2d-7e63-40ba-8079-27508237aa55"
+    },
+    {
+      "at": "2026-12-24T10:25:26-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "CSCO",
+      "side": "buy",
+      "qty": "150",
+      "price": 133.06,
+      "plain": "BUY 150 CSCO at 133.06"
     }
   ]
 }

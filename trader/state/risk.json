@@ -1,30 +1,30 @@
 {
   "date": "2026-12-24",
-  "now_new_york": "2026-12-24 09:55",
+  "now_new_york": "2026-12-24 10:25",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "DXCM",
+      "symbol": "CSCO",
       "side": "buy",
       "kind": "entry",
-      "amount": "246 shares",
-      "value_usd": 19972.74,
-      "entry_ref": 81.19,
+      "amount": "150 shares",
+      "value_usd": 19965.0,
+      "entry_ref": 133.1,
       "entry_ref_from": "plan",
-      "stop": 80.63,
-      "target": 82.03,
-      "risk_per_share": 0.56,
-      "max_loss": 137.76,
+      "stop": 131.99,
+      "target": 134.77,
+      "risk_per_share": 1.11,
+      "max_loss": 166.5,
       "reward_risk": 1.5,
-      "fingerprint": "09abc3911321f181",
+      "fingerprint": "44066f2b34aeaf0e",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 81.19 (the plan's entry), stop 80.63, target 82.03: risk 0.56 a share",
-        "max loss $137.76 (limit $250), reward:risk 1.50 (min 1.25)",
-        "today before this: 2 of 5 trades, $448.99 of $5,000 daily loss"
+        "entry 133.10 (the plan's entry), stop 131.99, target 134.77: risk 1.11 a share",
+        "max loss $166.50 (limit $250), reward:risk 1.50 (min 1.25)",
+        "today before this: 3 of 5 trades, $586.75 of $5,000 daily loss"
       ]
     }
   ],
@@ -33,14 +33,14 @@
   "warnings": [
     "early close at 1:00 p.m. today (Christmas Eve): no new entries after 12:30"
   ],
-  "cash_after": 43169.68,
+  "cash_after": 23207.14,
   "today": {
-    "orders_placed": 2,
-    "entries_placed": 2,
-    "loss_at_risk": 448.99,
+    "orders_placed": 3,
+    "entries_placed": 3,
+    "loss_at_risk": 586.75,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-24T14:55:27Z",
-  "checked_at": "2026-12-24T14:55:28Z",
+  "prices_as_of": "2026-12-24T15:25:03Z",
+  "checked_at": "2026-12-24T15:25:03Z",
   "orders_file": "trader/orders.json"
 }

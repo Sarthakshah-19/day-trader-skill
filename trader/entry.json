@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "DXCM",
+  "symbol": "CSCO",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-24",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 81.19,
-  "level": 80.99,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 133.1,
+  "level": 132.62,
   "interval": "5m",
   "opening_range": {
-    "high": 80.99,
-    "low": 80.28,
+    "high": 132.62,
+    "low": 131.36,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-24T14:55:27Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-24T15:25:00Z",
+  "reason": "the 10:00 bar closed above the range high"
 }
