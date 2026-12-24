@@ -1,4 +1,41 @@
 {
-  "cash": 98263.6,
-  "positions": []
+  "cash": 43172.14,
+  "positions": [
+    {
+      "ticker": "FSK",
+      "shares": 1811.0,
+      "lots": [
+        {
+          "id": "FSK-1",
+          "date": "2026-12-24",
+          "shares": 1811.0,
+          "cost": 19975.33
+        }
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "shares": 543.0,
+      "lots": [
+        {
+          "id": "SMCI-1",
+          "date": "2026-12-24",
+          "shares": 543.0,
+          "cost": 15144.27
+        }
+      ]
+    },
+    {
+      "ticker": "DXCM",
+      "shares": 246.0,
+      "lots": [
+        {
+          "id": "DXCM-1",
+          "date": "2026-12-24",
+          "shares": 246.0,
+          "cost": 19970.28
+        }
+      ]
+    }
+  ]
 }
