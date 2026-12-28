@@ -4547,6 +4547,16 @@
       "qty": "114",
       "price": 174.4,
       "plain": "BUY 114 ALNY at 174.40"
+    },
+    {
+      "at": "2026-12-28T11:20:55-05:00",
+      "date": "2026-12-28",
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "sell",
+      "qty": "568",
+      "price": 13.37,
+      "plain": "SELL 568 IREN at 13.37"
     }
   ]
 }
