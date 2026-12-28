@@ -4505,6 +4505,48 @@
       "qty": "107",
       "price": 186.081495,
       "plain": "BUY 107 CHTR at 186.08"
+    },
+    {
+      "at": "2026-12-28T10:54:47-05:00",
+      "date": "2026-12-28",
+      "index": 1,
+      "fingerprint": "1d8eee07d60019fa",
+      "symbol": "ALNY",
+      "side": "buy",
+      "qty": "114",
+      "kind": "entry",
+      "max_loss": 224.58,
+      "stop": 172.46,
+      "plain": "BUY 114 ALNY, market, good for today / stop-loss 172.46 / take-profit 177.39 / max loss about $224.58 if the stop fills at 172.46 (it can fill worse in a fast market)",
+      "status": "approved",
+      "reply": "yes",
+      "paper": true,
+      "broker": "alpaca"
+    },
+    {
+      "at": "2026-12-28T10:55:02-05:00",
+      "date": "2026-12-28",
+      "index": 1,
+      "fingerprint": "1d8eee07d60019fa",
+      "symbol": "ALNY",
+      "side": "buy",
+      "plain": "BUY 114 ALNY, market, good for today / stop-loss 172.46 / take-profit 177.39 / max loss about $224.58 if the stop fills at 172.46 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "114",
+      "kind": "entry",
+      "max_loss": 224.58,
+      "stop": 172.46,
+      "broker_order_id": "1a698675-3dcd-45d1-bc9f-01aa5a4aa4a9"
+    },
+    {
+      "at": "2026-12-28T10:55:02-05:00",
+      "date": "2026-12-28",
+      "status": "filled",
+      "symbol": "ALNY",
+      "side": "buy",
+      "qty": "114",
+      "price": 174.4,
+      "plain": "BUY 114 ALNY at 174.40"
     }
   ]
 }

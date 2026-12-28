@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28T15:26:06Z",
+  "as_of": "2026-12-28T15:54:42Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -95,7 +95,8 @@
     "S": 34.73,
     "IREN": 13.755,
     "NVDA": 139.9,
-    "CHTR": 185.92
+    "CHTR": 185.92,
+    "ALNY": 174.32
   },
   "detail": {
     "DDOG": {
@@ -655,6 +656,12 @@
       "time": "2026-12-28T15:26:02Z",
       "source": "yahoo",
       "fetched": "2026-12-28T15:26:06Z"
+    },
+    "ALNY": {
+      "prev_close": 172.0,
+      "time": "2026-12-28T15:54:26Z",
+      "source": "yahoo",
+      "fetched": "2026-12-28T15:54:42Z"
     }
   }
 }
