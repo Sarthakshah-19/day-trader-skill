@@ -1,4 +1,53 @@
 {
-  "cash": 97148.08,
-  "positions": []
+  "cash": 32179.5,
+  "positions": [
+    {
+      "ticker": "S",
+      "shares": 500.0,
+      "lots": [
+        {
+          "id": "S-1",
+          "date": "2026-12-28",
+          "shares": 500.0,
+          "cost": 17370.0
+        }
+      ]
+    },
+    {
+      "ticker": "IREN",
+      "shares": 568.0,
+      "lots": [
+        {
+          "id": "IREN-1",
+          "date": "2026-12-28",
+          "shares": 568.0,
+          "cost": 7827.04
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "shares": 142.0,
+      "lots": [
+        {
+          "id": "NVDA-1",
+          "date": "2026-12-28",
+          "shares": 142.0,
+          "cost": 19860.82
+        }
+      ]
+    },
+    {
+      "ticker": "CHTR",
+      "shares": 107.0,
+      "lots": [
+        {
+          "id": "CHTR-1",
+          "date": "2026-12-28",
+          "shares": 107.0,
+          "cost": 19910.72
+        }
+      ]
+    }
+  ]
 }

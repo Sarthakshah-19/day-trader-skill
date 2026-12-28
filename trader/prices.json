@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T15:55:40Z",
+  "as_of": "2026-12-28T15:26:06Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -91,7 +91,11 @@
     "XOM": 158.95,
     "FSK": 11.03,
     "DXCM": 81.17,
-    "JNJ": 257.58
+    "JNJ": 257.58,
+    "S": 34.73,
+    "IREN": 13.755,
+    "NVDA": 139.9,
+    "CHTR": 185.92
   },
   "detail": {
     "DDOG": {
@@ -627,6 +631,30 @@
       "time": "2026-12-24T15:55:37Z",
       "source": "yahoo",
       "fetched": "2026-12-24T15:55:40Z"
+    },
+    "S": {
+      "prev_close": 34.57,
+      "time": "2026-12-28T15:25:12Z",
+      "source": "yahoo",
+      "fetched": "2026-12-28T15:25:14Z"
+    },
+    "IREN": {
+      "prev_close": 13.74,
+      "time": "2026-12-28T15:25:32Z",
+      "source": "yahoo",
+      "fetched": "2026-12-28T15:25:32Z"
+    },
+    "NVDA": {
+      "prev_close": 141.83,
+      "time": "2026-12-28T15:25:53Z",
+      "source": "yahoo",
+      "fetched": "2026-12-28T15:25:54Z"
+    },
+    "CHTR": {
+      "prev_close": 184.47,
+      "time": "2026-12-28T15:26:02Z",
+      "source": "yahoo",
+      "fetched": "2026-12-28T15:26:06Z"
     }
   }
 }
