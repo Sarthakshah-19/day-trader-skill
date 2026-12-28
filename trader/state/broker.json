@@ -4557,6 +4557,46 @@
       "qty": "568",
       "price": 13.37,
       "plain": "SELL 568 IREN at 13.37"
+    },
+    {
+      "at": "2026-12-28T15:45:07-05:00",
+      "date": "2026-12-28",
+      "status": "filled",
+      "symbol": "ALNY",
+      "side": "sell",
+      "qty": "114",
+      "price": 172.29,
+      "plain": "SELL 114 ALNY at 172.29"
+    },
+    {
+      "at": "2026-12-28T15:45:07-05:00",
+      "date": "2026-12-28",
+      "status": "filled",
+      "symbol": "NVDA",
+      "side": "sell",
+      "qty": "142",
+      "price": 141.6495,
+      "plain": "SELL 142 NVDA at 141.65"
+    },
+    {
+      "at": "2026-12-28T15:45:07-05:00",
+      "date": "2026-12-28",
+      "status": "filled",
+      "symbol": "CHTR",
+      "side": "sell",
+      "qty": "107",
+      "price": 184.0,
+      "plain": "SELL 107 CHTR at 184.00"
+    },
+    {
+      "at": "2026-12-28T15:45:07-05:00",
+      "date": "2026-12-28",
+      "status": "filled",
+      "symbol": "S",
+      "side": "sell",
+      "qty": "500",
+      "price": 34.71,
+      "plain": "SELL 500 S at 34.71"
     }
   ]
 }
