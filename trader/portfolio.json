@@ -1,18 +1,6 @@
 {
-  "cash": 56780.2,
+  "cash": 76580.86,
   "positions": [
-    {
-      "ticker": "VRSN",
-      "shares": 57.0,
-      "lots": [
-        {
-          "id": "VRSN-1",
-          "date": "2026-12-29",
-          "shares": 57.0,
-          "cost": 19673.47
-        }
-      ]
-    },
     {
       "ticker": "CMBT",
       "shares": 933.0,

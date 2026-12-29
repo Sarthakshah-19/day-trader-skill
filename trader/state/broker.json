@@ -4733,6 +4733,16 @@
       "qty": "925",
       "price": 12.39,
       "plain": "SELL 925 PL at 12.39"
+    },
+    {
+      "at": "2026-12-29T11:50:51-05:00",
+      "date": "2026-12-29",
+      "status": "filled",
+      "symbol": "VRSN",
+      "side": "sell",
+      "qty": "57",
+      "price": 347.38,
+      "plain": "SELL 57 VRSN at 347.38"
     }
   ]
 }
