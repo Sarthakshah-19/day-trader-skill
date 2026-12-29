@@ -1,4 +1,41 @@
 {
-  "cash": 96690.35,
-  "positions": []
+  "cash": 45319.45,
+  "positions": [
+    {
+      "ticker": "VRSN",
+      "shares": 57.0,
+      "lots": [
+        {
+          "id": "VRSN-1",
+          "date": "2026-12-29",
+          "shares": 57.0,
+          "cost": 19673.47
+        }
+      ]
+    },
+    {
+      "ticker": "CMBT",
+      "shares": 933.0,
+      "lots": [
+        {
+          "id": "CMBT-1",
+          "date": "2026-12-29",
+          "shares": 933.0,
+          "cost": 20003.52
+        }
+      ]
+    },
+    {
+      "ticker": "PL",
+      "shares": 925.0,
+      "lots": [
+        {
+          "id": "PL-1",
+          "date": "2026-12-29",
+          "shares": 925.0,
+          "cost": 11692.0
+        }
+      ]
+    }
+  ]
 }

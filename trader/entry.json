@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ALNY",
+  "symbol": "PL",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "status": "triggered",
-  "time": "10:30 AM",
-  "bar_start": "10:25",
-  "bar_index": 11,
-  "price": 174.43,
-  "level": 173.87,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 12.67,
+  "level": 12.65,
   "interval": "5m",
   "opening_range": {
-    "high": 173.87,
-    "low": 171.05,
+    "high": 12.65,
+    "low": 12.15,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-28T15:54:38Z",
-  "reason": "the 10:25 bar closed above the range high"
+  "checked_at": "2026-12-29T14:55:20Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
