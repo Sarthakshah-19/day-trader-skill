@@ -4723,6 +4723,16 @@
       "qty": "925",
       "price": 12.64,
       "plain": "BUY 925 PL at 12.64"
+    },
+    {
+      "at": "2026-12-29T10:50:45-05:00",
+      "date": "2026-12-29",
+      "status": "filled",
+      "symbol": "PL",
+      "side": "sell",
+      "qty": "925",
+      "price": 12.39,
+      "plain": "SELL 925 PL at 12.39"
     }
   ]
 }
