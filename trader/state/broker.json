@@ -4743,6 +4743,16 @@
       "qty": "57",
       "price": 347.38,
       "plain": "SELL 57 VRSN at 347.38"
+    },
+    {
+      "at": "2026-12-29T15:45:14-05:00",
+      "date": "2026-12-29",
+      "status": "filled",
+      "symbol": "CMBT",
+      "side": "sell",
+      "qty": "933",
+      "price": 21.72,
+      "plain": "SELL 933 CMBT at 21.72"
     }
   ]
 }
