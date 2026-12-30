@@ -1,18 +1,6 @@
 {
-  "cash": 66266.18,
+  "cash": 81176.77,
   "positions": [
-    {
-      "ticker": "BSP",
-      "shares": 347.0,
-      "lots": [
-        {
-          "id": "BSP-1",
-          "date": "2026-12-30",
-          "shares": 347.0,
-          "cost": 15160.43
-        }
-      ]
-    },
     {
       "ticker": "GTLB",
       "shares": 225.0,

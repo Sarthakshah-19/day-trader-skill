@@ -4889,6 +4889,16 @@
       "qty": "171",
       "price": 115.642632,
       "plain": "SELL 171 ORCL at 115.64"
+    },
+    {
+      "at": "2026-12-30T10:51:00-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "BSP",
+      "side": "sell",
+      "qty": "347",
+      "price": 42.97,
+      "plain": "SELL 347 BSP at 42.97"
     }
   ]
 }
