@@ -1,17 +1,4 @@
 {
-  "cash": 81176.77,
-  "positions": [
-    {
-      "ticker": "GTLB",
-      "shares": 225.0,
-      "lots": [
-        {
-          "id": "GTLB-1",
-          "date": "2026-12-30",
-          "shares": 225.0,
-          "cost": 12432.27
-        }
-      ]
-    }
-  ]
+  "cash": 93356.02,
+  "positions": []
 }
