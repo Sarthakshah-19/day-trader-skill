@@ -1,4 +1,41 @@
 {
-  "cash": 96845.62,
-  "positions": []
+  "cash": 46491.29,
+  "positions": [
+    {
+      "ticker": "BSP",
+      "shares": 347.0,
+      "lots": [
+        {
+          "id": "BSP-1",
+          "date": "2026-12-30",
+          "shares": 347.0,
+          "cost": 15160.43
+        }
+      ]
+    },
+    {
+      "ticker": "GTLB",
+      "shares": 225.0,
+      "lots": [
+        {
+          "id": "GTLB-1",
+          "date": "2026-12-30",
+          "shares": 225.0,
+          "cost": 12432.27
+        }
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "shares": 171.0,
+      "lots": [
+        {
+          "id": "ORCL-1",
+          "date": "2026-12-30",
+          "shares": 171.0,
+          "cost": 20000.16
+        }
+      ]
+    }
+  ]
 }

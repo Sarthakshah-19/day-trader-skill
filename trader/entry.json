@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "PL",
+  "symbol": "ORCL",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "status": "triggered",
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 12.67,
-  "level": 12.65,
+  "price": 116.81,
+  "level": 116.4,
   "interval": "5m",
   "opening_range": {
-    "high": 12.65,
-    "low": 12.15,
+    "high": 116.4,
+    "low": 114.93,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-29T14:55:20Z",
+  "checked_at": "2026-12-30T14:56:22Z",
   "reason": "the 9:45 bar closed above the range high"
 }

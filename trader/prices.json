@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T14:55:22Z",
+  "as_of": "2026-12-30T14:56:26Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -99,7 +99,12 @@
     "ALNY": 174.32,
     "VRSN": 345.03,
     "CMBT": 21.43,
-    "PL": 12.635
+    "PL": 12.635,
+    "LUNR": 9.448,
+    "BSP": 43.69,
+    "GTLB": 55.155,
+    "BE": 217.0,
+    "ORCL": 116.91
   },
   "detail": {
     "DDOG": {
@@ -683,6 +688,36 @@
       "time": "2026-12-29T14:55:12Z",
       "source": "yahoo",
       "fetched": "2026-12-29T14:55:22Z"
+    },
+    "LUNR": {
+      "prev_close": 9.32,
+      "time": "2026-12-30T14:55:38Z",
+      "source": "yahoo",
+      "fetched": "2026-12-30T14:55:42Z"
+    },
+    "BSP": {
+      "prev_close": 42.64,
+      "time": "2026-12-30T14:55:25Z",
+      "source": "yahoo",
+      "fetched": "2026-12-30T14:55:48Z"
+    },
+    "GTLB": {
+      "prev_close": 53.18,
+      "time": "2026-12-30T14:56:02Z",
+      "source": "yahoo",
+      "fetched": "2026-12-30T14:56:07Z"
+    },
+    "BE": {
+      "prev_close": 208.54,
+      "time": "2026-12-30T14:56:17Z",
+      "source": "yahoo",
+      "fetched": "2026-12-30T14:56:20Z"
+    },
+    "ORCL": {
+      "prev_close": 115.26,
+      "time": "2026-12-30T14:56:24Z",
+      "source": "yahoo",
+      "fetched": "2026-12-30T14:56:26Z"
     }
   }
 }
