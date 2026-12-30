@@ -1,5 +1,5 @@
 {
-  "cash": 46491.29,
+  "cash": 66266.18,
   "positions": [
     {
       "ticker": "BSP",
@@ -22,18 +22,6 @@
           "date": "2026-12-30",
           "shares": 225.0,
           "cost": 12432.27
-        }
-      ]
-    },
-    {
-      "ticker": "ORCL",
-      "shares": 171.0,
-      "lots": [
-        {
-          "id": "ORCL-1",
-          "date": "2026-12-30",
-          "shares": 171.0,
-          "cost": 20000.16
         }
       ]
     }

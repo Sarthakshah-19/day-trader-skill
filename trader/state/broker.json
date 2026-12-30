@@ -4879,6 +4879,16 @@
       "qty": "171",
       "price": 116.96,
       "plain": "BUY 171 ORCL at 116.96"
+    },
+    {
+      "at": "2026-12-30T10:20:48-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "ORCL",
+      "side": "sell",
+      "qty": "171",
+      "price": 115.642632,
+      "plain": "SELL 171 ORCL at 115.64"
     }
   ]
 }
